@@ -25,6 +25,7 @@ from litellm import RateLimitError, Timeout
 from litellm.exceptions import (
     ServiceUnavailableError,
     APIConnectionError,
+    BadRequestError,
 )
 from capstone.reliability.circuit_breaker import (
     CircuitBreakerOpenError,
@@ -317,6 +318,14 @@ def chat(request: ChatRequest) -> ChatResponse:
 
     except HTTPException:
         raise
+    except BadRequestError as error:
+        raise HTTPException(
+            status_code=502,
+            detail={
+                "code": "model_request_rejected",
+                "message": "The AI provider could not process the request.",
+            },
+        ) from error
     except (ValidationError, EmptyModelResponseError, ValueError) as error:
         raise HTTPException(
             status_code=502,

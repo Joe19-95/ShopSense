@@ -1,7 +1,7 @@
 """M8 HTTP boundary checks; no real Gemini calls."""
 import pytest
 from fastapi.testclient import TestClient
-from litellm import RateLimitError, Timeout
+from litellm import BadRequestError, RateLimitError, Timeout
 
 from capstone.api import main as api
 from capstone.schemas.intake import SupportTicket
@@ -275,3 +275,21 @@ def test_m8_gemini_service_unavailable_returns_503(
 
     assert response.status_code == 503
     assert response.json()["detail"]["code"] == "model_unavailable"
+
+
+def test_m8_provider_rejected_request_returns_safe_502(client, monkeypatch):
+    def reject(*args, **kwargs):
+        raise BadRequestError(
+            message="Private upstream diagnostics",
+            llm_provider="test",
+            model="test/model",
+        )
+
+    monkeypatch.setattr(chat_graph, "classify_ticket", reject)
+    response = client.post("/chat", json={"message": "What is the return policy?"})
+
+    assert response.status_code == 502
+    assert response.json() == {"detail": {
+        "code": "model_request_rejected",
+        "message": "The AI provider could not process the request.",
+    }}

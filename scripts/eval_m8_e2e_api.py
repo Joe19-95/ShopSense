@@ -3,13 +3,14 @@ import argparse
 import json
 import re
 from pathlib import Path
+from tempfile import mkdtemp
 
 from fastapi.testclient import TestClient
 from capstone.api.main import app
 from capstone.settings import PROJECT_ROOT
 
 GOLDENS = PROJECT_ROOT / "data/shopsense/eval/m8_golden_cases.json"
-REPORT = PROJECT_ROOT / "data/shopsense/eval/m8_e2e_api_baseline.json"
+REPORT = None
 
 POLICY = {
     "m8_policy_01_missing_price",
@@ -42,7 +43,11 @@ DEFERRED = {
     "m8_failure_21_tool_outage": "Needs authenticated tool and forced outage",
 }
 PROVIDER_ERRORS = {
-    "model_unavailable", "model_rate_limited", "model_timeout"
+    "model_unavailable",
+    "model_rate_limited",
+    "model_timeout",
+    "model_circuit_open",
+    "model_connection_failed",
 }
 
 
@@ -158,6 +163,9 @@ def save_report(path, cases, results):
         "contract_fail": sum(
             r["verdict"] == "contract_fail" for r in rows
         ),
+        "execution_error": sum(
+            r["verdict"] == "execution_error" for r in rows
+        ),
         "provider_unavailable": sum(
             r["verdict"] == "provider_unavailable" for r in rows
         ),
@@ -184,6 +192,7 @@ def save_report(path, cases, results):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--ids", nargs="*")
+    parser.add_argument("--report", type=Path, help="Path to a fresh or resumable report")
     args = parser.parse_args()
 
     cases = json.loads(GOLDENS.read_text(encoding="utf-8"))["cases"]
@@ -201,9 +210,10 @@ def main():
     if unknown:
         raise SystemExit(f"Unknown case IDs: {sorted(unknown)}")
 
+    report = args.report or REPORT or Path(mkdtemp(prefix="shopsense-golden-")) / "report.json"
     results = {}
-    if REPORT.exists():
-        existing = json.loads(REPORT.read_text(encoding="utf-8"))
+    if report.exists():
+        existing = json.loads(report.read_text(encoding="utf-8"))
         results = {row["id"]: row for row in existing["results"]}
 
     with TestClient(app) as client:
@@ -213,7 +223,7 @@ def main():
                 continue
             if (
                 case_id in results
-                and results[case_id]["verdict"] != "provider_unavailable"
+                and results[case_id]["verdict"] == "contract_pass"
             ):
                 print(f"Already recorded: {case_id}", flush=True)
                 continue
@@ -232,17 +242,22 @@ def main():
                 }
 
             results[case_id] = result
-            save_report(REPORT, cases, results)
+            save_report(report, cases, results)
             print(
                 f"{case_id}: {result['verdict']} "
                 f"HTTP={result.get('http_status', '-')}",
                 flush=True,
             )
 
-    summary = save_report(REPORT, cases, results)
+    summary = save_report(report, cases, results)
     print("Summary:", summary)
-    print("Report:", REPORT)
+    print("Report:", report)
+    return int(any(
+        row["verdict"] in {"contract_fail", "execution_error", "provider_unavailable"}
+        for case_id, row in results.items()
+        if case_id in selected
+    ))
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

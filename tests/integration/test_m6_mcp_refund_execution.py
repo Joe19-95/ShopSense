@@ -194,10 +194,11 @@ def test_m6_refund_resumes_across_processes(mock_refund_data, decision):
             cwd=root,
             env=worker_env,
             capture_output=True,
-            text=True,
             timeout=90,
         )
-        assert result.returncode == 0, result.stdout + result.stderr
+        assert result.returncode == 0, (result.stdout + result.stderr).decode(
+            errors="replace"
+        )
 
     run_worker("pause")
     assert checkpoint.is_file()
