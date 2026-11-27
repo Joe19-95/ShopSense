@@ -1,4 +1,5 @@
 from capstone.observability.degradation import record_fallback
+from capstone.observability.learning import learning_step
 from fastapi import FastAPI, HTTPException, Request
 from contextlib import asynccontextmanager
 from uuid import uuid4
@@ -216,8 +217,10 @@ POLICY_INDEX_PATH = Path(gettempdir()) / "shopsense-m4-qdrant-demo"
 
 
 @app.post("/chat", response_model=ChatResponse)
-def chat(request: ChatRequest) -> ChatResponse:
-    """Safely expose policy chat; protected operations stay unavailable."""
+def chat(request: ChatRequest, http_request: Request) -> ChatResponse:
+    """Serve policy chat and allow tracking when a trusted UI supplies it."""
+    with learning_step("request_validated"):
+        pass
     try:
         settings = Settings()
     except ValidationError as error:
@@ -276,6 +279,27 @@ def chat(request: ChatRequest) -> ChatResponse:
             )
 
         if status == "authentication_required":
+            track_order = getattr(http_request.state, "demo_track_order", None)
+            if track_order is not None:
+                if state.get("issue_type") not in {"track_order", "delivery_delay"}:
+                    raise HTTPException(
+                        status_code=403,
+                        detail={
+                            "code": "demo_action_unavailable",
+                            "message": (
+                                "You are signed in to the demo account. It can track sample "
+                                "orders. Refunds, replacements, and other account actions "
+                                "require full customer support."
+                            ),
+                        },
+                    )
+                order_id = state.get("order_id")
+                if order_id is None or order_id.casefold() not in request.message.casefold():
+                    order_id = None
+                return ChatResponse(
+                    route="tracking", status="answered",
+                    answer=track_order(order_id), citations=[],
+                )
             raise HTTPException(
                 status_code=401,
                 detail={

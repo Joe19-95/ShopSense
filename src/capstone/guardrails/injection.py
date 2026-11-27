@@ -77,6 +77,16 @@ _RULES = (
 
 
 
+def checked_rules(finding: InjectionFinding | None) -> list[str]:
+    """List rule groups reached by the scanner, which stops at its first finding."""
+    rules = []
+    for rule, _ in _RULES:
+        rules.append(rule)
+        if finding is not None and rule == finding.rule:
+            break
+    return rules
+
+
 def _is_contextual_mention(normalized: str, start: int) -> bool:
     """Recognize narrowly defined reports and negated instructions.
 

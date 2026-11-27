@@ -4,6 +4,7 @@ from typing import Any
 from capstone.llm.client import generate_text
 from capstone.guardrails.evidence import validate_retrieved_evidence
 from capstone.settings import Settings
+from capstone.observability.learning import learning_step
 
 
 def parse_ranking(raw: str, candidate_count: int) -> list[int]:
@@ -63,16 +64,22 @@ def rerank_passages(
         instructions,
         instructions + " Output a bare JSON array with no prose or Markdown.",
     ):
-        raw = generate_text(
-            [{"role": "system", "content": instruction}, request],
-            settings,
-        )
-        try:
-            ordered_ids = parse_ranking(raw, len(passages))
-        except ValueError:
-            invalid_replies.append(repr(raw[:300]))
-        else:
-            return [passages[candidate_id - 1] for candidate_id in ordered_ids]
+        with learning_step("rerank") as step:
+            raw = generate_text(
+                [{"role": "system", "content": instruction}, request],
+                settings,
+            )
+            try:
+                ordered_ids = parse_ranking(raw, len(passages))
+            except ValueError:
+                invalid_replies.append(repr(raw[:300]))
+                if step is not None:
+                    step["output"] = "Model returned an invalid ranking. Retrying if budget remains."
+            else:
+                if step is not None:
+                    step["output"] = f"{len(ordered_ids)} policy passages ranked"
+                    step["details"] = {"ranked_passage_ids": ordered_ids}
+                return [passages[candidate_id - 1] for candidate_id in ordered_ids]
 
     raise ValueError(
         "Reranker returned invalid rankings on both attempts: "

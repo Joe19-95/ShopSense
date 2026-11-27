@@ -23,7 +23,7 @@ class PolicyCitation(BaseModel):
 
 class ChatResponse(BaseModel):
     model_config = ConfigDict(extra="forbid")
-    route: Literal["policy", "review"]
+    route: Literal["policy", "review", "tracking"]
     status: Literal["answered", "human_review_required"]
     answer: str = Field(min_length=1)
     citations: list[PolicyCitation]

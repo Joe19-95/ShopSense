@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Ask ShopSense about store policies, orders, deliveries, and returns.">
+  <title>ShopSense · Customer Support</title>
+  <link rel="stylesheet" href="./support.css">
+  <script type="module" src="./support.js?v=demo-tracking"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span aria-hidden="true">S</span> ShopSense <small>Customer Support</small></div>
+  </header>
+  <main>
+    <h1>How can we help?</h1>
+    <p class="intro">Ask about ShopSense policies without signing in. Account and order actions require authenticated support.</p>
+    <section id="demo-account" class="demo-account" hidden aria-labelledby="demo-title">
+      <div class="demo-heading">
+        <div>
+          <h2 id="demo-title">Demo account</h2>
+          <p id="demo-description">Sign in to try tracking a sample order.</p>
+        </div>
+        <button id="demo-session" type="button">Sign in as demo customer</button>
+      </div>
+      <ul id="demo-orders" aria-label="My demo orders"></ul>
+      <p id="demo-status" role="status"></p>
+    </section>
+    <section class="card" aria-label="Support request">
+      <form id="support-form">
+        <label for="message">What would you like to ask?</label>
+        <p id="hint">For example, ask what fees apply when returning opened headphones.</p>
+        <textarea id="message" aria-describedby="hint" required maxlength="10000" placeholder="Type your question here…"></textarea>
+        <div class="actions">
+          <button id="submit" type="submit" disabled>Send question</button>
+          <button id="reset" type="reset" hidden>Start over</button>
+        </div>
+        <p id="status" role="status">Connecting to customer support…</p>
+      </form>
+      <section id="summary" hidden aria-labelledby="summary-title">
+        <h2 id="summary-title" tabindex="-1">ShopSense response</h2>
+        <p id="answer"></p>
+        <section id="policy-sources" hidden aria-labelledby="sources-title">
+          <h3 id="sources-title">Policy sources</h3>
+          <ul id="citations"></ul>
+        </section>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

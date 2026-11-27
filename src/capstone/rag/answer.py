@@ -8,6 +8,7 @@ from capstone.guardrails.evidence import (
     validate_retrieved_evidence,
 )
 from capstone.rag.retrieval import retrieve_passages
+from capstone.observability.learning import learning_step, learning_steps
 from capstone.settings import Settings
 
 
@@ -112,13 +113,25 @@ def answer_policy_question(
     ):
         return abstention
 
-    citations = []
-    for citation_id in dict.fromkeys(citation_ids):
-        passage = passages[citation_id - 1]
-        citations.append({
-            "source": passage["source"],
-            "section": passage["section"],
-            "page_number": passage.get("page_number"),
-        })
+    steps = learning_steps.get()
+    if steps and steps[-1]["name"] == "model":
+        steps[-1]["output"] = "Draft answer and numeric citation IDs returned"
+        steps[-1]["details"] = {"answer_preview": answer[:240], "citation_ids": citation_ids[:32]}
+        if len(answer) > 240:
+            steps[-1]["details"]["answer_truncated"] = True
+        if len(citation_ids) > 32:
+            steps[-1]["details"]["total_citation_ids"] = len(citation_ids)
+
+    with learning_step("resolve_citations") as step:
+        citations = []
+        for citation_id in dict.fromkeys(citation_ids):
+            passage = passages[citation_id - 1]
+            citations.append({
+                "source": passage["source"],
+                "section": passage["section"],
+                "page_number": passage.get("page_number"),
+            })
+        if step is not None:
+            step["output"] = f"Resolved {len(citations)} citations to policy sources and sections"
 
     return {"answer": answer.strip(), "citations": citations}

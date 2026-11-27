@@ -3,6 +3,7 @@ from langfuse import get_client
 
 from capstone.settings import Settings
 from capstone.llm.reliability import call_model
+from capstone.observability.learning import learning_step
 
 
 
@@ -14,7 +15,7 @@ def embed_texts(
 
     client = get_client()
 
-    with client.start_as_current_observation(
+    with learning_step("embedding"), client.start_as_current_observation(
         name="llm.embed_texts",
         as_type="embedding",
         model=settings.embedding_model,

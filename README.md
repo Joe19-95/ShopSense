@@ -24,6 +24,9 @@ Refund execution is simulated using SQLite.
 
 ## Local setup (Windows PowerShell)
 
+The FastAPI backend runs on its own. To use the browser interface, complete
+the same Python setup and follow [Option B](#option-b-run-with-the-optional-ui).
+
 Install Git and [Python 3.14.10 for Windows](https://www.python.org/downloads/release/python-31410/).
 Open PowerShell in a writable directory with a short path.
 
@@ -80,7 +83,11 @@ A new temp path requires a new index build.
 Changing the embedding model requires rebuilding the index
 and ensuring its vector dimension matches the index configuration.
 
-## Start the service
+## Option A: Run the backend only
+
+From the repository root, start the FastAPI service. This works even if the
+`ui/` folder is absent. You can check `/health` before building the policy index.
+Live policy chat uses the index and the configured Gemini models.
 
     & $python -m uvicorn capstone.api.main:app --host 127.0.0.1 --port 8000
 
@@ -108,6 +115,34 @@ review guidance. Protected business operations return HTTP 401.
 It does not expose authenticated refund execution.
 
 The classification endpoint is POST /api/v1/tickets/classify.
+
+## Option B: Run with the optional UI
+
+1. Complete the [Python setup](#local-setup-windows-powershell). If your copy
+   came with a separate UI download, extract its `ui/` folder into the
+   repository root beside `README.md` and `src/`. Preserve the bundled
+   `ui/dist/` directory. From the repository root, both
+   `Test-Path .\ui\server.py` and `Test-Path .\ui\dist\index.html` should return
+   `True`. If those files are already present, skip extraction.
+2. Build the policy index for live policy questions. Then stop any standalone
+   backend process using that index with Ctrl+C.
+3. From the same PowerShell session, start Learn Mode. It serves the UI and
+   its API together on one port. It uses the same virtual environment and
+   `.env`, and the bundled assets need no Node.js install or build.
+
+   ```powershell
+   $python = (Resolve-Path .\.venv\Scripts\python.exe).Path
+   & $python -m uvicorn ui.server:app --host 127.0.0.1 --port 8090
+   ```
+
+4. Open [Learn Mode](http://127.0.0.1:8090/). Pick a milestone and criterion
+   and use **Run example** for a saved replay. To try the model, select
+   **Live example**, load a policy sample, and send it. Expect an answer,
+   cited sources, and workflow cards. The [customer chat screen](http://127.0.0.1:8090/support/)
+   uses the same public chat API for policy answers with citations.
+
+See the [UI setup guide](ui/README.md) for the customer-only entry point,
+offline replay behavior, and UI troubleshooting.
 
 ## Tests
 

@@ -6,10 +6,11 @@ from typing_extensions import NotRequired, TypedDict
 from langgraph.graph import END, START, StateGraph
 
 from capstone.agents.intake_agent import classify_ticket
-from capstone.guardrails.injection import scan_for_injection
+from capstone.guardrails.injection import checked_rules, scan_for_injection
 from capstone.schemas.intake import IssueType, Sentiment
 from capstone.settings import Settings
 from capstone.observability.tracing import trace_workflow_node
+from capstone.observability.learning import learning_step
 
 Route = Literal["policy", "protected", "review", "refused"]
 
@@ -23,6 +24,7 @@ PROTECTED_ISSUES = {
 class ChatState(TypedDict):
     message: str
     issue_type: NotRequired[IssueType]
+    order_id: NotRequired[str | None]
     sentiment: NotRequired[Sentiment]
     route: NotRequired[Route]
     blocked_rule: NotRequired[str]
@@ -54,15 +56,23 @@ def build_chat_graph(
         if len(message) > MAX_CUSTOMER_MESSAGE_LENGTH:
             raise ValueError("Customer message is too long.")
 
-        finding = scan_for_injection(
-            message, source="customer_input"
-        )
+        with learning_step("input_guard") as step:
+            finding = scan_for_injection(message, source="customer_input")
+            if step is not None:
+                step["output"] = (
+                    "Request flagged for refusal" if finding else "Message cleared for intake"
+                )
+                step["details"] = {
+                    "checks": checked_rules(finding),
+                    "matched": finding.rule if finding else None,
+                }
         if finding is not None:
             return {"blocked_rule": finding.rule}
 
         ticket = classify_ticket(message.strip(), settings)
         return {
             "issue_type": ticket.issue_type,
+            "order_id": ticket.order_id,
             "sentiment": ticket.sentiment,
         }
 

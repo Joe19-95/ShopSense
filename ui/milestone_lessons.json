@@ -1,0 +1,979 @@
+{
+  "milestones": {
+    "2": {
+      "label": "Tool calling",
+      "title": "Turn an intent into a tool call",
+      "intro": "Follow the action agent as it validates a tool call, runs application code, and gives the result back to the model.",
+      "criteria": [
+        {
+          "title": "Choose the right tool",
+          "note": "Follow the routing of a shipment call and inspect the action-agent loop with fixture model responses.",
+          "files": [
+            "agent",
+            "tools"
+          ],
+          "examples": [
+            "tool",
+            "loop"
+          ],
+          "id": "C1",
+          "rubric": "Correct domain tool set, including human handoff where relevant; a run shows correct tool selection."
+        },
+        {
+          "title": "Define tool contracts",
+          "note": "Model-readable definitions describe the available functions and their argument schemas. Inspect the contract alongside the dispatcher.",
+          "files": [
+            "tools",
+            "exec"
+          ],
+          "examples": [
+            "tool"
+          ],
+          "id": "C2",
+          "rubric": "Every tool has model-readable verb_noun name, docstring describing when/how and when not to use, typed parameter descriptions/constraints, and return shape."
+        },
+        {
+          "title": "Return structured results",
+          "note": "The dispatcher passes a structured result or error across the tool boundary.",
+          "files": [
+            "exec",
+            "agent"
+          ],
+          "examples": [
+            "tool",
+            "invalid"
+          ],
+          "id": "C3",
+          "rubric": "Tools return structured successes/errors; tool failure reaches model as error instead of crashing loop."
+        },
+        {
+          "title": "Bound the agent loop",
+          "note": "Repeated requests consume a finite iteration budget.",
+          "files": [
+            "agent"
+          ],
+          "examples": [
+            "loop"
+          ],
+          "id": "C4",
+          "rubric": "Agent loop has max iterations/recursion limit and ends in final answer or explicit stop."
+        },
+        {
+          "title": "Validate before acting",
+          "note": "Pydantic validates tool input, and trusted refund context and business rules are checked in code.",
+          "files": [
+            "exec",
+            "actions"
+          ],
+          "examples": [
+            "invalid",
+            "auto"
+          ],
+          "id": "C5",
+          "rubric": "Validate arguments; no eval/exec/shell on model input; refund cap and business limits enforced inside deterministic tool code."
+        },
+        {
+          "title": "Retries and circuit breakers",
+          "note": "The completed tool path has bounded iteration. Shared retry, backoff, and circuit-breaker evidence is unavailable.",
+          "files": [],
+          "examples": [],
+          "id": "A1",
+          "rubric": "retry/backoff/circuit breaker/logging wrappers"
+        },
+        {
+          "title": "Switch tool implementations",
+          "note": "The M6 workflow can opt into MCP for supported operations. A broad config-based tool interface swap was not verified.",
+          "files": [
+            "graph",
+            "mcp-client"
+          ],
+          "examples": [
+            "ship"
+          ],
+          "id": "A2",
+          "rubric": "mock/real or MCP implementations share interface and switch by config"
+        },
+        {
+          "title": "Bounded ReAct pattern",
+          "note": "The tool-call loop alternates between model decisions and tool observations until a final answer or limit.",
+          "files": [
+            "agent"
+          ],
+          "examples": [
+            "tool",
+            "loop"
+          ],
+          "id": "A3",
+          "rubric": "deliberate named pattern (ReAct, Reflection, Planner-Executor) with cap"
+        },
+        {
+          "title": "Tool and selection tests",
+          "note": "Inspect a passing fixture for tool routing, result feedback, and validation errors.",
+          "files": [
+            "exec",
+            "agent"
+          ],
+          "examples": [
+            "tool",
+            "invalid"
+          ],
+          "id": "A4",
+          "rubric": "tests for tool functions/selection"
+        }
+      ]
+    },
+    "3": {
+      "label": "Memory and indexing",
+      "title": "Give the assistant memory",
+      "intro": "See which information stays in a conversation, which survives in SQLite, and which is retrieved from the policy index.",
+      "criteria": [
+        {
+          "title": "Working memory",
+          "note": "A session retains a bounded set of message pairs.",
+          "files": [
+            "session",
+            "agent"
+          ],
+          "examples": [
+            "session",
+            "trim"
+          ],
+          "id": "C1",
+          "rubric": "Working memory: messages per session/thread with deliberate budget (trim or rolling summary)."
+        },
+        {
+          "title": "Episodic memory",
+          "note": "Saved refund-review events carry session and customer identifiers.",
+          "files": [
+            "memory",
+            "exec"
+          ],
+          "examples": [
+            "event"
+          ],
+          "id": "C2",
+          "rubric": "Episodic events/interactions stored with timestamp + session/entity metadata and recalled in new session."
+        },
+        {
+          "title": "Semantic preferences",
+          "note": "The owner-only resolution preference is stored separately from the messages and applied in a new session.",
+          "files": [
+            "memory",
+            "agent"
+          ],
+          "examples": [
+            "preference"
+          ],
+          "id": "C3",
+          "rubric": "Stable semantic facts/preferences stored separately from raw transcript and later applied."
+        },
+        {
+          "title": "Procedural memory",
+          "note": "Policy-backed instructions can be fetched again after the source is updated.",
+          "files": [
+            "procedures",
+            "chunks"
+          ],
+          "examples": [
+            "procedure"
+          ],
+          "id": "C4",
+          "rubric": "Procedural memory stores retrievable/updatable procedures; one fixed system prompt does not count."
+        },
+        {
+          "title": "Durability and isolation",
+          "note": "The SQLite reader reopens the stored record and scopes by customer. The lesson replays that isolation test.",
+          "files": [
+            "memory"
+          ],
+          "examples": [
+            "event",
+            "preference"
+          ],
+          "id": "C5",
+          "rubric": "External long-term store survives process restart and namespaces by user/entity without leakage."
+        },
+        {
+          "title": "Semantic index metadata",
+          "note": "Vector search carries the source and section along with each chunk.",
+          "files": [
+            "index",
+            "build-index"
+          ],
+          "examples": [
+            "index"
+          ],
+          "id": "C6",
+          "rubric": "Vector index over domain corpus with metadata payloads."
+        },
+        {
+          "title": "Preserve early facts",
+          "note": "The implementation trims to recent turns. No summary-based early-fact retention evidence is available.",
+          "files": [
+            "session"
+          ],
+          "examples": [
+            "trim"
+          ],
+          "id": "A1",
+          "rubric": "test summary preserves planted early fact"
+        },
+        {
+          "title": "Write and update policy",
+          "note": "Event creation and preference updates are explicit application operations.",
+          "files": [
+            "memory"
+          ],
+          "examples": [
+            "event",
+            "preference"
+          ],
+          "id": "A2",
+          "rubric": "explicit write/update policy"
+        },
+        {
+          "title": "Relevance and token budget",
+          "note": "Recent working memory and semantic policy lookup have bounded selection. A combined token-budget experiment was unavailable.",
+          "files": [
+            "session",
+            "index"
+          ],
+          "examples": [
+            "trim",
+            "index"
+          ],
+          "id": "A3",
+          "rubric": "relevance + token-budget retrieval"
+        },
+        {
+          "title": "Privacy and deletion",
+          "note": "Customer scoping is covered by tests. A retention policy and delete-my-data flow were unavailable.",
+          "files": [
+            "memory"
+          ],
+          "examples": [
+            "event"
+          ],
+          "id": "A4",
+          "rubric": "PII minimization, retention, delete-my-data path"
+        }
+      ]
+    },
+    "4": {
+      "label": "Production RAG",
+      "title": "Retrieve policy evidence",
+      "intro": "Follow policy ingestion, hybrid retrieval, reranking, grounded answers, and the saved comparison against dense retrieval.",
+      "criteria": [
+        {
+          "title": "Load and chunk policies",
+          "note": "Read the Markdown and PDF loader paths and the metadata added to indexed chunks.",
+          "files": [
+            "build-index",
+            "ingest",
+            "chunks",
+            "index"
+          ],
+          "examples": [
+            "index"
+          ],
+          "id": "C1",
+          "rubric": "Format-aware loaders with fallback, structure-aware chunking, source/section metadata on every chunk."
+        },
+        {
+          "title": "Hybrid retrieval and rerank",
+          "note": "Dense and keyword results meet before the reranker sets the final order.",
+          "files": [
+            "retrieve",
+            "rerank"
+          ],
+          "examples": [
+            "hybrid",
+            "rerank"
+          ],
+          "id": "C2",
+          "rubric": "Hybrid dense + BM25/keyword retrieval, fusion (e.g. RRF), then reranker whose order is actually used."
+        },
+        {
+          "title": "Ground answers and citations",
+          "note": "The answer resolves source references and abstains when usable citations are missing.",
+          "files": [
+            "answer"
+          ],
+          "examples": [
+            "cite",
+            "abstain"
+          ],
+          "id": "C3",
+          "rubric": "Grounded answer uses retrieved chunks only, cites source IDs, abstains if unsupported, treats retrieved text as untrusted data."
+        },
+        {
+          "title": "Golden policy questions",
+          "note": "The saved evaluation set pairs each question with an expected answer and source sections.",
+          "files": [
+            "eval"
+          ],
+          "examples": [],
+          "extra": "golden",
+          "id": "C4",
+          "rubric": "10+ domain golden questions with expected answer/source committed."
+        },
+        {
+          "title": "Compare baseline and improvement",
+          "note": "The two saved runs use the same golden questions and top-five cutoff.",
+          "files": [
+            "eval"
+          ],
+          "examples": [
+            "partial"
+          ],
+          "extra": "metrics",
+          "id": "C5",
+          "rubric": "Baseline metrics recorded, one improvement run on same golden set, comparable results saved."
+        },
+        {
+          "title": "Compare three variants",
+          "note": "Two comparable runs were available. The third variant with latency and cost evidence was unavailable.",
+          "files": [
+            "eval"
+          ],
+          "examples": [],
+          "extra": "metrics",
+          "id": "A1",
+          "rubric": "compare 3+ retrieval variants and ship decision with latency/cost"
+        },
+        {
+          "title": "Cross-check an LLM judge",
+          "note": "The saved comparison uses deterministic evidence scoring. An answer-judge cross-check was unavailable.",
+          "files": [
+            "eval"
+          ],
+          "examples": [
+            "partial"
+          ],
+          "id": "A2",
+          "rubric": "LLM judge cross-checked with deterministic metric"
+        },
+        {
+          "title": "Trace evaluations",
+          "note": "No evaluation trace artifact was available for this milestone.",
+          "files": [],
+          "examples": [],
+          "id": "A3",
+          "rubric": "trace eval in LangFuse/another tracker"
+        },
+        {
+          "title": "Challenging evidence cases",
+          "note": "Inspect similar queries in the golden set and the explicit no-usable-citation test.",
+          "files": [
+            "answer"
+          ],
+          "examples": [
+            "abstain"
+          ],
+          "extra": "golden",
+          "id": "A4",
+          "rubric": "near-duplicates, exact identifiers, unanswerable cases"
+        }
+      ]
+    },
+    "5": {
+      "label": "LangGraph workflow",
+      "title": "Route a refund through approval",
+      "intro": "Step through deterministic refund decisions, a durable pause, and the reviewer action that resumes the workflow.",
+      "criteria": [
+        {
+          "title": "Typed graph state",
+          "note": "RefundState lists the values that move between graph nodes. Inspect how the graph builds and updates that state.",
+          "files": [
+            "graph"
+          ],
+          "examples": [
+            "auto"
+          ],
+          "id": "C1",
+          "rubric": "LangGraph StateGraph with typed state and deliberate reducers."
+        },
+        {
+          "title": "Decision nodes and routing",
+          "note": "The assessment determines risk and the route function uses the resulting state.",
+          "files": [
+            "graph",
+            "actions"
+          ],
+          "examples": [
+            "auto",
+            "approve"
+          ],
+          "id": "C2",
+          "rubric": "Decisions in nodes, pure conditional edges for routing; code rules enforced in code, LLM only for fuzzy interpretation."
+        },
+        {
+          "title": "Bound loops and stop",
+          "note": "An invalid reviewer decision follows the capped retry path.",
+          "files": [
+            "graph"
+          ],
+          "examples": [
+            "retry"
+          ],
+          "id": "C3",
+          "rubric": "Loop counter + max and explicit recursion limit; all routes reach END."
+        },
+        {
+          "title": "Durable checkpoints",
+          "note": "SQLite persists the workflow with a thread ID across process restarts.",
+          "files": [
+            "checkpoints",
+            "graph"
+          ],
+          "examples": [
+            "restart"
+          ],
+          "id": "C4",
+          "rubric": "Durable SQLite/Postgres checkpoint with thread_id; pause then resume after process killed."
+        },
+        {
+          "title": "Human approval before execution",
+          "note": "Try approve, reject, and an angry-customer path through a separate interrupt node.",
+          "files": [
+            "graph",
+            "actions"
+          ],
+          "examples": [
+            "approve",
+            "reject",
+            "angry"
+          ],
+          "id": "C5",
+          "rubric": "HITL interrupt at domain trigger; resume with approve/reject (and edits where relevant); side effect only in node after approval, never before interrupt in same node."
+        },
+        {
+          "title": "Reuse earlier milestones",
+          "note": "The tested path combines typed intake, refund tools, stored preference, and policy evidence.",
+          "files": [
+            "graph",
+            "triage",
+            "memory",
+            "answer"
+          ],
+          "examples": [
+            "angry"
+          ],
+          "id": "C6",
+          "rubric": "Graph uses M2 tools, M3 memory, M1 typed outputs."
+        },
+        {
+          "title": "Approval audit",
+          "note": "Inspect the recorded approve and reject state. A complete approver/time/reason audit was unavailable.",
+          "files": [
+            "graph",
+            "actions"
+          ],
+          "examples": [
+            "approve",
+            "reject"
+          ],
+          "id": "A1",
+          "rubric": "approver/time/decision/reason audit"
+        },
+        {
+          "title": "Risk-based gating",
+          "note": "High-value and angry cases go to review. TTL and time-travel evidence was unavailable.",
+          "files": [
+            "graph"
+          ],
+          "examples": [
+            "approve",
+            "angry"
+          ],
+          "id": "A2",
+          "rubric": "risk-based gating/TTL/time travel"
+        },
+        {
+          "title": "Workflow tests",
+          "note": "Replay the routing branches and compare graph code to the observed paths.",
+          "files": [
+            "graph"
+          ],
+          "examples": [
+            "auto",
+            "reject",
+            "retry"
+          ],
+          "id": "A3",
+          "rubric": "router/node unit tests + graph diagram"
+        },
+        {
+          "title": "Explain the graph design",
+          "note": "A deterministic assessment decides auto-execution versus a resumable human approval step.",
+          "files": [
+            "graph"
+          ],
+          "examples": [
+            "auto",
+            "approve",
+            "reject"
+          ],
+          "id": "A4",
+          "rubric": "justify workflow/agent pattern with decision tree"
+        }
+      ]
+    },
+    "6": {
+      "label": "Multi-agent and MCP",
+      "title": "Connect specialized agents with MCP",
+      "intro": "Follow triage, policy evidence, order actions, and review through the refund workflow, including its MCP tool and resource calls.",
+      "criteria": [
+        {
+          "title": "Specialized agent roles",
+          "note": "Read how triage, policy retrieval, actions and review participate in the workflow.",
+          "files": [
+            "graph",
+            "triage",
+            "rag-agent",
+            "reviewer"
+          ],
+          "examples": [
+            "mcpapprove"
+          ],
+          "id": "C1",
+          "rubric": "Specialized team matching ShopSense four-agent roster, clear topology/rationale why multi-agent is needed."
+        },
+        {
+          "title": "Agent and tool boundaries",
+          "note": "See how authenticated identity limits MCP order lookup and downstream eligibility.",
+          "files": [
+            "graph",
+            "mcp-client",
+            "mcp-server"
+          ],
+          "examples": [
+            "ship"
+          ],
+          "id": "C2",
+          "rubric": "Enforced boundaries: each agent gets only its tools, scoped state, and writes own keys."
+        },
+        {
+          "title": "Bound reviewer revisions",
+          "note": "The reviewer can request another attempt when citations are missing, then hand off to human review.",
+          "files": [
+            "graph",
+            "reviewer"
+          ],
+          "examples": [
+            "review"
+          ],
+          "id": "C3",
+          "rubric": "Validated route choices, bounded hops/revisions, escalation if budget exhausted, critic/reviewer can send work back."
+        },
+        {
+          "title": "Resume after human approval",
+          "note": "Approve or reject in a fresh process using the same checkpoint.",
+          "files": [
+            "graph",
+            "checkpoints"
+          ],
+          "examples": [
+            "mcpapprove",
+            "mcpreject"
+          ],
+          "id": "C4",
+          "rubric": "M5 checkpoint + HITL still work in team graph, shown in a run."
+        },
+        {
+          "title": "Invoke typed MCP tools",
+          "note": "The graph uses the MCP client for order or refund operations. Shipment lookup also has a dedicated integration test.",
+          "files": [
+            "mcp-client",
+            "mcp-server"
+          ],
+          "examples": [
+            "ship",
+            "mcpapprove"
+          ],
+          "id": "C5",
+          "rubric": "Typed, documented MCP server tools; agents use MCP client in real run."
+        },
+        {
+          "title": "Read an MCP resource",
+          "note": "The grocery-policy resource is read and supplied to the human reviewer.",
+          "files": [
+            "mcp-resource",
+            "mcp-client",
+            "mcp-server"
+          ],
+          "examples": [
+            "resource"
+          ],
+          "id": "C6",
+          "rubric": "MCP resource exposed and actually read by application."
+        },
+        {
+          "title": "MCP prompts",
+          "note": "MCP tool and resource use is present. A used MCP prompt was unavailable.",
+          "files": [
+            "mcp-server"
+          ],
+          "examples": [],
+          "id": "A1",
+          "rubric": "MCP prompt used"
+        },
+        {
+          "title": "Harden the server",
+          "note": "The stdio server scopes order access and validates typed refund context. This lesson covers those checks.",
+          "files": [
+            "mcp-server",
+            "mcp-client"
+          ],
+          "examples": [
+            "ship"
+          ],
+          "id": "A2",
+          "rubric": "server hardening (validation, safe paths, no dangerous tools, pinned dependency, stdio logs to stderr)"
+        },
+        {
+          "title": "Verify reviewer invariants",
+          "note": "Missing citations trigger bounded correction and appear as a reason if the budget is exhausted.",
+          "files": [
+            "reviewer",
+            "graph"
+          ],
+          "examples": [
+            "review"
+          ],
+          "id": "A3",
+          "rubric": "critic catches injected error and invariant asserted"
+        },
+        {
+          "title": "Additional MCP transport",
+          "note": "The verified integration uses stdio. Evidence for a second server, Streamable HTTP, or A2A was unavailable.",
+          "files": [
+            "mcp-client"
+          ],
+          "examples": [],
+          "id": "A4",
+          "rubric": "second server, Streamable HTTP, or A2A"
+        }
+      ]
+    }
+  },
+  "files": {
+    "agent": "src/capstone/agents/action_agent.py",
+    "tools": "src/capstone/tools/definitions.py",
+    "exec": "src/capstone/tools/executor.py",
+    "actions": "src/capstone/tools/actions.py",
+    "session": "src/capstone/memory/session.py",
+    "memory": "src/capstone/memory/long_term.py",
+    "procedures": "src/capstone/memory/procedures.py",
+    "index": "src/capstone/rag/index.py",
+    "ingest": "src/capstone/rag/ingestion.py",
+    "chunks": "src/capstone/rag/chunking.py",
+    "build-index": "scripts/build_index.py",
+    "retrieve": "src/capstone/rag/retrieval.py",
+    "rerank": "src/capstone/rag/reranking.py",
+    "answer": "src/capstone/rag/answer.py",
+    "eval": "scripts/eval_m4_hybrid.py",
+    "graph": "src/capstone/workflows/graph.py",
+    "checkpoints": "src/capstone/workflows/checkpoints.py",
+    "triage": "src/capstone/agents/intake_agent.py",
+    "rag-agent": "src/capstone/agents/rag_agent.py",
+    "reviewer": "src/capstone/agents/reviewer_agent.py",
+    "mcp-client": "src/capstone/mcp/client.py",
+    "mcp-server": "src/capstone/mcp/server.py",
+    "mcp-resource": "src/capstone/mcp/resources.py"
+  },
+  "examples": {
+    "tool": {
+      "title": "Look up shipments",
+      "test": "tests/unit/test_tool_executor.py::test_shipping_tool_returns_lookup_results",
+      "input": "Call get_shipments with order_ref = ORDER-A.",
+      "outcome": "The dispatcher calls the shipment lookup. It returns either shipment records or an empty list in the same structured success shape.",
+      "steps": [
+        "Select shipment tool",
+        "Validate order reference",
+        "Run lookup",
+        "Return structured result"
+      ]
+    },
+    "invalid": {
+      "title": "Reject a malformed argument",
+      "test": "tests/unit/test_tool_executor.py::test_invalid_shipping_arguments_do_not_execute_lookup",
+      "input": "Call get_shipments with order_ref = 123 (a number).",
+      "outcome": "The dispatcher returns invalid_arguments. The shipment lookup is never executed.",
+      "steps": [
+        "Tool call",
+        "Validate arguments",
+        "Return structured error"
+      ]
+    },
+    "loop": {
+      "title": "Stop repeated requests",
+      "test": "tests/unit/test_action_agent.py::test_repeated_tool_requests_stop_at_iteration_limit",
+      "input": "Where is order ORDER-A?",
+      "outcome": "The simulated model keeps requesting the lookup. The agent returns iteration_limit when its budget is reached.",
+      "steps": [
+        "Ask model",
+        "Process tool calls",
+        "Reach cap",
+        "Explicit stop"
+      ]
+    },
+    "session": {
+      "title": "Recall the previous turn",
+      "test": "tests/unit/test_action_agent_session.py::test_m3_c1_follow_up_includes_previous_exchange",
+      "input": "Send a follow-up in the same session.",
+      "outcome": "The next model request contains the previous user and assistant messages.",
+      "steps": [
+        "Record exchange",
+        "Load bounded history",
+        "Add follow-up"
+      ]
+    },
+    "trim": {
+      "title": "Trim old turns",
+      "test": "tests/unit/test_action_agent_session.py::test_m3_c1_keeps_only_three_recent_exchanges",
+      "input": "Record more than three exchanges.",
+      "outcome": "The session history contains only the three newest exchanges.",
+      "steps": [
+        "Append exchange",
+        "Trim to three",
+        "Read history"
+      ]
+    },
+    "event": {
+      "title": "Look up a refund event",
+      "test": "tests/unit/test_long_term_memory.py::test_m3_c2_refund_lookup_tool_returns_event_only_to_owner",
+      "input": "Open a review case in chat-a. Look it up as the owner and as another customer.",
+      "outcome": "The owner receives the case and its session ID. The other customer receives an empty result.",
+      "steps": [
+        "Save event",
+        "Read with owner identity",
+        "Hide from other identity"
+      ]
+    },
+    "preference": {
+      "title": "Apply a saved preference",
+      "test": "tests/unit/test_long_term_memory.py::test_m3_c3_agent_uses_latest_preference_only_for_its_owner",
+      "input": "Save refund as the preference, then update it to replacement. Ask about a damaged item.",
+      "outcome": "Only the owner's new session receives the updated replacement preference in the model prompt.",
+      "steps": [
+        "Save preference",
+        "Update value",
+        "Start a new session",
+        "Scope to owner"
+      ]
+    },
+    "procedure": {
+      "title": "Read the current procedure",
+      "test": "tests/unit/test_procedures.py::test_m3_c4_loads_current_electronics_return_procedure",
+      "input": "Update a test electronics policy's pickup fee from ₹99 to ₹120.",
+      "outcome": "The procedure loader returns the three named sections and picks up the revised fee on its next read.",
+      "steps": [
+        "Read policy sections",
+        "Update fixture policy",
+        "Reload procedure"
+      ]
+    },
+    "index": {
+      "title": "Find a passage with its source",
+      "test": "tests/unit/test_policy_index.py::test_m3_c6_search_returns_policy_passage_and_source",
+      "input": "Index a sample policy chunk and search its vector.",
+      "outcome": "The retrieved passage keeps source and section metadata.",
+      "steps": [
+        "Chunk and metadata",
+        "Index vector",
+        "Query",
+        "Read source"
+      ]
+    },
+    "hybrid": {
+      "title": "Keep a keyword-only match",
+      "test": "tests/unit/test_m4_retrieval.py::test_hybrid_retrieval_keeps_keyword_only_hit_and_returns_reranked_order",
+      "input": "Retrieve candidates with a keyword-only passage absent from dense results.",
+      "outcome": "The hybrid result retains the keyword-only passage and returns the reranker's order.",
+      "steps": [
+        "Dense candidates",
+        "Keyword candidates",
+        "Fuse",
+        "Rerank"
+      ]
+    },
+    "rerank": {
+      "title": "Recover from malformed ranking",
+      "test": "tests/unit/test_m4_reranking.py::test_m4_reranker_retries_malformed_response_and_applies_valid_order",
+      "input": "The first reranker fixture returns malformed output.",
+      "outcome": "The reranker retries and applies the valid order returned by the second fixture.",
+      "steps": [
+        "Read first ranking",
+        "Reject malformed output",
+        "Retry",
+        "Apply valid order"
+      ]
+    },
+    "cite": {
+      "title": "Resolve a citation",
+      "test": "tests/unit/test_m4_answer.py::test_answer_uses_reranked_evidence_order_and_resolves_citation",
+      "input": "Answer using the reranked evidence provided by the test.",
+      "outcome": "The test verifies that the answer uses the reranked evidence and resolves the citation to its policy source.",
+      "steps": [
+        "Read ranked passages",
+        "Generate answer",
+        "Resolve citation"
+      ]
+    },
+    "abstain": {
+      "title": "Abstain without usable evidence",
+      "test": "tests/unit/test_m4_answer.py::test_answer_abstains_when_model_response_has_no_usable_citations",
+      "input": "The answer fixture supplies no usable citations.",
+      "outcome": "The answer function abstains.",
+      "steps": [
+        "Read answer",
+        "Validate citations",
+        "Abstain"
+      ]
+    },
+    "partial": {
+      "title": "Score a partial match",
+      "test": "tests/unit/test_m4_eval.py::test_m4_scoring_counts_one_of_two_required_clauses_as_partial_evidence",
+      "input": "Retrieve one clause for a question with two required clauses.",
+      "outcome": "The evaluator credits partial evidence and does not count the case as fully covered.",
+      "steps": [
+        "Compare sources",
+        "Score recall",
+        "Check full coverage"
+      ]
+    },
+    "auto": {
+      "title": "Auto-process an eligible refund",
+      "test": "tests/unit/test_m5_refund_graph.py::test_m5_graph_records_refund_decision[eligible-low-value]",
+      "input": "₹799 claim, calm customer, ₹2,000 app limit.",
+      "outcome": "The graph selects execute and writes the mock refund.",
+      "steps": [
+        "Assess",
+        "Route to execution",
+        "Record mock refund"
+      ]
+    },
+    "approve": {
+      "title": "Approve a paused request",
+      "test": "tests/unit/test_m5_refund_graph.py::test_m5_graph_records_refund_decision[reviewer-approves]",
+      "input": "₹2,001 claim with an authenticated reviewer approving.",
+      "outcome": "The graph pauses for approval and records the refund after resume.",
+      "steps": [
+        "Assess",
+        "Interrupt",
+        "Approve",
+        "Record mock refund"
+      ]
+    },
+    "reject": {
+      "title": "Reject a paused request",
+      "test": "tests/unit/test_m5_refund_graph.py::test_m5_graph_records_refund_decision[reviewer-rejects]",
+      "input": "₹2,001 claim with a reviewer rejection.",
+      "outcome": "The graph stops without recording a refund.",
+      "steps": [
+        "Assess",
+        "Interrupt",
+        "Reject",
+        "End"
+      ]
+    },
+    "retry": {
+      "title": "Exhaust the approval retry limit",
+      "test": "tests/unit/test_m5_refund_graph.py::test_m5_graph_records_refund_decision[reviewer-exhausts-retry-limit]",
+      "input": "A reviewer sends an invalid decision, “maybe”.",
+      "outcome": "The graph takes the bounded retry path and stops without recording a refund.",
+      "steps": [
+        "Interrupt",
+        "Invalid choice",
+        "Retry",
+        "Stop"
+      ]
+    },
+    "angry": {
+      "title": "Combine triage and stored preference",
+      "test": "tests/unit/test_m5_refund_graph.py::test_m5_graph_records_refund_decision[angry-customer-under-cap]",
+      "input": "An angry customer requests a ₹799 refund for damaged groceries.",
+      "outcome": "Validated angry sentiment sends an otherwise eligible claim to human review. The graph also loads the owner's preference and attaches policy evidence.",
+      "steps": [
+        "Typed intake",
+        "Recall preference",
+        "Assess risk",
+        "Attach policy evidence",
+        "Human approval"
+      ]
+    },
+    "restart": {
+      "title": "Resume after the process is killed",
+      "test": "tests/integration/test_m5_refund_restart.py::test_m5_refund_approval_resumes_after_process_is_killed",
+      "input": "Pause a high-value refund, terminate the process, and restart.",
+      "outcome": "The SQLite checkpoint lets a fresh process resume the same thread.",
+      "steps": [
+        "Interrupt",
+        "Persist by thread ID",
+        "Kill process",
+        "Resume from SQLite"
+      ]
+    },
+    "review": {
+      "title": "Return missing citations for revision",
+      "test": "tests/unit/test_m6_policy_review.py::test_m6_policy_review_before_human_approval",
+      "input": "Give the reviewer initially missing citations, then vary the retry result.",
+      "outcome": "Missing citations cause a bounded retry. If the retry also lacks citations, human review receives a missing-citations reason.",
+      "steps": [
+        "Retrieve evidence",
+        "Review citations",
+        "Retry if needed",
+        "Human review"
+      ]
+    },
+    "ship": {
+      "title": "Track a shipment over MCP",
+      "test": "tests/integration/test_m6_mcp_shipping.py::test_m6_shipping_lookup_over_mcp",
+      "input": "Query a shipped order, a pending order, and orders outside the customer's scope.",
+      "outcome": "The shipped order returns tracking data. The pending order returns no shipments. Denied and missing orders share the same response.",
+      "steps": [
+        "Start MCP client",
+        "Call shipment tool",
+        "Return scoped result"
+      ]
+    },
+    "resource": {
+      "title": "Read policy through MCP",
+      "test": "tests/integration/test_m6_mcp_policy_resource.py::test_m6_approval_receives_grocery_policy_over_mcp",
+      "input": "Pause a ₹2,001 grocery refund for human approval.",
+      "outcome": "The approval payload contains the MCP grocery policy resource, including fixture-checked clauses 4.1 and 5.2.",
+      "steps": [
+        "Assess refund",
+        "Read policy URI",
+        "Attach clauses to approval"
+      ]
+    },
+    "mcpapprove": {
+      "title": "Resume and approve",
+      "test": "tests/integration/test_m6_mcp_refund_execution.py::test_m6_refund_resumes_across_processes[approve]",
+      "input": "Resume the same ₹2,001 refund in a new process with approve.",
+      "outcome": "One mock refund row is recorded through MCP.",
+      "steps": [
+        "Triage",
+        "MCP order and policy",
+        "Checkpoint and interrupt",
+        "Resume",
+        "Check refund store"
+      ]
+    },
+    "mcpreject": {
+      "title": "Resume and reject",
+      "test": "tests/integration/test_m6_mcp_refund_execution.py::test_m6_refund_resumes_across_processes[reject]",
+      "input": "Resume the same ₹2,001 refund in a new process with reject.",
+      "outcome": "The workflow ends without creating a refund record.",
+      "steps": [
+        "Triage",
+        "MCP order and policy",
+        "Checkpoint and interrupt",
+        "Resume",
+        "Check refund store"
+      ]
+    }
+  }
+}

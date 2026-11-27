@@ -293,3 +293,38 @@ def test_m8_provider_rejected_request_returns_safe_502(client, monkeypatch):
         "code": "model_request_rejected",
         "message": "The AI provider could not process the request.",
     }}
+
+
+@pytest.mark.parametrize(("issue_type", "expected_status"), [
+    ("track_order", 200),
+    ("delivery_delay", 200),
+    ("refund_request", 403),
+    ("return_request", 403),
+])
+def test_m8_signed_in_demo_only_allows_read_only_tracking(
+    monkeypatch, issue_type, expected_status
+):
+    monkeypatch.setattr(api, "Settings", lambda: object())
+    monkeypatch.setattr(chat_graph, "classify_ticket", lambda message, settings: SupportTicket(
+        issue_type=issue_type, order_id="KW-O-000000", sentiment="calm", urgency="low",
+    ))
+    calls = []
+
+    def track(order_id):
+        calls.append(order_id)
+        return "Recorded shipment"
+
+    async def signed_in_demo(scope, receive, send):
+        scope = {**scope, "state": {"demo_track_order": track}}
+        await api.app(scope, receive, send)
+
+    message = {"message": "Help me with order KW-O-000000."}
+    response = TestClient(signed_in_demo).post("/chat", json=message)
+    assert response.status_code == expected_status
+    if expected_status == 200:
+        assert response.json()["route"] == "tracking"
+        assert calls == ["KW-O-000000"]
+    else:
+        assert response.json()["detail"]["code"] == "demo_action_unavailable"
+        assert not calls
+    assert TestClient(api.app).post("/chat", json=message).status_code == 401

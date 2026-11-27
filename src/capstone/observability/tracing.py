@@ -11,6 +11,7 @@ from langfuse.types import (
 from langfuse.langchain import CallbackHandler
 
 from capstone.settings import Settings
+from capstone.observability.learning import learning_step
 
 
 TRACE_IO_ATTRIBUTES = (
@@ -123,7 +124,7 @@ def trace_llm_generation(
 
     client = get_client()
 
-    with client.start_as_current_observation(
+    with learning_step("model"), client.start_as_current_observation(
         name=f"llm.{operation}",
         as_type="generation",
         model=model,
@@ -170,7 +171,7 @@ def trace_workflow_node(name: str) -> Iterator[object]:
 
     client = get_client()
 
-    with client.start_as_current_observation(
+    with learning_step(name), client.start_as_current_observation(
         name=f"node.{name}",
         as_type="span",
         metadata={

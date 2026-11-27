@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore ShopSense AI through the capstone rubric, real source, and an interactive ticket lab.">
+  <title>ShopSense AI · Learning Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="./"><span class="logo" aria-hidden="true">S</span><span>ShopSense AI<small>CAPSTONE LEARNING LAB</small></span></a>
+      <nav class="modes" aria-label="App mode">
+        <span aria-current="page">Learn</span>
+        <a href="./support/">Production</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <nav id="milestones" class="milestones" aria-label="Milestones"></nav>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">MILESTONE 1 · STRUCTURED INTAKE</p>
+        <h1>From message<br>to support ticket<span>.</span></h1>
+        <p class="intro">Follow a customer message through LiteLLM, Pydantic, and the code that uses the ticket.</p>
+      </div>
+      <div class="meter"><span>LLM calls</span><strong id="calls" aria-live="polite">0</strong><small>This page · live requests</small></div>
+    </section>
+    <div id="workspace"></div>
+    <section id="live-flow" class="live-flow" hidden>
+      <div class="panel-head">
+        <h2>Live request flow</h2>
+        <p>Run the public chat workflow with your message or a sample. The cards show each step’s input and output.</p>
+      </div>
+      <div class="body">
+        <form id="live-flow-form">
+          <label for="live-flow-message">Customer message</label>
+          <textarea id="live-flow-message" name="message" required maxlength="10000" placeholder="What fees apply to opened headphones returned due to change of mind?"></textarea>
+          <div class="actions">
+            <button type="submit" class="action" disabled>Send message</button>
+            <button type="button" class="pill" data-example="Where is my order KW-O-000950?">Use sample order</button>
+            <button type="button" class="pill" data-example="What fees apply to opened headphones returned due to change of mind?">Use policy example</button>
+          </div>
+        </form>
+        <p id="live-flow-status" role="status" class="note">Connect to the local Learn Mode server to send a message.</p>
+        <ol id="live-flow-steps" class="flow-steps" aria-label="Steps taken"></ol>
+      </div>
+    </section>
+    <footer>
+      <span>IIT Hyderabad Applied AI Capstone</span>
+      <div>
+        <a rel="noopener" target="_blank" href="https://docs.google.com/document/d/1rQt-6uqDiiQjN0TGehhlD68udX1tkIVk0b7tQDnJoik/preview">Evaluation criteria</a>
+        <a id="download" href="./shopsense-ui.zip" download>Download UI folder</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

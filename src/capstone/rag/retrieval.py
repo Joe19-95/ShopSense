@@ -7,12 +7,14 @@ from capstone.rag.embeddings import embed_texts
 from capstone.rag.index import POLICY_COLLECTION
 from capstone.rag.reranking import rerank_passages
 from capstone.settings import Settings
+from capstone.observability.learning import learning_step
 
 
 def tokenize(text: str) -> list[str]:
     return re.findall(r"\d+(?:\.\d+)+|\w+", text.lower())
 
 
+@learning_step("hybrid_retrieval")
 def retrieve_passages(
     question: str,
     client: QdrantClient,
