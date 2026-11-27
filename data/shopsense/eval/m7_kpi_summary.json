@@ -1,0 +1,23 @@
+{
+  "captured_at": "2026-11-22T18:02:07.400900+00:00",
+  "observability": {
+    "source": "Langfuse dashboard",
+    "model": "gemini/gemini-flash-lite-latest",
+    "total_tokens_observed": 1490,
+    "total_cost_usd_observed": 0.000675,
+    "latency_p95_seconds": {
+      "mcp.get_order": 3.28,
+      "lookup_order": 3.26,
+      "assess_refund": 0.01
+    }
+  },
+  "reliability": {
+    "source": "data\\shopsense\\eval\\m7_fault_results.json",
+    "seed": 42,
+    "run_count": 30,
+    "dependency_success_rate": 0.6333,
+    "fallback_rate": 0.3667,
+    "unhandled_failure_rate": 0.0,
+    "safe_handled_rate": 1.0
+  }
+}

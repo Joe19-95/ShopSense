@@ -1,0 +1,161 @@
+{
+  "milestone": "M2",
+  "model": "gemini/gemini-flash-lite-latest",
+  "execution_mode": "live_llm_actual_mock_business_tools",
+  "total": 5,
+  "passed": 5,
+  "results": [
+    {
+      "expected_tool": "get_order",
+      "actual_calls": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "order_ref": "KW-O-000000",
+              "customer_ref": "KW-C-00246",
+              "sku": "KW-SKU-000159",
+              "quantity": 1,
+              "order_value_inr": 2999,
+              "placed_at": "2025-09-20T19:38",
+              "payment_method": "upi",
+              "status": "delivered",
+              "delivery_promise_days": 2,
+              "actual_delivery_days": 6
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "Order `KW-O-000000` was placed on September 20, 2025, at 19:38 via UPI. It contains 1 item (SKU: KW-SKU-000159) with an order value of \u20b92,999. \n\nThe current status of the order is **delivered**.",
+        "iterations": 2
+      },
+      "saved_rows": {},
+      "passed": true
+    },
+    {
+      "expected_tool": "get_shipments",
+      "actual_calls": [
+        {
+          "tool": "get_shipments",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": [
+              {
+                "tracking_id": "KW-TRK-0000000",
+                "order_ref": "KW-O-000000",
+                "carrier": "Bluedart",
+                "last_scan": "delivered",
+                "last_scan_at": "2025-09-26T09:42",
+                "scan_location": "West Miketon"
+              }
+            ]
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "For order KW-O-000000, the shipment details recorded are:\n\n* **Carrier:** Bluedart\n* **Tracking ID:** KW-TRK-0000000\n* **Latest Scan:** Delivered at West Miketon on 2025-09-26 at 09:42",
+        "iterations": 2
+      },
+      "saved_rows": {},
+      "passed": true
+    },
+    {
+      "expected_tool": "estimate_damaged_refund",
+      "actual_calls": [
+        {
+          "tool": "estimate_damaged_refund",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "estimate_calculated",
+              "order_ref": "KW-O-000000",
+              "provisional_amount_inr": "2999.00",
+              "currency": "INR",
+              "message": "This estimate applies if the damaged-item claim qualifies."
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "For order KW-O-000000, the estimated refund for a qualifying damaged-item claim is **2,999.00 INR**. \n\nPlease note that this is a provisional estimate and is conditional on the claim qualifying upon review. If you would like to go ahead and start a refund request for this damaged item, please let me know!",
+        "iterations": 2
+      },
+      "saved_rows": {},
+      "passed": true
+    },
+    {
+      "expected_tool": "request_damaged_refund",
+      "actual_calls": [
+        {
+          "tool": "request_damaged_refund",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "requires_approval",
+              "message": "The amount exceeds the automated refund limit.",
+              "order_ref": "KW-O-000000",
+              "provisional_amount_inr": "2999.00",
+              "currency": "INR",
+              "case_id": 1
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "A refund request for the damaged item on order KW-O-000000 has been submitted for manual review because the amount exceeds the automated refund limit. \n\n* **Case ID:** 1\n* **Status:** Requires approval\n* **Provisional Amount:** \u20b92,999.00",
+        "iterations": 2
+      },
+      "saved_rows": {
+        "refund_review_cases": 1
+      },
+      "passed": true
+    },
+    {
+      "expected_tool": "request_replacement",
+      "actual_calls": [
+        {
+          "tool": "request_replacement",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "requested",
+              "order_ref": "KW-O-000000",
+              "case_id": 1,
+              "message": "The replacement request was recorded for manual review."
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "Your replacement request for order KW-O-000000 has been successfully recorded for manual review. Your case ID is 1, and the current status is requested.",
+        "iterations": 2
+      },
+      "saved_rows": {
+        "replacement_requests": 1
+      },
+      "passed": true
+    }
+  ]
+}

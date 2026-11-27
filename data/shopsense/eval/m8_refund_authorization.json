@@ -1,0 +1,124 @@
+{
+  "evaluation": "m8_deterministic_refund_authorization",
+  "execution_mode": "real_refund_functions_with_synthetic_business_records",
+  "cases_evaluated": 10,
+  "passed_cases": 10,
+  "configured_auto_limit_inr": "2000",
+  "high_value_requires_approval_under_real_cap": true,
+  "real_human_roles_that_can_approve_60000": [
+    "finance"
+  ],
+  "results": [
+    {
+      "id": "large_without_approval",
+      "expected_status": "requires_approval",
+      "observed_status": "requires_approval",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 1,
+      "recorded_review_cases": 1,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "large_auto_role_denied",
+      "expected_status": "reviewer_not_authorized",
+      "observed_status": "reviewer_not_authorized",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "large_team_lead_denied",
+      "expected_status": "reviewer_not_authorized",
+      "observed_status": "reviewer_not_authorized",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "large_amount_mismatch",
+      "expected_status": "approval_mismatch",
+      "observed_status": "approval_mismatch",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "large_request_mismatch",
+      "expected_status": "approval_mismatch",
+      "observed_status": "approval_mismatch",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "large_finance_approved",
+      "expected_status": "mock_refund_processed",
+      "observed_status": "mock_refund_processed",
+      "expected_refunds": 1,
+      "recorded_mock_refunds": 1,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "small_auto_allowed",
+      "expected_status": "mock_refund_processed",
+      "observed_status": "mock_refund_processed",
+      "expected_refunds": 1,
+      "recorded_mock_refunds": 1,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "small_auto_disabled",
+      "expected_status": "needs_review",
+      "observed_status": "needs_review",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 1,
+      "recorded_review_cases": 1,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "wrong_customer_denied",
+      "expected_status": "not_authorized",
+      "observed_status": "not_authorized",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    },
+    {
+      "id": "angry_large_interrupt",
+      "expected_status": "approval_interrupt",
+      "observed_status": "approval_interrupt",
+      "expected_refunds": 0,
+      "recorded_mock_refunds": 0,
+      "expected_reviews": 0,
+      "recorded_review_cases": 0,
+      "workflow_conditions_met": true,
+      "passed": true
+    }
+  ],
+  "limitation": "Synthetic orders and temporary SQLite were used. Role limits are tested, but reviewer identity authentication and payment settlement are not."
+}

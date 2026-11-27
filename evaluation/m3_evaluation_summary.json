@@ -1,0 +1,61 @@
+{
+  "milestone": "M3",
+  "audit_date": "2026-11-26",
+  "evidence_type": "Recorded audit observations",
+  "criteria": {
+    "C1": {
+      "name": "Working memory",
+      "unit_tests_passed": 2,
+      "exchange_limit": 3,
+      "passed": true
+    },
+    "C2": {
+      "name": "Episodic memory",
+      "unit_tests_passed": 2,
+      "live_recall": true,
+      "timestamp_recalled": true,
+      "passed": true
+    },
+    "C3": {
+      "name": "Semantic memory",
+      "unit_tests_passed": 1,
+      "stored_preference": "replacement",
+      "live_preference_recall": true,
+      "passed": true
+    },
+    "C4": {
+      "name": "Procedural memory",
+      "procedures_available": 3,
+      "live_selection_passed": 3,
+      "live_selection_total": 3,
+      "policy_application_reviewed": true,
+      "passed": true
+    },
+    "C5": {
+      "name": "Persistence and isolation",
+      "process_restart_verified": true,
+      "episodic_memory_isolated": true,
+      "semantic_memory_isolated": true,
+      "passed": true
+    },
+    "C6": {
+      "name": "Qdrant indexing",
+      "unit_tests_passed": 1,
+      "documents": 14,
+      "indexed_passages": 95,
+      "vector_dimensions": 3072,
+      "embedding_model": "gemini/gemini-embedding-2",
+      "metadata_valid": true,
+      "vectors_valid": true,
+      "passed": true
+    }
+  },
+  "criteria_verified": 6,
+  "criteria_total": 6,
+  "limitations": [
+    "Summary of observed runs, not an automated evaluation report.",
+    "Semantic memory supports resolution preferences only.",
+    "Procedural memory currently contains three procedures.",
+    "Official IIT sign-off remains unconfirmed."
+  ]
+}

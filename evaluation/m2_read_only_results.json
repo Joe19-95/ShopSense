@@ -1,0 +1,46 @@
+{
+  "model": "gemini/gemini-flash-lite-latest",
+  "execution_mode": "live_llm_actual_mock_business_tools",
+  "total": 2,
+  "passed": 2,
+  "results": [
+    {
+      "message": "What is the status of order KW-O-000000?",
+      "expected_tool": "get_order",
+      "actual_calls": [
+        {
+          "tool": "get_order",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "ok": true
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "Order KW-O-000000 was placed on September 20, 2025, at 19:38 and its current status is **delivered**.",
+        "iterations": 2
+      },
+      "passed": true
+    },
+    {
+      "message": "What is the carrier and tracking ID for order KW-O-000000?",
+      "expected_tool": "get_shipments",
+      "actual_calls": [
+        {
+          "tool": "get_shipments",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "ok": true
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "For order **KW-O-000000**, here are the shipment tracking details:\n\n* **Carrier:** Bluedart\n* **Tracking ID:** KW-TRK-0000000\n* **Latest Scan:** Delivered (at West Miketon on 2025-09-26 at 09:42)",
+        "iterations": 2
+      },
+      "passed": true
+    }
+  ]
+}

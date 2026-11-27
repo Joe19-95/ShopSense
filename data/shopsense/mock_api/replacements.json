@@ -1,0 +1,668 @@
+[
+  {
+    "replacement_id": "KW-RP-00001",
+    "order_ref": "KW-O-000015",
+    "reason": "quality",
+    "requested_on": "2025-08-27",
+    "status": "approved",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00002",
+    "order_ref": "KW-O-000041",
+    "reason": "damaged",
+    "requested_on": "2025-08-27",
+    "status": "approved",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00003",
+    "order_ref": "KW-O-000071",
+    "reason": "wrong_item",
+    "requested_on": "2026-05-10",
+    "status": "approved",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00004",
+    "order_ref": "KW-O-000083",
+    "reason": "damaged",
+    "requested_on": "2026-05-22",
+    "status": "rejected",
+    "approved_by": "finance",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00005",
+    "order_ref": "KW-O-000089",
+    "reason": "quality",
+    "requested_on": "2025-06-14",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00006",
+    "order_ref": "KW-O-000137",
+    "reason": "damaged",
+    "requested_on": "2025-07-29",
+    "status": "rejected",
+    "approved_by": "team_lead",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00007",
+    "order_ref": "KW-O-000192",
+    "reason": "wrong_item",
+    "requested_on": "2025-09-28",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00008",
+    "order_ref": "KW-O-000197",
+    "reason": "quality",
+    "requested_on": "2026-02-23",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00009",
+    "order_ref": "KW-O-000214",
+    "reason": "damaged",
+    "requested_on": "2025-09-29",
+    "status": "approved",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00010",
+    "order_ref": "KW-O-000217",
+    "reason": "damaged",
+    "requested_on": "2025-12-28",
+    "status": "delivered",
+    "approved_by": "auto",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00011",
+    "order_ref": "KW-O-000228",
+    "reason": "damaged",
+    "requested_on": "2026-05-23",
+    "status": "approved",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00012",
+    "order_ref": "KW-O-000242",
+    "reason": "damaged",
+    "requested_on": "2025-08-31",
+    "status": "dispatched",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00013",
+    "order_ref": "KW-O-000250",
+    "reason": "wrong_item",
+    "requested_on": "2025-10-10",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00014",
+    "order_ref": "KW-O-000271",
+    "reason": "quality",
+    "requested_on": "2026-02-10",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00015",
+    "order_ref": "KW-O-000279",
+    "reason": "quality",
+    "requested_on": "2025-08-11",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00016",
+    "order_ref": "KW-O-000284",
+    "reason": "wrong_item",
+    "requested_on": "2025-11-03",
+    "status": "rejected",
+    "approved_by": "team_lead",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00017",
+    "order_ref": "KW-O-000287",
+    "reason": "damaged",
+    "requested_on": "2025-11-27",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00018",
+    "order_ref": "KW-O-000312",
+    "reason": "quality",
+    "requested_on": "2026-06-20",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00019",
+    "order_ref": "KW-O-000343",
+    "reason": "damaged",
+    "requested_on": "2026-04-10",
+    "status": "approved",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00020",
+    "order_ref": "KW-O-000360",
+    "reason": "quality",
+    "requested_on": "2026-03-18",
+    "status": "rejected",
+    "approved_by": "ops_manager",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00021",
+    "order_ref": "KW-O-000399",
+    "reason": "quality",
+    "requested_on": "2026-04-22",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00022",
+    "order_ref": "KW-O-000415",
+    "reason": "damaged",
+    "requested_on": "2025-10-02",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00023",
+    "order_ref": "KW-O-000420",
+    "reason": "damaged",
+    "requested_on": "2026-04-30",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00024",
+    "order_ref": "KW-O-000431",
+    "reason": "wrong_item",
+    "requested_on": "2026-07-01",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00025",
+    "order_ref": "KW-O-000464",
+    "reason": "quality",
+    "requested_on": "2025-09-17",
+    "status": "delivered",
+    "approved_by": "auto",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00026",
+    "order_ref": "KW-O-000506",
+    "reason": "wrong_item",
+    "requested_on": "2025-10-30",
+    "status": "approved",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00027",
+    "order_ref": "KW-O-000517",
+    "reason": "quality",
+    "requested_on": "2025-07-01",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00028",
+    "order_ref": "KW-O-000524",
+    "reason": "quality",
+    "requested_on": "2026-04-21",
+    "status": "rejected",
+    "approved_by": "finance",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00029",
+    "order_ref": "KW-O-000525",
+    "reason": "wrong_item",
+    "requested_on": "2026-01-05",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00030",
+    "order_ref": "KW-O-000550",
+    "reason": "quality",
+    "requested_on": "2026-06-11",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00031",
+    "order_ref": "KW-O-000565",
+    "reason": "damaged",
+    "requested_on": "2025-06-25",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00032",
+    "order_ref": "KW-O-000577",
+    "reason": "damaged",
+    "requested_on": "2026-03-10",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00033",
+    "order_ref": "KW-O-000591",
+    "reason": "quality",
+    "requested_on": "2025-07-29",
+    "status": "rejected",
+    "approved_by": "agent",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00034",
+    "order_ref": "KW-O-000638",
+    "reason": "warranty",
+    "requested_on": "2025-08-30",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00035",
+    "order_ref": "KW-O-000663",
+    "reason": "damaged",
+    "requested_on": "2026-01-02",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00036",
+    "order_ref": "KW-O-000671",
+    "reason": "damaged",
+    "requested_on": "2026-02-09",
+    "status": "dispatched",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00037",
+    "order_ref": "KW-O-000685",
+    "reason": "wrong_item",
+    "requested_on": "2025-08-16",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00038",
+    "order_ref": "KW-O-000687",
+    "reason": "quality",
+    "requested_on": "2025-06-29",
+    "status": "approved",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00039",
+    "order_ref": "KW-O-000713",
+    "reason": "damaged",
+    "requested_on": "2026-01-25",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00040",
+    "order_ref": "KW-O-000851",
+    "reason": "wrong_item",
+    "requested_on": "2026-05-29",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00041",
+    "order_ref": "KW-O-000873",
+    "reason": "damaged",
+    "requested_on": "2026-05-12",
+    "status": "approved",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00042",
+    "order_ref": "KW-O-000876",
+    "reason": "wrong_item",
+    "requested_on": "2026-02-17",
+    "status": "rejected",
+    "approved_by": "agent",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00043",
+    "order_ref": "KW-O-000904",
+    "reason": "wrong_item",
+    "requested_on": "2025-07-15",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00044",
+    "order_ref": "KW-O-000918",
+    "reason": "wrong_item",
+    "requested_on": "2026-07-18",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00045",
+    "order_ref": "KW-O-000923",
+    "reason": "damaged",
+    "requested_on": "2026-04-13",
+    "status": "dispatched",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00046",
+    "order_ref": "KW-O-000954",
+    "reason": "damaged",
+    "requested_on": "2026-01-06",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00047",
+    "order_ref": "KW-O-000980",
+    "reason": "damaged",
+    "requested_on": "2025-10-14",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00048",
+    "order_ref": "KW-O-000990",
+    "reason": "wrong_item",
+    "requested_on": "2026-06-05",
+    "status": "delivered",
+    "approved_by": "auto",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00049",
+    "order_ref": "KW-O-001011",
+    "reason": "damaged",
+    "requested_on": "2026-02-22",
+    "status": "delivered",
+    "approved_by": "auto",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00050",
+    "order_ref": "KW-O-001053",
+    "reason": "damaged",
+    "requested_on": "2025-12-12",
+    "status": "delivered",
+    "approved_by": "auto",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00051",
+    "order_ref": "KW-O-001134",
+    "reason": "quality",
+    "requested_on": "2026-02-21",
+    "status": "rejected",
+    "approved_by": "finance",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00052",
+    "order_ref": "KW-O-001219",
+    "reason": "warranty",
+    "requested_on": "2026-06-07",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00053",
+    "order_ref": "KW-O-001241",
+    "reason": "quality",
+    "requested_on": "2026-03-12",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00054",
+    "order_ref": "KW-O-001267",
+    "reason": "damaged",
+    "requested_on": "2025-08-22",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00055",
+    "order_ref": "KW-O-001274",
+    "reason": "quality",
+    "requested_on": "2025-11-12",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00056",
+    "order_ref": "KW-O-001296",
+    "reason": "damaged",
+    "requested_on": "2026-07-26",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00057",
+    "order_ref": "KW-O-001304",
+    "reason": "quality",
+    "requested_on": "2026-04-06",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00058",
+    "order_ref": "KW-O-001323",
+    "reason": "quality",
+    "requested_on": "2026-07-30",
+    "status": "rejected",
+    "approved_by": "agent",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00059",
+    "order_ref": "KW-O-001324",
+    "reason": "warranty",
+    "requested_on": "2025-12-28",
+    "status": "approved",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00060",
+    "order_ref": "KW-O-001326",
+    "reason": "quality",
+    "requested_on": "2025-07-16",
+    "status": "approved",
+    "approved_by": "auto",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00061",
+    "order_ref": "KW-O-001336",
+    "reason": "quality",
+    "requested_on": "2026-02-25",
+    "status": "dispatched",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00062",
+    "order_ref": "KW-O-001340",
+    "reason": "quality",
+    "requested_on": "2026-05-25",
+    "status": "delivered",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00063",
+    "order_ref": "KW-O-001342",
+    "reason": "warranty",
+    "requested_on": "2025-09-18",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00064",
+    "order_ref": "KW-O-001352",
+    "reason": "damaged",
+    "requested_on": "2025-09-17",
+    "status": "delivered",
+    "approved_by": "finance",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00065",
+    "order_ref": "KW-O-001367",
+    "reason": "quality",
+    "requested_on": "2026-05-05",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00066",
+    "order_ref": "KW-O-001369",
+    "reason": "quality",
+    "requested_on": "2026-01-29",
+    "status": "approved",
+    "approved_by": "agent",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00067",
+    "order_ref": "KW-O-001375",
+    "reason": "wrong_item",
+    "requested_on": "2026-05-20",
+    "status": "rejected",
+    "approved_by": "team_lead",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00068",
+    "order_ref": "KW-O-001379",
+    "reason": "damaged",
+    "requested_on": "2025-11-26",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00069",
+    "order_ref": "KW-O-001388",
+    "reason": "quality",
+    "requested_on": "2026-02-06",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00070",
+    "order_ref": "KW-O-001412",
+    "reason": "damaged",
+    "requested_on": "2026-02-15",
+    "status": "requested",
+    "approved_by": null,
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00071",
+    "order_ref": "KW-O-001426",
+    "reason": "quality",
+    "requested_on": "2025-08-07",
+    "status": "rejected",
+    "approved_by": "ops_manager",
+    "rejection_reason": "outside_claim_period"
+  },
+  {
+    "replacement_id": "KW-RP-00072",
+    "order_ref": "KW-O-001439",
+    "reason": "warranty",
+    "requested_on": "2026-07-17",
+    "status": "delivered",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00073",
+    "order_ref": "KW-O-001459",
+    "reason": "quality",
+    "requested_on": "2025-09-24",
+    "status": "delivered",
+    "approved_by": "ops_manager",
+    "rejection_reason": null
+  },
+  {
+    "replacement_id": "KW-RP-00074",
+    "order_ref": "KW-O-001477",
+    "reason": "damaged",
+    "requested_on": "2026-02-05",
+    "status": "dispatched",
+    "approved_by": "team_lead",
+    "rejection_reason": null
+  }
+]

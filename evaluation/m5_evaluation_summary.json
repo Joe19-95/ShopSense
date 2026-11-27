@@ -1,0 +1,114 @@
+{
+  "milestone": "M5",
+  "status": "audit_completed",
+  "criteria": {
+    "M5.C1": {
+      "status": "passed",
+      "typed_state": true,
+      "reducers_verified": true,
+      "tests_passed": 6,
+      "duration_seconds": 20.91
+    },
+    "M5.C2": {
+      "status": "passed",
+      "deterministic_routing": true,
+      "new_regression_tests": 5,
+      "tests_passed": 14,
+      "duration_seconds": 18.02
+    },
+    "M5.C3": {
+      "status": "passed",
+      "max_policy_retries": 1,
+      "max_invalid_approval_attempts": 2,
+      "recursion_limit": 12,
+      "tests_passed": 4,
+      "duration_seconds": 26.98
+    },
+    "M5.C4": {
+      "status": "passed",
+      "checkpointer": "SQLite",
+      "fresh_process_resume": true,
+      "forced_process_termination_resume": true,
+      "tests_passed": 2,
+      "duration_seconds": 129.88
+    },
+    "M5.C5": {
+      "status": "passed",
+      "approval_and_rejection": true,
+      "reviewer_authority_validation": true,
+      "amount_revalidation": true,
+      "duplicate_refund_prevention": true,
+      "new_regression_tests": 3,
+      "tests_passed": 11,
+      "duration_seconds": 21.46
+    },
+    "M5.C6": {
+      "status": "passed",
+      "reuses_m1_intake": true,
+      "reuses_m2_tools": true,
+      "reuses_m3_memory": true,
+      "reuses_m4_rag": true,
+      "tests_passed": 15,
+      "duration_seconds": 16.79
+    }
+  },
+  "advanced_criteria": {
+    "M5.A1": "not_met",
+    "M5.A2": "met",
+    "M5.A3": "not_met",
+    "M5.A4": "met"
+  },
+  "consolidated_tests": {
+    "passed": 45,
+    "failed": 0,
+    "duration_seconds": 83.26,
+    "executed_before_intake_prompt_correction": true
+  },
+  "live_demo": {
+    "script": "scripts/demo_m5_workflow.py",
+    "passed": 2,
+    "failed": 0,
+    "live_llm": true,
+    "live_rag": true,
+    "persistent_memory": true,
+    "sqlite_checkpoint_reopen": true,
+    "synthetic_business_records": true,
+    "approved_refund_rows": 1,
+    "rejected_refund_rows": 0
+  },
+  "implementation_fixes": [
+    {
+      "file": "prompts/intake.md",
+      "defect": "Explicit refund request classified as damaged_delivery",
+      "fix": "Intent precedence rules and contrasting examples",
+      "live_regression_tests_passed": 5,
+      "integrated_demo_verified": true
+    }
+  ],
+  "cross_milestone_regression": {
+    "milestone": "M1",
+    "validated_responses": "5/5",
+    "intent_matches": "4/5",
+    "sentiment_matches": "4/5",
+    "order_id_matches": "5/5",
+    "urgency_matches": "4/5",
+    "separate_urgency_evaluation": {
+      "initial_matches": "4/5",
+      "provider_failures": 1,
+      "failed_case_retest": "passed"
+    },
+    "known_mismatch": {
+      "record_id": "SHOPSENSE-00002",
+      "expected_intent": "track_order",
+      "observed_intent": "refund_request",
+      "expected_urgency": "medium",
+      "observed_urgency": "high",
+      "assessment": "Mixed-intent message; urgency discrepancy remains"
+    },
+    "additional_prompt_changes_required": false
+  },
+  "mandatory_criteria_passed": 6,
+  "advanced_criteria_met": 2,
+  "estimated_rubric_level": 4,
+  "official_evaluator_signoff": "pending"
+}

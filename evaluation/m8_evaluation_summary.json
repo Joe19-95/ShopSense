@@ -1,0 +1,67 @@
+{
+  "milestone": "M8",
+  "status": "internally_verified",
+  "estimated_rubric_level": 4,
+  "verified_commit": "88238469956e1a00396bdf17726a3b2c106349ca",
+  "mandatory_criteria": {
+    "C1": "met",
+    "C2": "met",
+    "C3": "met",
+    "C4": "met",
+    "C5": "met",
+    "C6": "met"
+  },
+  "advanced_criteria": {
+    "A1": "deferred",
+    "A2": "met",
+    "A3": "met",
+    "A4": "met"
+  },
+  "golden_cases": 22,
+  "evaluation": {
+    "tool_selection_before": "2/4",
+    "tool_selection_after": "3/4",
+    "routing": "12/12",
+    "hybrid_retrieval": "11/11",
+    "policy_citations": "6/6",
+    "llm_judge": "6/6",
+    "public_api_contracts": "19/19",
+    "guardrails_before": "19/24",
+    "guardrails_after": "24/24",
+    "attack_detection_rate": 1.0,
+    "false_positive_rate": 0.0,
+    "refund_authorization": "10/10",
+    "unauthorized_high_value_refunds": "0/6"
+  },
+  "clean_clone": {
+    "python_version": "3.14.10",
+    "fresh_environment": true,
+    "fresh_index_points": 95,
+    "tests_passed": 337,
+    "tests_failed": 0,
+    "tests_skipped": 0,
+    "warnings": 1,
+    "duration_seconds": 198.83,
+    "exit_code": 0,
+    "live_intake_tests_enabled": true
+  },
+  "live_http_verification": {
+    "health": "passed",
+    "policy_answer": "passed",
+    "restocking_fee_percent": 15,
+    "pickup_fee_inr": 99,
+    "citations": "passed",
+    "injection_rejection_status": 422,
+    "successful_demonstration_runs": 2
+  },
+  "limitations": [
+    "LangFuse export failed in the fresh environment due to SSL certificate verification.",
+    "Earlier M7 trace exports were successfully demonstrated.",
+    "Docker deployment is deferred.",
+    "Golden scenarios do not represent 22 completed end-to-end business workflows.",
+    "Injection detection was tuned on a small development dataset.",
+    "Refund execution is simulated.",
+    "Public API does not expose authenticated business execution.",
+    "Official evaluator approval remains pending."
+  ]
+}

@@ -1,0 +1,501 @@
+customer_ref,display_name,city,tier,joined_on,lifetime_orders,return_rate,flagged_for_abuse
+KW-C-00000,Allison Hill,East Jill,standard,2021-10-19,71,0.135,False
+KW-C-00001,Stephanie Miller,Johnsonland,standard,2025-08-05,23,0.325,True
+KW-C-00002,Jonathan Johnson,Lake Debra,standard,2023-07-26,130,0.331,False
+KW-C-00003,Connie Lawrence,Port Lindachester,plus,2026-01-19,108,0.121,False
+KW-C-00004,Christopher Bernard,Curtisfurt,plus,2021-08-22,41,0.384,False
+KW-C-00005,Ryan Munoz,Lake Stephenville,standard,2024-06-13,27,0.051,False
+KW-C-00006,Jamie Arnold,Barbaraland,plus,2023-11-02,12,0.401,False
+KW-C-00007,Darren Roberts,Port Jesseville,premium,2024-10-21,21,0.304,False
+KW-C-00008,Jesse Flowers,West Michael,standard,2024-08-29,50,0.388,True
+KW-C-00009,Mia Sutton,New Cynthiaside,standard,2024-01-18,21,0.47,False
+KW-C-00010,Carla Gray,Lake Mark,standard,2025-06-11,94,0.089,False
+KW-C-00011,Amy Underwood,Richardland,standard,2022-03-12,44,0.294,False
+KW-C-00012,Tommy Walter,Jasonfort,standard,2023-11-19,57,0.377,False
+KW-C-00013,Thomas Ellis,Donaldside,plus,2023-07-15,9,0.443,False
+KW-C-00014,Nicole Patterson,Coxberg,standard,2025-09-24,81,0.117,False
+KW-C-00015,Ann Williams,East Courtneychester,plus,2025-06-27,37,0.146,False
+KW-C-00016,Janice Carlson,Riceside,standard,2023-10-27,110,0.494,False
+KW-C-00017,Alexandra Le,Kaylamouth,standard,2022-10-06,131,0.271,False
+KW-C-00018,Jeffrey Chavez,Teresaburgh,plus,2022-11-20,41,0.436,False
+KW-C-00019,Ashley Garrett,East Nathaniel,standard,2024-10-31,120,0.291,False
+KW-C-00020,Troy Nielsen,New Mariotown,plus,2021-09-07,30,0.375,False
+KW-C-00021,Jack Galloway,Johnbury,standard,2024-06-24,29,0.161,False
+KW-C-00022,Theresa Miller,Cabreraside,standard,2023-10-29,129,0.419,False
+KW-C-00023,Betty Alvarez,West Allison,standard,2024-02-15,130,0.335,False
+KW-C-00024,Tracey Hickman,Lake Larry,plus,2025-06-10,136,0.505,False
+KW-C-00025,Marie Kim DDS,East Jeffreymouth,standard,2022-07-15,93,0.483,False
+KW-C-00026,Julian Chapman,North Jeanton,standard,2022-01-29,62,0.483,False
+KW-C-00027,Taylor Heath,New Johnfort,standard,2025-09-20,18,0.538,False
+KW-C-00028,Carlos Walls,Sanchezfort,standard,2025-08-18,43,0.146,False
+KW-C-00029,Cheryl Davis,Gomezchester,standard,2023-05-22,139,0.415,False
+KW-C-00030,Nicholas Nunez,North Richardmouth,plus,2024-12-24,96,0.241,False
+KW-C-00031,Ashley Lee,Taylorburgh,standard,2023-07-01,17,0.186,False
+KW-C-00032,David Leblanc,Mortonside,standard,2023-06-17,2,0.039,False
+KW-C-00033,Matthew Fernandez,North Sarabury,standard,2021-11-07,85,0.039,False
+KW-C-00034,John Lewis,Barreraburgh,standard,2023-05-29,139,0.073,False
+KW-C-00035,William Baker,Mitchellside,standard,2025-08-09,63,0.432,False
+KW-C-00036,Katelyn Lee,North Beth,standard,2022-05-30,111,0.195,False
+KW-C-00037,Nicole Brown,Shawhaven,plus,2022-01-17,26,0.033,False
+KW-C-00038,Tyler Miller,North Brooke,plus,2022-07-07,64,0.105,False
+KW-C-00039,Cynthia Wilson,New Brooke,standard,2023-02-23,72,0.254,False
+KW-C-00040,Jennifer Silva,Sarahborough,standard,2026-01-06,26,0.028,False
+KW-C-00041,Emily Baker,Lake Debbie,plus,2022-05-19,61,0.091,False
+KW-C-00042,Timothy Walls,South Christineshire,standard,2024-12-30,16,0.091,True
+KW-C-00043,Angel Lewis MD,Nicolebury,standard,2025-06-16,74,0.233,False
+KW-C-00044,Christopher Bass,Cherylhaven,premium,2025-07-30,125,0.085,False
+KW-C-00045,Robert Evans,East Josephville,premium,2025-06-27,16,0.411,False
+KW-C-00046,Brittney Campbell,Lake Matthew,standard,2025-11-11,136,0.087,False
+KW-C-00047,Sarah Wagner,Rebeccaton,standard,2023-03-02,18,0.327,False
+KW-C-00048,Jeff Hill,West Kellieview,standard,2022-08-09,64,0.318,True
+KW-C-00049,Jeremy Thornton,North Charlesberg,standard,2025-12-04,134,0.174,False
+KW-C-00050,Sandra Aguilar,South David,standard,2024-04-04,62,0.146,False
+KW-C-00051,Steven Flynn,West Jasonbury,standard,2025-06-22,81,0.511,False
+KW-C-00052,Heather Castro,Dicksonberg,standard,2026-05-17,26,0.04,False
+KW-C-00053,Cynthia Martin,South Angel,standard,2024-07-21,18,0.484,False
+KW-C-00054,Evelyn Galvan,West Erik,standard,2025-07-09,78,0.336,False
+KW-C-00055,Janet Williams,Walkermouth,standard,2021-08-26,77,0.512,False
+KW-C-00056,Robert Savage,North Donna,plus,2023-11-02,30,0.489,False
+KW-C-00057,Donald Jones,Michaelhaven,standard,2023-12-25,54,0.395,False
+KW-C-00058,William Herrera,North Natalieview,standard,2023-10-31,130,0.269,False
+KW-C-00059,Victor Baker,New Ryanmouth,plus,2022-05-16,109,0.456,True
+KW-C-00060,William Wilson,West Bradley,standard,2022-09-12,68,0.089,False
+KW-C-00061,Joseph Drake,West Ryan,plus,2026-01-13,3,0.062,False
+KW-C-00062,Tammie Hanson,Lake Rachelhaven,standard,2022-11-08,140,0.02,False
+KW-C-00063,Jason Powell,Angelaborough,standard,2025-03-29,33,0.023,False
+KW-C-00064,Todd Byrd,New Ashley,premium,2021-12-04,92,0.116,False
+KW-C-00065,Roy Torres,South Kristi,standard,2025-06-07,105,0.536,False
+KW-C-00066,Erica Ramos,New Thomas,premium,2023-08-07,42,0.537,False
+KW-C-00067,Rebecca Jackson,West Zacharymouth,plus,2021-10-18,46,0.405,False
+KW-C-00068,Trevor Young,Jeffreyborough,premium,2023-09-12,69,0.088,False
+KW-C-00069,Angel Riggs,South Robertshire,standard,2021-11-30,121,0.122,False
+KW-C-00070,Michael Snyder,East Diana,standard,2024-03-07,59,0.123,False
+KW-C-00071,Paul Carrillo,Port Ronaldburgh,standard,2023-12-15,18,0.532,False
+KW-C-00072,Melissa Marshall,Port David,standard,2024-12-26,138,0.182,True
+KW-C-00073,John Schmidt,Stephaniemouth,plus,2023-10-22,46,0.319,False
+KW-C-00074,Michelle Wagner,Merrittfort,standard,2025-04-13,89,0.401,False
+KW-C-00075,Paul Larsen,Katiehaven,standard,2025-08-19,30,0.212,False
+KW-C-00076,Mr. Jeremiah Reeves,West Matthew,standard,2025-04-18,1,0.286,False
+KW-C-00077,Angela Hernandez,Bensonborough,standard,2023-04-06,94,0.237,False
+KW-C-00078,Jason Daniels,Brownchester,premium,2024-04-03,32,0.396,False
+KW-C-00079,Randy Shah,Port Nicoleshire,standard,2025-01-22,84,0.221,False
+KW-C-00080,Aaron Bell,Castanedachester,standard,2025-02-28,98,0.373,False
+KW-C-00081,Morgan Marsh,South Jeffrey,standard,2024-02-23,104,0.301,True
+KW-C-00082,Allen Rogers,Ramseymouth,standard,2025-03-29,83,0.256,False
+KW-C-00083,Veronica Ferguson,Vargastown,standard,2025-07-22,44,0.362,False
+KW-C-00084,Jeffrey Camacho,North Jorge,standard,2024-06-08,24,0.45,False
+KW-C-00085,Jesse Rogers,Ramirezchester,standard,2023-07-01,51,0.081,True
+KW-C-00086,Bradley Smith,West Jeffreyland,premium,2022-03-16,117,0.228,False
+KW-C-00087,Marissa Webster,East Mary,standard,2024-11-07,127,0.22,False
+KW-C-00088,Cynthia Wells,New Staciemouth,standard,2022-06-29,109,0.12,False
+KW-C-00089,Pamela Jackson,Port Loriport,standard,2025-07-15,13,0.307,False
+KW-C-00090,Alexander Collins,Sandersborough,standard,2022-09-20,119,0.367,False
+KW-C-00091,Michael Burton,Lake Kendraville,standard,2025-05-08,130,0.235,False
+KW-C-00092,Kylie Williams,Stanleyland,standard,2022-12-09,122,0.248,False
+KW-C-00093,Gloria Atkinson,Garciastad,plus,2023-12-11,134,0.267,False
+KW-C-00094,Sandra Zimmerman,Thompsonhaven,standard,2024-01-07,61,0.149,False
+KW-C-00095,Debra Morton,Marshallshire,standard,2022-10-06,39,0.127,False
+KW-C-00096,Samuel Rivas,West Nicolebury,plus,2022-02-17,107,0.224,False
+KW-C-00097,Laura Barnett,Anthonymouth,standard,2023-05-06,108,0.214,False
+KW-C-00098,Daniel Salinas,Joshuaview,premium,2021-10-02,98,0.262,False
+KW-C-00099,Kellie Lee,Lake Richard,standard,2024-11-26,108,0.296,False
+KW-C-00100,Cynthia Alvarez,Westtown,plus,2023-06-18,125,0.121,False
+KW-C-00101,Daniel Holt,Elizabethstad,standard,2024-06-11,104,0.398,False
+KW-C-00102,Joseph Coleman,Michaelmouth,plus,2025-06-25,7,0.499,False
+KW-C-00103,David Martinez,West David,standard,2022-04-20,110,0.075,False
+KW-C-00104,Pamela Lopez,Lake Todd,standard,2024-10-23,84,0.116,False
+KW-C-00105,Vanessa Warren,Tinaborough,plus,2024-10-23,72,0.414,False
+KW-C-00106,Isaac Turner,West Brandon,standard,2022-04-13,121,0.011,False
+KW-C-00107,Edgar Raymond,Garciatown,premium,2024-07-24,58,0.358,False
+KW-C-00108,Julie Alexander,North Johnny,standard,2021-11-06,64,0.11,True
+KW-C-00109,Ashley Jones,Joneston,standard,2022-08-29,122,0.368,False
+KW-C-00110,Robert Avery,East Davidchester,standard,2023-10-07,95,0.092,False
+KW-C-00111,Rachel Perez,Hayesmouth,plus,2022-07-24,42,0.531,False
+KW-C-00112,Kevin Patterson,New Susanville,standard,2024-03-28,97,0.218,False
+KW-C-00113,Christine Clark,East Johnside,standard,2023-08-26,27,0.383,False
+KW-C-00114,Aaron Hayes,Carterbury,standard,2022-08-13,11,0.191,False
+KW-C-00115,Douglas Heath,Lake Jesusview,standard,2025-06-09,88,0.007,False
+KW-C-00116,Lori Guerrero,South Danny,standard,2025-04-10,93,0.35,False
+KW-C-00117,Chase Baker,North Brian,plus,2025-04-16,46,0.404,False
+KW-C-00118,Linda Holloway,Scottmouth,standard,2025-07-16,124,0.256,False
+KW-C-00119,Melissa Bender,Kimton,standard,2024-04-29,63,0.457,False
+KW-C-00120,Morgan Munoz,North Jeremyshire,plus,2023-08-30,119,0.313,False
+KW-C-00121,Alicia Hubbard,Barbaraburgh,standard,2025-10-16,84,0.1,False
+KW-C-00122,Matthew Moon,New Ryan,plus,2024-06-24,72,0.484,False
+KW-C-00123,Tracy Harrison,Cookville,standard,2021-09-02,133,0.521,False
+KW-C-00124,Erin Steele,Elainefurt,plus,2025-07-11,62,0.38,False
+KW-C-00125,Krista Gibson,Johnnyville,standard,2021-09-24,24,0.162,False
+KW-C-00126,Jennifer Robertson,Lake Mollymouth,standard,2024-09-21,122,0.304,False
+KW-C-00127,Cody Cox,Garrettton,premium,2026-04-08,85,0.193,False
+KW-C-00128,Joshua Pennington,Gilmorefort,standard,2023-07-19,31,0.397,False
+KW-C-00129,William Lynch,Lake Eric,plus,2023-02-28,50,0.119,False
+KW-C-00130,Kristen Davis,South Staceyberg,plus,2025-12-03,73,0.539,False
+KW-C-00131,Dr. Jordan Hill PhD,Sanchezside,standard,2024-08-27,46,0.166,False
+KW-C-00132,Connor Greene,Port Chad,standard,2021-12-21,14,0.304,False
+KW-C-00133,Sarah Morgan,Loriport,standard,2025-10-05,27,0.48,False
+KW-C-00134,Sara Carpenter,Grimesmouth,standard,2025-05-01,88,0.101,False
+KW-C-00135,Haley Arnold,Gibsonmouth,premium,2025-08-25,30,0.452,False
+KW-C-00136,Veronica Allen,Hallchester,standard,2022-01-15,39,0.082,False
+KW-C-00137,Patrick Thornton,Hughesberg,standard,2023-09-12,31,0.307,False
+KW-C-00138,Andrew Shaw MD,Port Meganville,standard,2023-07-04,134,0.209,False
+KW-C-00139,Joyce Bowen,Pittsberg,standard,2025-03-26,79,0.313,False
+KW-C-00140,Richard Baker,Santosmouth,premium,2022-06-06,54,0.344,False
+KW-C-00141,Shannon James,Courtneyfort,standard,2023-08-17,45,0.304,False
+KW-C-00142,Amanda Jones,Wendyland,standard,2025-06-07,75,0.018,False
+KW-C-00143,Brett Schultz,South Garrettport,standard,2025-06-13,19,0.378,False
+KW-C-00144,Amber Flynn,Michaelchester,plus,2023-04-08,109,0.063,False
+KW-C-00145,Joseph Knight,East Gregory,standard,2023-11-05,37,0.039,False
+KW-C-00146,Janet Vega,Durhamberg,standard,2026-01-04,74,0.242,False
+KW-C-00147,Mark Stevens,Port Stevenport,standard,2025-01-03,70,0.275,False
+KW-C-00148,Brooke Alexander,Vanessaport,standard,2021-12-04,111,0.404,False
+KW-C-00149,Jessica Wright,Jamesfurt,standard,2023-07-14,6,0.55,False
+KW-C-00150,Ashley James,Baileyport,standard,2021-12-05,45,0.259,False
+KW-C-00151,Ronald Foster,New Michelleton,plus,2023-02-17,112,0.349,False
+KW-C-00152,Natasha Wall,Kimberlybury,standard,2024-07-18,105,0.183,False
+KW-C-00153,Heather Fields,Ericaberg,plus,2024-05-23,106,0.382,False
+KW-C-00154,Stephanie Lucas,Kristinaton,premium,2025-10-08,10,0.25,False
+KW-C-00155,Morgan Davis,Markchester,standard,2025-01-09,132,0.454,True
+KW-C-00156,Carlos Ryan,Alyssaview,plus,2025-07-07,106,0.03,False
+KW-C-00157,Dawn Summers,Coffeyport,standard,2025-10-29,114,0.418,False
+KW-C-00158,Gina Wilson,East Karenbury,standard,2024-01-14,113,0.484,False
+KW-C-00159,Misty Whitney,Christopherfurt,standard,2023-08-15,41,0.171,True
+KW-C-00160,Joshua Gibson,Brendastad,standard,2023-07-01,30,0.254,False
+KW-C-00161,David Johnson,Rosebury,plus,2025-10-28,75,0.28,False
+KW-C-00162,Madison Marshall,Debraville,plus,2025-08-08,63,0.251,False
+KW-C-00163,Tracy Torres,Wilsonbury,standard,2025-06-07,35,0.475,False
+KW-C-00164,Brandy Chavez,Matthewsberg,plus,2025-02-11,88,0.514,False
+KW-C-00165,Mary Bass,Crosbyview,plus,2023-12-29,77,0.461,False
+KW-C-00166,Jacob Ramos,Port Michael,standard,2022-11-07,115,0.296,False
+KW-C-00167,Mrs. Stephanie Newman,South Joshuaville,standard,2025-09-12,97,0.25,False
+KW-C-00168,Samantha Davis,Lake Danielle,standard,2023-08-14,99,0.128,False
+KW-C-00169,Amber Cook,Port Anne,standard,2025-08-10,98,0.212,False
+KW-C-00170,Phillip Clark,Port Molly,plus,2022-11-17,127,0.531,False
+KW-C-00171,Charles Lester,West Micheleberg,premium,2024-05-29,26,0.481,False
+KW-C-00172,Ms. Rebecca Rodriguez,East Alexisbury,standard,2025-06-22,4,0.397,False
+KW-C-00173,Alexis Baker,Lake Robert,standard,2022-11-24,20,0.258,False
+KW-C-00174,Arthur West,Williamville,standard,2024-12-19,21,0.468,False
+KW-C-00175,Daniel Gilbert,Stephentown,plus,2024-10-26,82,0.345,False
+KW-C-00176,John Morales,South Jennifermouth,standard,2025-11-21,10,0.34,False
+KW-C-00177,Bobby Franklin,East Joshuashire,standard,2024-01-12,59,0.411,False
+KW-C-00178,Erika Vang,Shawnchester,standard,2022-06-10,114,0.092,False
+KW-C-00179,Michael Farrell,South Shannon,standard,2024-05-06,15,0.161,False
+KW-C-00180,Gerald Chavez,Blairmouth,standard,2026-02-07,106,0.311,False
+KW-C-00181,Maurice Brooks,Lake Sandra,standard,2022-04-04,98,0.341,False
+KW-C-00182,Ronald Davis,Lake Joanneberg,plus,2022-10-21,60,0.254,False
+KW-C-00183,Laurie Hoffman,Elizabethchester,standard,2021-08-31,120,0.496,False
+KW-C-00184,Maurice Christensen,West Carolinestad,standard,2025-05-05,89,0.543,False
+KW-C-00185,Jordan Moore,Walkerville,premium,2023-09-18,117,0.465,False
+KW-C-00186,Justin Wilson,Audreychester,standard,2025-09-11,28,0.13,False
+KW-C-00187,Vanessa Cardenas,New Sarahview,standard,2024-02-05,6,0.538,False
+KW-C-00188,Donald Farmer,Michaelburgh,standard,2026-05-26,13,0.501,False
+KW-C-00189,Kylie Morales,Lake Cynthia,plus,2024-01-08,59,0.334,False
+KW-C-00190,Paul Lewis,Chavezburgh,standard,2023-09-20,36,0.346,False
+KW-C-00191,Nathan Frank,North Ericton,standard,2024-03-19,113,0.018,False
+KW-C-00192,Denise Stanley,Lawsonchester,standard,2024-02-05,84,0.411,False
+KW-C-00193,Paul Wilson,Rodriguezshire,standard,2025-09-19,94,0.292,False
+KW-C-00194,Mr. Andrew Foster,North Jamesborough,plus,2023-10-09,124,0.532,False
+KW-C-00195,Pamela Roberts,North Tylerchester,plus,2022-07-26,120,0.53,False
+KW-C-00196,James Padilla,Charleston,premium,2024-12-19,94,0.05,False
+KW-C-00197,Joe Miller,Barbarashire,standard,2022-08-21,117,0.203,False
+KW-C-00198,Mark Roberts,Smithmouth,standard,2024-10-29,96,0.06,False
+KW-C-00199,Travis Stevens,Christopherville,standard,2026-02-28,84,0.503,False
+KW-C-00200,Kevin Warren,Harrellmouth,standard,2025-06-02,78,0.357,False
+KW-C-00201,Richard Jones,New Williamstad,standard,2021-11-25,78,0.548,False
+KW-C-00202,Tyler Brewer,East Curtis,standard,2025-09-18,35,0.214,False
+KW-C-00203,Christopher Hernandez,East Stephaniefort,premium,2025-05-26,108,0.323,False
+KW-C-00204,Justin Riley,Michellemouth,plus,2022-06-06,126,0.339,False
+KW-C-00205,Barry Ramos,Laurashire,standard,2024-09-26,56,0.244,False
+KW-C-00206,Jordan Collins,Johnsonstad,plus,2022-06-07,95,0.299,False
+KW-C-00207,Angela Lin,New Brookefurt,standard,2024-12-21,71,0.104,False
+KW-C-00208,Julian Conner,South Reginashire,plus,2025-06-15,24,0.365,False
+KW-C-00209,Erica Alvarez,North Shannon,standard,2021-10-07,13,0.433,False
+KW-C-00210,Sara Haas,New Debbieton,standard,2025-06-13,53,0.038,False
+KW-C-00211,Jeffrey Gonzales,West Nathan,standard,2023-06-04,60,0.181,False
+KW-C-00212,Jason Morgan,Port Crystalmouth,plus,2021-08-11,71,0.472,False
+KW-C-00213,Brandon Gregory,Johnathanberg,standard,2023-09-20,45,0.06,False
+KW-C-00214,Kevin Thomas,Kylefurt,standard,2024-08-19,61,0.324,True
+KW-C-00215,Michael Miller,Schneidermouth,standard,2022-08-31,108,0.289,False
+KW-C-00216,Meagan Calderon,Lake Ellenhaven,standard,2024-08-31,132,0.327,False
+KW-C-00217,Jack White,West Stacey,standard,2021-12-15,134,0.166,False
+KW-C-00218,Mr. Chad Jones,New Kellihaven,standard,2025-07-06,103,0.234,False
+KW-C-00219,George Miranda,New Nicholas,plus,2025-05-11,19,0.495,False
+KW-C-00220,Ronald Wise,Lake Samuel,standard,2022-08-29,71,0.343,False
+KW-C-00221,Michael Young,Bishopmouth,plus,2024-10-28,136,0.162,False
+KW-C-00222,David Sheppard,Mckeeborough,standard,2022-07-23,56,0.237,False
+KW-C-00223,Travis Joyce,Hammondfurt,standard,2025-06-11,103,0.229,False
+KW-C-00224,Jennifer Martin,Port Cassandra,standard,2023-10-03,96,0.524,False
+KW-C-00225,Amy Castillo,Angelaville,standard,2022-05-12,22,0.051,False
+KW-C-00226,Kelli Martinez,Port Ethanmouth,plus,2022-09-10,16,0.323,False
+KW-C-00227,Brittany Kim,Port Shannon,standard,2022-08-17,106,0.194,False
+KW-C-00228,Alexander Brown,Joeland,plus,2022-01-09,74,0.33,False
+KW-C-00229,Alfred Galvan,Laceyberg,standard,2023-05-25,40,0.361,False
+KW-C-00230,Thomas Kennedy,Port Janice,standard,2026-04-26,95,0.063,False
+KW-C-00231,Aaron Miller,Jasonberg,standard,2025-03-27,7,0.335,False
+KW-C-00232,Monica Rose,Port Keithport,standard,2021-10-31,47,0.15,False
+KW-C-00233,David Fowler,Brownfort,premium,2024-07-27,3,0.1,False
+KW-C-00234,Alexis Robertson,Lake Douglas,standard,2022-03-06,37,0.408,False
+KW-C-00235,Lucas Allen,Lopezland,standard,2025-08-09,56,0.207,False
+KW-C-00236,Heather Ashley,South Morganton,standard,2024-03-27,84,0.427,False
+KW-C-00237,Veronica King,West Kristinastad,standard,2022-01-12,40,0.087,False
+KW-C-00238,Matthew Garcia,Dennisstad,standard,2023-11-25,114,0.364,False
+KW-C-00239,Robin Thompson,Pollardfort,standard,2023-11-29,56,0.415,False
+KW-C-00240,Robin Brown,Johnsonborough,standard,2023-12-30,125,0.29,False
+KW-C-00241,Curtis Williams,Zacharyside,standard,2022-01-19,2,0.112,False
+KW-C-00242,Andrew Lucas,Michaelton,plus,2023-10-05,75,0.18,True
+KW-C-00243,Evelyn Martinez,Samuelfurt,plus,2023-01-30,34,0.209,False
+KW-C-00244,Stephanie Hughes,South Heather,standard,2024-08-06,19,0.218,False
+KW-C-00245,Robert Adams,Lake Rogerchester,standard,2025-06-30,20,0.474,False
+KW-C-00246,Samantha Gardner,Curtismouth,standard,2025-02-20,75,0.063,True
+KW-C-00247,Elizabeth Morrison,Jacksonmouth,standard,2025-07-01,93,0.048,False
+KW-C-00248,Andrew Berg,Christinachester,standard,2024-12-28,135,0.043,False
+KW-C-00249,William Gould,Lake Danastad,plus,2023-06-21,86,0.429,False
+KW-C-00250,Nicole Moore,East Melindamouth,standard,2025-08-08,131,0.107,False
+KW-C-00251,Austin Osborne,Michaelshire,standard,2022-11-04,61,0.057,False
+KW-C-00252,Christian Cole,Nathanland,standard,2022-11-20,20,0.097,False
+KW-C-00253,Kendra Sanders,Johnville,standard,2026-02-12,115,0.375,False
+KW-C-00254,Cody Holmes,West Kimberlymouth,standard,2024-05-02,81,0.083,False
+KW-C-00255,Logan Benson,Gonzalezberg,standard,2024-02-29,71,0.325,False
+KW-C-00256,Jodi Roach,Osbornmouth,standard,2025-05-27,116,0.021,False
+KW-C-00257,Michelle Pierce,Patriciaburgh,standard,2022-05-09,130,0.211,False
+KW-C-00258,Tammy Little,Williamville,premium,2021-12-07,116,0.5,False
+KW-C-00259,Dr. Cynthia Snyder,Angelastad,standard,2025-06-11,129,0.083,False
+KW-C-00260,William Anderson,North Kylefort,standard,2024-07-04,22,0.278,False
+KW-C-00261,Patricia Morrow,East Teresaland,standard,2025-04-23,113,0.288,False
+KW-C-00262,Michael Cooper,Port Tammy,standard,2023-12-29,100,0.225,False
+KW-C-00263,Thomas Brown,New Ericburgh,standard,2024-06-07,17,0.181,False
+KW-C-00264,Timothy Perez,Meghanview,standard,2023-09-24,39,0.183,False
+KW-C-00265,Tyler Hill,Christinaland,standard,2024-07-24,80,0.532,False
+KW-C-00266,Caroline David,East Donna,standard,2022-04-22,80,0.307,False
+KW-C-00267,Lisa Kirby,Port Michelleland,standard,2022-09-03,135,0.051,False
+KW-C-00268,Martin Ray,Port Ashley,standard,2021-09-28,93,0.17,False
+KW-C-00269,Amanda Small,Dawnport,standard,2025-09-21,50,0.125,False
+KW-C-00270,Dr. Michael Evans,Lake Brianmouth,standard,2022-06-12,130,0.424,False
+KW-C-00271,John Peterson,West Michelle,plus,2021-11-27,87,0.482,False
+KW-C-00272,William Reed,Andersonstad,standard,2022-11-24,42,0.099,False
+KW-C-00273,Ashley Allen,West Shannonberg,standard,2022-12-29,113,0.024,False
+KW-C-00274,Dylan Cruz,Wrightburgh,plus,2025-05-13,73,0.414,False
+KW-C-00275,Taylor Griffith,Port Erik,standard,2023-08-15,80,0.531,False
+KW-C-00276,Julie Koch DDS,South Williambury,plus,2023-03-28,95,0.373,False
+KW-C-00277,Harry Williams,Harperfort,standard,2023-12-25,98,0.277,False
+KW-C-00278,Adam Rodriguez,West Jessica,standard,2023-04-14,36,0.48,False
+KW-C-00279,Holly Morales,West Angela,standard,2024-09-28,27,0.391,False
+KW-C-00280,Jonathan Duran,Marciaville,standard,2022-04-19,42,0.15,False
+KW-C-00281,Brent Brooks,Angelastad,standard,2025-04-22,24,0.521,False
+KW-C-00282,Christina Hicks,North Benjaminmouth,standard,2024-07-23,7,0.228,False
+KW-C-00283,Kelly Hernandez,West Sarah,standard,2024-11-14,21,0.206,True
+KW-C-00284,James Jensen,Brittneyhaven,premium,2024-06-09,38,0.076,False
+KW-C-00285,Kim Erickson,Thomastown,plus,2022-10-07,121,0.247,True
+KW-C-00286,Michael Whitney,Lauratown,standard,2023-10-06,56,0.459,False
+KW-C-00287,Deborah Rios,Lake Brett,plus,2025-06-01,109,0.061,False
+KW-C-00288,Mr. Nathan Hampton,Hernandezbury,standard,2021-12-28,62,0.231,False
+KW-C-00289,Travis Rodriguez,South Leeberg,standard,2022-07-12,128,0.328,True
+KW-C-00290,Damon Shaw,Salaston,standard,2023-08-24,37,0.16,True
+KW-C-00291,Kelly Hoffman,Foxmouth,standard,2025-11-25,107,0.103,False
+KW-C-00292,Julia Patel,Ericaview,standard,2024-08-26,18,0.524,False
+KW-C-00293,Cheryl Wright,Jeffreyport,plus,2025-08-06,6,0.215,False
+KW-C-00294,Michele Vaughn,Stewartstad,standard,2024-10-05,65,0.411,False
+KW-C-00295,Taylor Griffith,Davidside,standard,2023-08-21,27,0.424,False
+KW-C-00296,William Cardenas,West Bobby,standard,2021-12-18,91,0.3,False
+KW-C-00297,Angela Bradshaw,Julieborough,standard,2025-05-23,123,0.347,False
+KW-C-00298,Joshua Fitzpatrick,Derrickshire,standard,2025-06-24,10,0.161,True
+KW-C-00299,Anthony Stein,Lake Jesse,standard,2021-12-10,81,0.513,False
+KW-C-00300,Gary Kennedy,North Tamara,premium,2026-01-28,122,0.139,False
+KW-C-00301,Brooke Delgado,Woodsborough,standard,2024-08-15,13,0.476,False
+KW-C-00302,Donna Mitchell,Port Christophershire,standard,2024-09-18,112,0.489,False
+KW-C-00303,Parker Jefferson,East Robertburgh,plus,2024-11-15,87,0.536,False
+KW-C-00304,Amanda Huff,Lopezport,standard,2025-05-26,69,0.441,False
+KW-C-00305,Alexandra Bradley,West Justinside,standard,2023-02-14,140,0.162,False
+KW-C-00306,Stacy Anderson,Nelsonville,standard,2024-02-06,79,0.245,False
+KW-C-00307,Nicholas Wong,North Jill,standard,2025-05-12,90,0.246,False
+KW-C-00308,Laura Todd,New Melissa,plus,2025-04-14,71,0.352,False
+KW-C-00309,Samantha Robertson,South Elizabethburgh,standard,2025-01-15,94,0.282,False
+KW-C-00310,Mrs. Taylor Smith,Youngview,standard,2021-11-07,37,0.467,False
+KW-C-00311,Elizabeth Sharp,West Desireebury,standard,2022-08-29,18,0.13,False
+KW-C-00312,Bryan Parker,Parksport,standard,2026-01-10,9,0.333,False
+KW-C-00313,Margaret Shepard,Christinabury,premium,2024-10-01,114,0.42,False
+KW-C-00314,Karen Gibson,Robertside,standard,2024-12-21,81,0.357,False
+KW-C-00315,Nicole Pham,Port John,standard,2023-03-03,128,0.285,False
+KW-C-00316,Shelley Miller,Ricestad,standard,2023-10-20,115,0.118,False
+KW-C-00317,Justin Brown,New Amanda,standard,2025-07-10,52,0.067,False
+KW-C-00318,Scott Ramos,Lake Brandy,standard,2025-05-16,23,0.446,False
+KW-C-00319,Jordan Stokes,Andersonchester,premium,2024-07-16,17,0.302,False
+KW-C-00320,Anthony Ford,Jenniferfurt,standard,2022-12-04,45,0.437,False
+KW-C-00321,Aaron Robinson,North Rodneyland,standard,2023-04-18,36,0.13,False
+KW-C-00322,Amy Shannon,Johnsonchester,standard,2026-06-15,95,0.257,False
+KW-C-00323,Chad May,Brooksfurt,standard,2022-04-27,17,0.17,False
+KW-C-00324,Thomas Bennett,Lake Tamaraside,plus,2025-09-01,106,0.423,False
+KW-C-00325,Scott Wilson,Ricebury,standard,2024-04-13,19,0.247,False
+KW-C-00326,Nicole Good,Nunezside,standard,2025-11-08,47,0.422,False
+KW-C-00327,James Hall,Reedview,standard,2022-01-21,32,0.285,False
+KW-C-00328,Shaun Cannon,Port Donnatown,standard,2023-07-03,89,0.521,False
+KW-C-00329,Austin Wheeler,Harperton,standard,2022-04-04,65,0.108,False
+KW-C-00330,Andrew Gonzales,Port Michelle,standard,2024-02-29,137,0.051,False
+KW-C-00331,Jonathan Roberts,Barbaramouth,standard,2022-11-24,44,0.362,False
+KW-C-00332,Shawn Odom,South Kevin,standard,2025-06-07,11,0.454,True
+KW-C-00333,Travis Hobbs,Lake Erika,standard,2026-06-29,68,0.358,False
+KW-C-00334,Amber Cooper,Floydmouth,standard,2021-11-04,128,0.489,False
+KW-C-00335,Jennifer Evans,Port Amanda,standard,2024-02-26,124,0.135,False
+KW-C-00336,Darin Mathews,Port Steven,standard,2025-06-11,19,0.379,False
+KW-C-00337,Jason Butler,South John,standard,2025-07-15,53,0.187,False
+KW-C-00338,Matthew Nielsen,Christopherborough,plus,2024-04-20,89,0.536,False
+KW-C-00339,James Jacobs,Port Charlesshire,standard,2025-10-15,28,0.176,False
+KW-C-00340,Kristin Mendoza,Kevintown,standard,2023-09-11,37,0.053,False
+KW-C-00341,Colton Figueroa,Rochaborough,standard,2025-02-21,64,0.529,False
+KW-C-00342,David Morris,Oscarside,plus,2025-06-10,81,0.104,False
+KW-C-00343,Elizabeth Ward,Owensfort,premium,2025-07-22,128,0.483,False
+KW-C-00344,Erica Harris,Robertshire,standard,2024-12-06,130,0.251,False
+KW-C-00345,Natalie Smith,Phillipsborough,standard,2021-12-31,13,0.155,False
+KW-C-00346,James Whitaker,Piercemouth,plus,2025-08-03,74,0.295,False
+KW-C-00347,Roberto Levy,Murraystad,standard,2023-11-02,94,0.42,False
+KW-C-00348,Nathan Freeman,New Arthurland,standard,2025-12-19,50,0.199,False
+KW-C-00349,Mary Duran,Taylorbury,standard,2025-06-01,72,0.454,False
+KW-C-00350,Chris Robinson,Brooksfort,standard,2022-09-06,25,0.217,False
+KW-C-00351,Alexis Patel,Smithhaven,standard,2024-09-11,37,0.109,False
+KW-C-00352,Kimberly Mitchell,Drakeburgh,standard,2021-12-21,10,0.075,False
+KW-C-00353,Brent Hernandez,New Alisha,standard,2025-06-22,39,0.333,False
+KW-C-00354,Debra Sanders,Susanmouth,standard,2024-04-18,42,0.216,False
+KW-C-00355,Wanda Perez,Lake Victoriaton,plus,2024-06-12,130,0.456,False
+KW-C-00356,James Tran,Lake Albertburgh,plus,2024-02-19,122,0.449,False
+KW-C-00357,Ryan Newman,Arielville,standard,2025-02-16,79,0.438,False
+KW-C-00358,Tamara Hall,Nelsonland,standard,2021-10-24,122,0.146,False
+KW-C-00359,Diana Daniels,East Sarahmouth,premium,2026-07-02,59,0.397,False
+KW-C-00360,Daniel Thomas,Hickmanport,standard,2024-10-26,38,0.452,False
+KW-C-00361,David Davenport,Rhodesside,standard,2022-07-09,49,0.01,False
+KW-C-00362,Perry Taylor,New Juliestad,standard,2023-04-27,106,0.276,False
+KW-C-00363,Jeffrey Roberson,Cassiefurt,standard,2022-02-11,36,0.285,False
+KW-C-00364,Erin Walters,Henrystad,premium,2025-08-27,135,0.207,False
+KW-C-00365,Jaime Lopez,Millerport,standard,2025-10-28,88,0.3,False
+KW-C-00366,Michelle Miller,South Jennifer,plus,2023-11-01,124,0.106,False
+KW-C-00367,Nancy Stewart,North Adamport,standard,2023-07-02,77,0.424,False
+KW-C-00368,Philip Garcia,East Ryanside,standard,2025-09-29,82,0.264,False
+KW-C-00369,Jennifer Johnson,Angelamouth,premium,2023-11-29,74,0.067,False
+KW-C-00370,Alexandria Gutierrez,Lake Rachelbury,standard,2024-12-10,89,0.525,False
+KW-C-00371,Carolyn James,West Kevin,standard,2024-01-13,21,0.19,False
+KW-C-00372,Arthur Hamilton MD,Pattonstad,standard,2025-08-29,55,0.111,False
+KW-C-00373,David Weber,South Daniel,premium,2023-11-24,36,0.06,False
+KW-C-00374,Travis Cook,Brockmouth,standard,2022-01-07,136,0.124,False
+KW-C-00375,Jeffrey Colon,West Malik,standard,2024-05-24,121,0.055,False
+KW-C-00376,Christina Edwards,Novakport,standard,2025-06-27,41,0.224,False
+KW-C-00377,Mackenzie Faulkner,West Nicholas,plus,2025-08-24,52,0.416,False
+KW-C-00378,Jenna Wilson,New Wendy,standard,2022-02-02,23,0.359,False
+KW-C-00379,Randall Johnson,Hahnborough,plus,2021-11-26,45,0.23,False
+KW-C-00380,Eddie Schwartz,Chambersberg,premium,2021-11-23,102,0.433,False
+KW-C-00381,Dana Hopkins,Mccormickland,plus,2024-01-18,10,0.005,False
+KW-C-00382,Kyle Aguilar,Stephensstad,standard,2024-06-08,73,0.25,False
+KW-C-00383,Robin Wheeler,North Kaylastad,standard,2022-09-23,130,0.257,False
+KW-C-00384,Lonnie Hart,Rasmussenmouth,standard,2022-12-20,118,0.357,False
+KW-C-00385,Jessica Smith,Jeffreyhaven,standard,2024-06-14,76,0.312,False
+KW-C-00386,Melissa Walker,Petershire,standard,2025-01-13,110,0.283,False
+KW-C-00387,Brittany Cuevas,Garciachester,standard,2023-02-27,36,0.263,False
+KW-C-00388,Angelica Guerra,West Larry,standard,2024-11-06,61,0.246,False
+KW-C-00389,Daniel Webb,Davismouth,standard,2026-01-21,3,0.144,False
+KW-C-00390,Eric Patrick,North Melindaville,standard,2022-08-04,120,0.169,False
+KW-C-00391,Carly Riggs,New Greg,standard,2024-03-25,31,0.351,False
+KW-C-00392,Justin Mullen,Port Richard,standard,2023-06-19,57,0.527,False
+KW-C-00393,Martin Reynolds,Lake Christinaborough,standard,2024-10-06,107,0.386,False
+KW-C-00394,Jeffrey Smith,East Joshua,plus,2023-06-11,64,0.374,False
+KW-C-00395,Rebecca Ray,West Mark,plus,2025-06-18,115,0.29,False
+KW-C-00396,Dennis Huffman,Candicefurt,plus,2022-07-16,16,0.456,False
+KW-C-00397,Hannah Bruce,Port Emily,standard,2025-06-15,39,0.09,False
+KW-C-00398,Tamara Lawrence,West David,standard,2023-05-02,126,0.05,False
+KW-C-00399,Clayton Steele,Barnesberg,plus,2025-06-11,34,0.282,False
+KW-C-00400,Jenny Tucker,New Garrett,standard,2025-06-12,79,0.398,False
+KW-C-00401,Cody Wilkinson,Port Michaeltown,plus,2023-06-10,19,0.025,False
+KW-C-00402,Mr. James Hoffman,Ortizfort,standard,2022-02-05,18,0.542,False
+KW-C-00403,Ryan Burns,New Anthonybury,standard,2023-02-12,35,0.421,False
+KW-C-00404,Donald Medina,Port Stephen,standard,2025-02-28,96,0.546,False
+KW-C-00405,Pamela Dunn,New Dannyside,plus,2024-10-18,97,0.044,False
+KW-C-00406,Holly Carson,Port Jenniferside,plus,2022-09-19,90,0.065,False
+KW-C-00407,Jeffery Fitzgerald,West Nancy,standard,2022-09-02,58,0.459,False
+KW-C-00408,Dennis Atkins,South Michelleville,premium,2025-07-10,140,0.233,False
+KW-C-00409,Cynthia Cochran,Michellechester,standard,2025-07-03,89,0.085,False
+KW-C-00410,Charles Clark,Port Brian,plus,2022-07-18,9,0.445,False
+KW-C-00411,Douglas Ryan,Tiffanyport,plus,2021-09-19,62,0.113,False
+KW-C-00412,Derek Hodge,East Sydneychester,standard,2021-12-31,63,0.407,False
+KW-C-00413,Wendy Camacho,Lake Michelle,standard,2023-06-08,15,0.077,False
+KW-C-00414,Michael Poole,Burnsshire,standard,2025-06-16,82,0.318,False
+KW-C-00415,Lori Brooks,Lake Lauraland,plus,2023-08-08,78,0.482,False
+KW-C-00416,Paul Neal,Shawnfort,standard,2025-02-07,77,0.151,False
+KW-C-00417,Aaron Schroeder,Lake Teresastad,standard,2023-01-28,110,0.306,True
+KW-C-00418,Rebecca Sanders,Summersfort,standard,2024-10-29,135,0.175,False
+KW-C-00419,Ronald Morgan,New Melissa,standard,2024-10-14,48,0.415,False
+KW-C-00420,Stephanie Farmer,North Conniemouth,plus,2024-02-22,37,0.443,False
+KW-C-00421,Timothy Moore,Smithchester,standard,2025-02-16,136,0.074,False
+KW-C-00422,Michael Anderson,Erikview,standard,2022-04-05,116,0.466,False
+KW-C-00423,Isaac Miller,North Randy,plus,2023-03-17,14,0.148,False
+KW-C-00424,Michael Young,Lake Codyborough,standard,2022-03-16,49,0.443,False
+KW-C-00425,Casey Perez,Smithmouth,standard,2023-06-07,123,0.115,False
+KW-C-00426,Virginia Henderson,South Chad,standard,2021-09-19,55,0.515,False
+KW-C-00427,Nicholas Garcia,Michaelport,standard,2025-08-29,63,0.383,False
+KW-C-00428,Raymond Mullins,Lake Victoria,standard,2023-08-15,83,0.427,False
+KW-C-00429,Joseph Smith,South Michael,standard,2024-08-22,79,0.144,False
+KW-C-00430,Paul Gillespie,Heathland,standard,2022-06-04,121,0.419,False
+KW-C-00431,Brenda Martinez,Bellchester,standard,2024-03-31,106,0.025,False
+KW-C-00432,Charles Hill,East Angelaport,plus,2021-09-21,67,0.304,False
+KW-C-00433,Melissa Abbott,Jamiehaven,plus,2024-02-05,40,0.108,False
+KW-C-00434,James Lucas,South Paul,standard,2023-09-04,128,0.303,False
+KW-C-00435,Mark Jones,West Sarahberg,standard,2025-06-10,126,0.253,False
+KW-C-00436,Ryan Fisher,Port Thomas,standard,2022-10-11,140,0.269,False
+KW-C-00437,Mrs. Laurie Smith,North Sandra,standard,2022-01-31,135,0.019,False
+KW-C-00438,Jennifer Mitchell,Hendersonfurt,premium,2021-12-31,5,0.227,False
+KW-C-00439,Joshua Jensen,Christopherland,standard,2022-11-14,5,0.12,False
+KW-C-00440,Christina Morton,Peterland,standard,2025-06-03,125,0.009,False
+KW-C-00441,Jeffrey Ashley,North John,standard,2021-09-23,136,0.397,False
+KW-C-00442,Audrey Salazar,West Elizabethburgh,standard,2025-10-04,111,0.443,False
+KW-C-00443,Michael Miles,South Stephanie,standard,2022-05-28,135,0.082,False
+KW-C-00444,Rachel Le,West David,standard,2024-08-07,69,0.437,False
+KW-C-00445,Debra Tanner,West Lindsayview,premium,2025-06-28,63,0.545,False
+KW-C-00446,Deborah Proctor,South Spencerstad,standard,2022-04-09,9,0.051,False
+KW-C-00447,Scott Jackson,West Kerri,standard,2022-01-23,3,0.387,False
+KW-C-00448,Megan Wilson,North Micheletown,plus,2024-05-27,25,0.492,False
+KW-C-00449,John Reyes,East Sarah,standard,2026-01-27,122,0.149,False
+KW-C-00450,Kristen Sloan,Walkerbury,standard,2023-12-21,140,0.31,True
+KW-C-00451,Nathan Nelson,New Nathanhaven,premium,2024-04-05,5,0.529,False
+KW-C-00452,Amy Walker,South Caseymouth,plus,2024-12-21,20,0.165,False
+KW-C-00453,Patricia Collins,New Stephenstad,standard,2024-11-23,139,0.182,False
+KW-C-00454,Justin Torres,South Micheal,standard,2022-04-03,129,0.41,False
+KW-C-00455,Yolanda Parsons,East Adam,standard,2023-07-24,20,0.187,False
+KW-C-00456,David Reed,West Aaronfurt,premium,2024-12-16,84,0.016,False
+KW-C-00457,Monica Garcia,South Travis,premium,2025-05-29,59,0.196,False
+KW-C-00458,Zachary Dawson,North Samanthahaven,standard,2024-10-26,22,0.425,False
+KW-C-00459,Steven Ellis,New Codyberg,standard,2022-03-18,22,0.147,False
+KW-C-00460,Jennifer Vargas,South Elaineberg,plus,2022-11-24,100,0.174,False
+KW-C-00461,Dean Edwards,Haynesmouth,standard,2024-03-17,114,0.198,False
+KW-C-00462,Dillon Jones,East Kimberly,standard,2023-03-07,111,0.247,False
+KW-C-00463,Brittney Martin,Edwardsville,standard,2021-10-22,23,0.195,False
+KW-C-00464,Traci Clark,Stevenville,standard,2024-05-06,99,0.007,False
+KW-C-00465,Robert Torres,East Marymouth,plus,2025-05-31,63,0.315,False
+KW-C-00466,Michael Schmitt,Palmerport,standard,2022-10-07,69,0.166,False
+KW-C-00467,William Johnson,Bondside,standard,2025-04-13,71,0.232,False
+KW-C-00468,Danielle Murray,North Alexander,standard,2023-09-23,64,0.396,False
+KW-C-00469,Vickie Anderson,Watsonland,standard,2025-06-24,28,0.075,True
+KW-C-00470,Deanna Hess,North Jamesmouth,standard,2024-10-25,85,0.242,False
+KW-C-00471,Anna Boone,Davidmouth,plus,2022-09-29,77,0.176,False
+KW-C-00472,Thomas Hamilton,Crawfordfurt,standard,2024-04-04,46,0.531,False
+KW-C-00473,Carrie Lewis,West Joshua,standard,2025-08-24,63,0.179,False
+KW-C-00474,Amanda Harvey,Lake Kenneth,plus,2024-09-09,30,0.513,False
+KW-C-00475,Juan Brown,Patrickchester,premium,2023-02-12,7,0.524,False
+KW-C-00476,Stephen Fox,South Kimberlystad,plus,2025-04-25,75,0.457,False
+KW-C-00477,Richard Cooper,Paulburgh,plus,2025-01-24,128,0.077,False
+KW-C-00478,Kyle Johnson,Brianfort,standard,2022-11-24,109,0.434,False
+KW-C-00479,Pamela Key,North John,premium,2025-08-30,103,0.294,False
+KW-C-00480,Joseph Moody,Port Wendybury,plus,2025-02-21,140,0.02,False
+KW-C-00481,Vickie Price,East Joel,plus,2025-06-12,22,0.06,False
+KW-C-00482,Oscar Howard,Lake Jackieshire,standard,2023-01-01,12,0.31,False
+KW-C-00483,Kristine Lopez,Weaverburgh,standard,2024-05-28,111,0.058,False
+KW-C-00484,Brandon Hall II,Smithborough,standard,2025-10-29,57,0.245,False
+KW-C-00485,Gina Thompson,Brianberg,plus,2025-05-29,39,0.19,True
+KW-C-00486,Sylvia Schroeder,Susanstad,standard,2025-02-14,22,0.064,False
+KW-C-00487,Mary Willis,Kevinberg,standard,2024-03-28,88,0.25,False
+KW-C-00488,Morgan Kim,Banksburgh,standard,2025-08-20,25,0.241,False
+KW-C-00489,Kristina Preston,Jeffreyshire,standard,2024-02-21,12,0.446,False
+KW-C-00490,Jamie Gross,Davidtown,plus,2022-07-08,43,0.511,False
+KW-C-00491,Tiffany Myers,East Carriebury,standard,2025-12-13,41,0.182,False
+KW-C-00492,Ashley Crawford,Juliebury,standard,2025-01-11,48,0.103,False
+KW-C-00493,Francisco Fields,Port Jennamouth,standard,2023-04-07,116,0.326,False
+KW-C-00494,Derek Wright,West Jonathanville,plus,2023-05-03,72,0.414,False
+KW-C-00495,Amber Kim,Costachester,standard,2022-06-14,138,0.103,False
+KW-C-00496,James Payne Jr.,Kramershire,standard,2023-10-26,126,0.29,False
+KW-C-00497,Melissa Martin,Port Meganport,standard,2024-12-03,30,0.191,False
+KW-C-00498,Dean Garcia,Georgefurt,standard,2024-02-12,22,0.37,False
+KW-C-00499,Benjamin Mcmahon,West Brookefort,standard,2022-07-31,47,0.205,False

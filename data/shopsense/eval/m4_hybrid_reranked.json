@@ -1,0 +1,437 @@
+{
+  "method": "hybrid_rrf_reranked",
+  "golden_file": "m4_golden_questions.json",
+  "top_k": 5,
+  "question_count": 11,
+  "summary": {
+    "precision_at_5": 0.2181818181818182,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.9545454545454546,
+    "cases_with_all_evidence_at_5": 11
+  },  
+  "dense_baseline": {
+    "precision_at_5": 0.18181818181818182,
+    "recall_at_5": 0.8181818181818182,
+    "mrr_at_5": 0.7121212121212122,
+    "cases_with_all_evidence_at_5": 9
+  },
+  "change_vs_dense": {
+    "precision_at_5": 0.036363636363636376,
+    "recall_at_5": 0.18181818181818177,
+    "mrr_at_5": 0.24242424242424243,
+    "cases_with_all_evidence_at_5": 2
+  },
+  "results": [
+    {
+      "id": "opened_headphones_fees",
+      "expected_evidence": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.3 Item Condition Requirements and Restocking Fees"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 3: Restocking Fees and Return Shipping Deductions"
+        },
+        {
+          "source": "category-beauty.md",
+          "section": "4.0 FEES AND REFUNDS FOR CHANGE OF MIND"
+        },
+        {
+          "source": "category-furniture.md",
+          "section": "3.0 REPOSSESSION, RESTRUCTURING, AND DEDUCTION FEES"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "sealed_headphones_fees",
+      "expected_evidence": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.3 Item Condition Requirements and Restocking Fees"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 3: Restocking Fees and Return Shipping Deductions"
+        },
+        {
+          "source": "category-beauty.md",
+          "section": "4.0 FEES AND REFUNDS FOR CHANGE OF MIND"
+        },
+        {
+          "source": "category-toys.md",
+          "section": "3.0 CONDITION REQUIREMENTS AND ORIGINAL PACKAGING"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "headphones_missing_purchase_price",
+      "expected_evidence": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "returns-policy.md",
+          "section": "2.3 Item Condition Requirements and Restocking Fees"
+        },
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 3: Restocking Fees and Return Shipping Deductions"
+        },
+        {
+          "source": "category-furniture.md",
+          "section": "3.0 REPOSSESSION, RESTRUCTURING, AND DEDUCTION FEES"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.7 Worked Example: Opened Home & Kitchen Item Return"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "apparel_day_46",
+      "expected_evidence": [
+        {
+          "source": "category-apparel.md",
+          "section": "402.2 Return Window"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-apparel.md",
+          "section": "402.2 Return Window"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.2 Return Windows by Category"
+        },
+        {
+          "source": "category-apparel.md",
+          "section": "402.3 Condition Requirements and Handling Rules"
+        },
+        {
+          "source": "category-apparel.md",
+          "section": "402.5 Restocking Fees and Return Shipping Costs"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 1: Return Window and Eligibility"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "electronics_day_16",
+      "expected_evidence": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.1 Return Window and Statutory Timelines"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.1 Return Window and Statutory Timelines"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.2 Return Windows by Category"
+        },
+        {
+          "source": "category-electronics.md",
+          "section": "ADDENDUM 4.2: ELECTRONICS CATEGORY RULES"
+        },
+        {
+          "source": "category-beauty.md",
+          "section": "2.0 RETURN WINDOWS"
+        },
+        {
+          "source": "category-toys.md",
+          "section": "2.0 RETURN WINDOW"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "electronics_verified_defect",
+      "expected_evidence": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.5 Warranty Position and Defective Item Processing"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.5 Warranty Position and Defective Item Processing"
+        },
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.1 Return Window and Statutory Timelines"
+        },
+        {
+          "source": "category-groceries.md",
+          "section": "4. Defective, Damaged, or Incorrect Deliveries"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 1: Return Window and Eligibility"
+        },
+        {
+          "source": "category-toys.md",
+          "section": "5.0 DAMAGED, WRONG, OR DEFECTIVE ITEMS"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "electronics_active_warranty",
+      "expected_evidence": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.5 Warranty Position and Defective Item Processing"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.5 Warranty Position and Defective Item Processing"
+        },
+        {
+          "source": "warranty-policy.md",
+          "section": "SECTION 2: HANDLING AND ROUTING RESPONSIBILITY"
+        },
+        {
+          "source": "warranty-policy.md",
+          "section": "SECTION 1: WARRANTY SCOPE AND ELIGIBILITY"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 5: Warranty Position"
+        },
+        {
+          "source": "category-toys.md",
+          "section": "6.0 WARRANTY POSITION"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "groceries_change_of_mind",
+      "expected_evidence": [
+        {
+          "source": "category-groceries.md",
+          "section": "2. Return Window and Change-of-Mind Restrictions"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "category-groceries.md",
+          "section": "2. Return Window and Change-of-Mind Restrictions"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.2 Return Windows by Category"
+        },
+        {
+          "source": "category-groceries.md",
+          "section": "3. Condition Requirements and Original Packaging"
+        },
+        {
+          "source": "category-groceries.md",
+          "section": "5. Hazardous, Perishable, and Chilled Handling Rules"
+        },
+        {
+          "source": "category-groceries.md",
+          "section": "6. Warranty Position"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "refund_tier_boundary",
+      "expected_evidence": [
+        {
+          "source": "refund-authority.md",
+          "section": "4.3 Refund Authorisation Matrix"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "refund-authority.md",
+          "section": "4.3 Refund Authorisation Matrix"
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.6 Application to Order Cancellations"
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.2 Calculation of Refund Value"
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.6 Refund Reasons, Financial Rules, and Return Requirements"
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.1 Purpose and Scope"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "replacement_two_clauses",
+      "expected_evidence": [
+        {
+          "source": "refund-authority.md",
+          "section": "4.5 Replacement Authorisation Rules"
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.3 Refund Authorisation Matrix"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "refund-authority.md",
+          "section": "4.5 Replacement Authorisation Rules"
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.3 Refund Authorisation Matrix"
+        },
+        {
+          "source": "warranty-policy.md",
+          "section": "SECTION 4: REPLACE-VERSUS-REPAIR DECISION RULES"
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.1 Purpose and Scope"
+        },
+        {
+          "source": "shipping-policy.md",
+          "section": "SECTION 3: LOST-IN-TRANSIT DECLARATIONS"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.4,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    },
+    {
+      "id": "furniture_pickup_exception",
+      "expected_evidence": [
+        {
+          "source": "returns-policy.md",
+          "section": "2.4 Return Pickup Fees and Shipping Allocation"
+        }
+      ],
+      "top_5": [
+        {
+          "source": "returns-policy.md",
+          "section": "2.4 Return Pickup Fees and Shipping Allocation"
+        },
+        {
+          "source": "category-furniture.md",
+          "section": "3.0 REPOSSESSION, RESTRUCTURING, AND DEDUCTION FEES"
+        },
+        {
+          "source": "category-home-kitchen.md",
+          "section": "Section 3: Restocking Fees and Return Shipping Deductions"
+        },
+        {
+          "source": "category-beauty.md",
+          "section": "4.0 FEES AND REFUNDS FOR CHANGE OF MIND"
+        },
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+        }
+      ],
+      "metrics": {
+        "precision_at_5": 0.2,
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "all_evidence_at_5": true
+      }
+    }
+  ]
+}

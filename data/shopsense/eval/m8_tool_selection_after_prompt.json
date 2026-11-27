@@ -1,0 +1,71 @@
+{
+  "evaluation": "m8_initial_llm_tool_selection",
+  "golden_file": "m8_golden_cases.json",
+  "model": "gemini/gemini-flash-lite-latest",
+  "cases_requested": 4,
+  "cases_scored": 4,
+  "cases_passed": 3,
+  "provider_timeouts": 0,
+  "all_cases_scored": true,
+  "pass_rate": 0.75,
+  "execution_mode": "real_llm_mocked_tool_executor",
+  "limitation": "Evaluates initial tool choice and arguments only. No real tool execution, refund, or end-to-end result.",
+  "results": [
+    {
+      "id": "m8_order_07_lookup_success",
+      "status": "scored",
+      "expected_tool": "get_order",
+      "expected_order_ref": "M8-EVAL-ORDER-001",
+      "simulated_tool_attempts": [
+        "get_order"
+      ],
+      "actual_tools": [
+        "get_order"
+      ],
+      "tool_match": true,
+      "arguments_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_order_08_order_not_found",
+      "status": "scored",
+      "expected_tool": "get_order",
+      "expected_order_ref": "M8-EVAL-ORDER-001",
+      "simulated_tool_attempts": [
+        "get_shipments"
+      ],
+      "actual_tools": [
+        "get_shipments"
+      ],
+      "tool_match": false,
+      "arguments_match": true,
+      "passed": false
+    },
+    {
+      "id": "m8_order_10_shipment",
+      "status": "scored",
+      "expected_tool": "get_shipments",
+      "expected_order_ref": "M8-EVAL-ORDER-001",
+      "simulated_tool_attempts": [
+        "get_shipments"
+      ],
+      "actual_tools": [
+        "get_shipments"
+      ],
+      "tool_match": true,
+      "arguments_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_route_16_ambiguous",
+      "status": "scored",
+      "expected_tool": null,
+      "expected_order_ref": null,
+      "simulated_tool_attempts": [],
+      "actual_tools": [],
+      "tool_match": true,
+      "arguments_match": null,
+      "passed": true
+    }
+  ]
+}

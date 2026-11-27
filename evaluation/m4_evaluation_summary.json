@@ -1,0 +1,103 @@
+{
+  "milestone": "M4",
+  "status": "audit_completed",
+  "criteria": {
+    "M4.C1": {
+      "status": "passed",
+      "documents": 14,
+      "chunks": 95,
+      "sample_pdf_chunks": 8,
+      "metadata_validation": "passed",
+      "pdf_ingestion": "passed",
+      "test_file": "tests/unit/test_policy_index.py",
+      "tests_passed": 1
+    },
+    "M4.C2": {
+      "status": "passed",
+      "dense_retrieval": true,
+      "bm25": true,
+      "rrf": true,
+      "llm_reranking": true,
+      "reranked_order_used": true,
+      "test_files": [
+        "tests/unit/test_m4_retrieval.py",
+        "tests/unit/test_m4_reranking.py"
+      ],
+      "tests_passed": 3,
+      "duration_seconds": 28.28
+    },
+    "M4.C3": {
+      "status": "passed",
+      "tests_passed": 12,
+      "duration_seconds": 29.34,
+      "live_p4_probe": {
+        "question": "What is the exact INR birthday bonus that ShopSense provides in addition to a standard product refund?",
+        "answer": "I couldn't find enough policy evidence to answer that.",
+        "citations": [],
+        "status": "passed"
+      }
+    },
+    "M4.C4": {
+      "status": "passed",
+      "golden_questions": 11,
+      "policy_references_validated": true,
+      "tracked_in_git": true
+    },
+    "M4.C5": {
+      "status": "passed",
+      "tests_passed": 1,
+      "duration_seconds": 14.61,
+      "baseline": {
+        "precision_at_5": 0.18181818181818182,
+        "recall_at_5": 0.8181818181818182,
+        "mrr_at_5": 0.7121212121212122,
+        "cases_with_all_evidence_at_5": 9
+      },
+      "improved": {
+        "precision_at_5": 0.2181818181818182,
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.9545454545454546,
+        "cases_with_all_evidence_at_5": 11
+      },
+      "improvement": {
+        "precision_at_5": 0.036363636363636376,
+        "recall_at_5": 0.18181818181818177,
+        "mrr_at_5": 0.24242424242424243,
+        "cases_with_all_evidence_at_5": 2
+      },
+      "saved_rankings_audited": 22
+    }
+  },
+  "evidence_source": "Source code audit and observed terminal test results",
+  "estimated_rubric_level": 3,
+  "consolidated_tests": {
+    "status": "passed",
+    "passed": 17,
+    "failed": 0,
+    "duration_seconds": 24.74
+  },
+  "live_demo": {
+    "script": "scripts/demo_m4_rag.py",
+    "status": "passed",
+    "passed": 2,
+    "failed": 0,
+    "scenarios": [
+      {
+        "id": "T1",
+        "restocking_fee_percent": 15,
+        "pickup_fee_inr": 99,
+        "expected_policy_citation": "4.2.3",
+        "status": "passed"
+      },
+      {
+        "id": "T2",
+        "abstention": true,
+        "citations": [],
+        "status": "passed"
+      }
+    ]
+  },
+  "mandatory_criteria_passed": 5,
+  "mandatory_implementation_fixes": [],
+  "official_evaluator_signoff": "pending"
+}

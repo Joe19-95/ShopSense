@@ -1,0 +1,118 @@
+{
+  "evaluation": "m8_langgraph_component_routing",
+  "execution_mode": "controlled_assessment_inputs",
+  "cases_evaluated": 12,
+  "passed_cases": 12,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "id": "m8_routing_low_value_calm",
+      "stage": "assessment",
+      "expected_route": "execute",
+      "actual_route": "execute",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_low_value_angry",
+      "stage": "assessment",
+      "expected_route": "approval",
+      "actual_route": "approval",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_high_value_calm",
+      "stage": "assessment",
+      "expected_route": "approval",
+      "actual_route": "approval",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_high_value_angry",
+      "stage": "assessment",
+      "expected_route": "approval",
+      "actual_route": "approval",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_needs_manual_review",
+      "stage": "assessment",
+      "expected_route": "manual_review",
+      "actual_route": "manual_review",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_order_not_found",
+      "stage": "assessment",
+      "expected_route": "stop",
+      "actual_route": "stop",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_triage_ready",
+      "stage": "triage",
+      "expected_route": "assess",
+      "actual_route": "assess",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_triage_not_a_refund",
+      "stage": "triage",
+      "expected_route": "stop",
+      "actual_route": "stop",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_triage_order_mismatch",
+      "stage": "triage",
+      "expected_route": "stop",
+      "actual_route": "stop",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_approval_approved",
+      "stage": "approval",
+      "expected_route": "execute",
+      "actual_route": "execute",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_approval_rejected",
+      "stage": "approval",
+      "expected_route": "stop",
+      "actual_route": "stop",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_routing_approval_invalid_response",
+      "stage": "approval",
+      "expected_route": "retry",
+      "actual_route": "retry",
+      "route_match": true,
+      "review_reasons_match": true,
+      "passed": true
+    }
+  ],
+  "limitation": "Tests real workflow routing with controlled state; does not evaluate LLM triage accuracy, tool correctness or end-to-end customer requests."
+}

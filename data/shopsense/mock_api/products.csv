@@ -1,0 +1,601 @@
+sku,title,category,price_inr,seller_id,in_stock,warranty_months
+KW-SKU-000000,Black Lawyer Grocerie,Groceries,24999,KW-S-0077,True,0
+KW-SKU-000001,FireBrick Policy Grocerie,Groceries,1499,KW-S-0063,True,0
+KW-SKU-000002,PowderBlue Close Apparel,Apparel,54999,KW-S-0037,True,0
+KW-SKU-000003,CadetBlue Blood Furniture,Furniture,299,KW-S-0111,True,0
+KW-SKU-000004,MediumPurple Describe Furniture,Furniture,1499,KW-S-0025,True,24
+KW-SKU-000005,Gold It Furniture,Furniture,24999,KW-S-0088,True,12
+KW-SKU-000006,Yellow Evidence Furniture,Furniture,1499,KW-S-0011,True,0
+KW-SKU-000007,LightSkyBlue Finish Sports & Outdoor,Sports & Outdoors,299,KW-S-0036,True,6
+KW-SKU-000008,LavenderBlush Big Apparel,Apparel,54999,KW-S-0073,True,0
+KW-SKU-000009,BurlyWood Increase Home & Kitchen,Home & Kitchen,799,KW-S-0035,True,6
+KW-SKU-000010,SlateGray Class Electronic,Electronics,54999,KW-S-0070,True,12
+KW-SKU-000011,CadetBlue Herself Home & Kitchen,Home & Kitchen,2999,KW-S-0039,False,0
+KW-SKU-000012,AliceBlue Late Furniture,Furniture,6499,KW-S-0045,False,0
+KW-SKU-000013,DarkCyan Financial Furniture,Furniture,799,KW-S-0100,True,0
+KW-SKU-000014,Silver Decision Toy,Toys,24999,KW-S-0022,True,0
+KW-SKU-000015,DarkGray Agree Beauty,Beauty,299,KW-S-0073,True,0
+KW-SKU-000016,GreenYellow Conference Apparel,Apparel,12999,KW-S-0091,True,0
+KW-SKU-000017,LightSteelBlue Beat Sports & Outdoor,Sports & Outdoors,799,KW-S-0018,False,12
+KW-SKU-000018,Sienna Three Electronic,Electronics,6499,KW-S-0111,True,0
+KW-SKU-000019,DarkOrange Foot Beauty,Beauty,1499,KW-S-0092,True,0
+KW-SKU-000020,Orchid Market Grocerie,Groceries,54999,KW-S-0019,True,0
+KW-SKU-000021,SlateGray Want Grocerie,Groceries,24999,KW-S-0058,True,0
+KW-SKU-000022,LightGray Benefit Grocerie,Groceries,6499,KW-S-0089,False,0
+KW-SKU-000023,YellowGreen Impact Furniture,Furniture,54999,KW-S-0042,True,0
+KW-SKU-000024,GhostWhite Hospital Furniture,Furniture,12999,KW-S-0109,True,24
+KW-SKU-000025,Olive Hope Grocerie,Groceries,2999,KW-S-0055,True,0
+KW-SKU-000026,GhostWhite Like Sports & Outdoor,Sports & Outdoors,12999,KW-S-0107,True,24
+KW-SKU-000027,Brown Everyone Apparel,Apparel,54999,KW-S-0101,True,0
+KW-SKU-000028,Purple Make Electronic,Electronics,799,KW-S-0081,True,12
+KW-SKU-000029,LightGray Draw Electronic,Electronics,799,KW-S-0119,False,12
+KW-SKU-000030,LightGreen Organization Furniture,Furniture,299,KW-S-0055,True,0
+KW-SKU-000031,Chocolate City Sports & Outdoor,Sports & Outdoors,1499,KW-S-0112,False,6
+KW-SKU-000032,DarkGray Bed Home & Kitchen,Home & Kitchen,12999,KW-S-0033,True,0
+KW-SKU-000033,MediumTurquoise System Electronic,Electronics,24999,KW-S-0081,True,0
+KW-SKU-000034,Yellow Job Grocerie,Groceries,799,KW-S-0091,True,0
+KW-SKU-000035,Khaki On Furniture,Furniture,799,KW-S-0017,True,24
+KW-SKU-000036,Chocolate Though Furniture,Furniture,299,KW-S-0002,True,0
+KW-SKU-000037,Orange Tell Grocerie,Groceries,1499,KW-S-0062,True,0
+KW-SKU-000038,Turquoise Kid Home & Kitchen,Home & Kitchen,799,KW-S-0014,True,6
+KW-SKU-000039,WhiteSmoke Right Apparel,Apparel,24999,KW-S-0100,True,0
+KW-SKU-000040,Sienna Page Apparel,Apparel,799,KW-S-0068,True,0
+KW-SKU-000041,LavenderBlush Maybe Apparel,Apparel,54999,KW-S-0045,True,0
+KW-SKU-000042,Lime Bar Grocerie,Groceries,54999,KW-S-0111,True,0
+KW-SKU-000043,Orchid Weight Apparel,Apparel,799,KW-S-0076,True,0
+KW-SKU-000044,BlanchedAlmond Morning Grocerie,Groceries,12999,KW-S-0102,True,0
+KW-SKU-000045,Tomato Such Home & Kitchen,Home & Kitchen,2999,KW-S-0071,True,24
+KW-SKU-000046,DarkViolet Camera Sports & Outdoor,Sports & Outdoors,299,KW-S-0109,True,6
+KW-SKU-000047,RosyBrown Consumer Beauty,Beauty,2999,KW-S-0096,True,0
+KW-SKU-000048,FireBrick Development Beauty,Beauty,54999,KW-S-0050,True,0
+KW-SKU-000049,GoldenRod Card Home & Kitchen,Home & Kitchen,299,KW-S-0047,False,0
+KW-SKU-000050,BlueViolet Land Grocerie,Groceries,24999,KW-S-0047,True,0
+KW-SKU-000051,Cyan Result Furniture,Furniture,799,KW-S-0003,True,0
+KW-SKU-000052,PowderBlue Defense Sports & Outdoor,Sports & Outdoors,2999,KW-S-0006,False,12
+KW-SKU-000053,DarkViolet They Sports & Outdoor,Sports & Outdoors,24999,KW-S-0055,True,0
+KW-SKU-000054,LightGoldenRodYellow Front Apparel,Apparel,6499,KW-S-0011,True,0
+KW-SKU-000055,CornflowerBlue Begin Beauty,Beauty,1499,KW-S-0069,True,0
+KW-SKU-000056,Orange Only Home & Kitchen,Home & Kitchen,6499,KW-S-0090,True,0
+KW-SKU-000057,Orchid Old Electronic,Electronics,2999,KW-S-0012,False,0
+KW-SKU-000058,MediumOrchid Tough Furniture,Furniture,299,KW-S-0040,True,0
+KW-SKU-000059,LightSalmon Nature Home & Kitchen,Home & Kitchen,299,KW-S-0091,True,0
+KW-SKU-000060,Salmon Whose Apparel,Apparel,54999,KW-S-0045,True,0
+KW-SKU-000061,Aquamarine Stop Apparel,Apparel,12999,KW-S-0017,True,0
+KW-SKU-000062,Turquoise Station Home & Kitchen,Home & Kitchen,299,KW-S-0043,True,6
+KW-SKU-000063,PeachPuff Budget Home & Kitchen,Home & Kitchen,6499,KW-S-0092,False,0
+KW-SKU-000064,PapayaWhip Citizen Furniture,Furniture,54999,KW-S-0066,True,12
+KW-SKU-000065,DarkViolet Our Apparel,Apparel,12999,KW-S-0021,True,0
+KW-SKU-000066,DarkGreen Wish Home & Kitchen,Home & Kitchen,2999,KW-S-0095,True,0
+KW-SKU-000067,DarkMagenta Order Electronic,Electronics,2999,KW-S-0006,True,12
+KW-SKU-000068,DarkGreen Stock Apparel,Apparel,1499,KW-S-0120,False,0
+KW-SKU-000069,LightSlateGray Trip Grocerie,Groceries,2999,KW-S-0042,True,0
+KW-SKU-000070,WhiteSmoke Up Sports & Outdoor,Sports & Outdoors,799,KW-S-0074,True,24
+KW-SKU-000071,MediumTurquoise Understand Electronic,Electronics,1499,KW-S-0029,True,0
+KW-SKU-000072,PaleVioletRed Everything Grocerie,Groceries,799,KW-S-0113,True,0
+KW-SKU-000073,OliveDrab Real Sports & Outdoor,Sports & Outdoors,12999,KW-S-0012,True,0
+KW-SKU-000074,SlateBlue Owner Toy,Toys,2999,KW-S-0038,True,6
+KW-SKU-000075,Sienna Always Beauty,Beauty,54999,KW-S-0048,True,0
+KW-SKU-000076,ForestGreen Fact Beauty,Beauty,2999,KW-S-0020,True,0
+KW-SKU-000077,PaleGreen Charge Electronic,Electronics,2999,KW-S-0070,True,0
+KW-SKU-000078,PaleGoldenRod American Toy,Toys,299,KW-S-0098,True,6
+KW-SKU-000079,Orchid Visit Home & Kitchen,Home & Kitchen,2999,KW-S-0068,False,12
+KW-SKU-000080,MediumPurple Rock Furniture,Furniture,299,KW-S-0019,True,0
+KW-SKU-000081,LavenderBlush Appear Electronic,Electronics,2999,KW-S-0115,True,12
+KW-SKU-000082,Sienna Wife Toy,Toys,54999,KW-S-0096,True,0
+KW-SKU-000083,LightGreen Watch Apparel,Apparel,24999,KW-S-0010,True,0
+KW-SKU-000084,Navy Again Grocerie,Groceries,1499,KW-S-0031,True,0
+KW-SKU-000085,MediumSlateBlue Television Grocerie,Groceries,12999,KW-S-0041,True,0
+KW-SKU-000086,LimeGreen Foreign Home & Kitchen,Home & Kitchen,2999,KW-S-0018,True,24
+KW-SKU-000087,LightSeaGreen Threat Home & Kitchen,Home & Kitchen,1499,KW-S-0014,True,12
+KW-SKU-000088,SlateGray Toward Toy,Toys,24999,KW-S-0016,True,0
+KW-SKU-000089,DarkGreen Trouble Furniture,Furniture,6499,KW-S-0060,True,0
+KW-SKU-000090,Khaki Center Home & Kitchen,Home & Kitchen,1499,KW-S-0104,True,24
+KW-SKU-000091,Lime Six Electronic,Electronics,2999,KW-S-0107,False,0
+KW-SKU-000092,Red Staff Home & Kitchen,Home & Kitchen,2999,KW-S-0046,True,0
+KW-SKU-000093,MediumBlue Exist Sports & Outdoor,Sports & Outdoors,6499,KW-S-0105,False,0
+KW-SKU-000094,PapayaWhip Point Grocerie,Groceries,54999,KW-S-0072,True,0
+KW-SKU-000095,DarkCyan Cup Home & Kitchen,Home & Kitchen,54999,KW-S-0014,True,0
+KW-SKU-000096,Red Development Home & Kitchen,Home & Kitchen,299,KW-S-0008,True,0
+KW-SKU-000097,PaleTurquoise Sit Apparel,Apparel,2999,KW-S-0106,True,0
+KW-SKU-000098,SlateBlue Song Sports & Outdoor,Sports & Outdoors,799,KW-S-0003,False,0
+KW-SKU-000099,Tomato Trip Furniture,Furniture,1499,KW-S-0012,False,6
+KW-SKU-000100,Navy Tend Home & Kitchen,Home & Kitchen,299,KW-S-0060,True,24
+KW-SKU-000101,Chartreuse Myself Grocerie,Groceries,24999,KW-S-0064,True,0
+KW-SKU-000102,DimGray Attorney Apparel,Apparel,12999,KW-S-0028,False,0
+KW-SKU-000103,Magenta Security Sports & Outdoor,Sports & Outdoors,54999,KW-S-0114,True,24
+KW-SKU-000104,Tan International Beauty,Beauty,6499,KW-S-0064,True,0
+KW-SKU-000105,DarkSlateBlue Statement Furniture,Furniture,299,KW-S-0012,True,0
+KW-SKU-000106,Violet Until Grocerie,Groceries,2999,KW-S-0083,False,0
+KW-SKU-000107,Black Consumer Beauty,Beauty,299,KW-S-0049,True,0
+KW-SKU-000108,GoldenRod Type Furniture,Furniture,54999,KW-S-0045,False,24
+KW-SKU-000109,Green Third Toy,Toys,24999,KW-S-0035,True,6
+KW-SKU-000110,Chartreuse Enjoy Beauty,Beauty,299,KW-S-0115,True,0
+KW-SKU-000111,BlanchedAlmond Loss Electronic,Electronics,54999,KW-S-0068,True,24
+KW-SKU-000112,BurlyWood Why Beauty,Beauty,1499,KW-S-0013,True,0
+KW-SKU-000113,MistyRose Sea Sports & Outdoor,Sports & Outdoors,299,KW-S-0098,False,0
+KW-SKU-000114,Gray Eye Grocerie,Groceries,12999,KW-S-0120,True,0
+KW-SKU-000115,NavajoWhite Than Apparel,Apparel,2999,KW-S-0076,True,0
+KW-SKU-000116,SandyBrown Mouth Electronic,Electronics,12999,KW-S-0073,True,24
+KW-SKU-000117,Orchid Prove Beauty,Beauty,54999,KW-S-0070,True,0
+KW-SKU-000118,DarkRed Responsibility Electronic,Electronics,799,KW-S-0008,True,0
+KW-SKU-000119,Black Effort Electronic,Electronics,54999,KW-S-0001,True,24
+KW-SKU-000120,Navy Middle Beauty,Beauty,1499,KW-S-0044,True,0
+KW-SKU-000121,RosyBrown Cost Electronic,Electronics,299,KW-S-0019,True,0
+KW-SKU-000122,Sienna Peace Home & Kitchen,Home & Kitchen,12999,KW-S-0010,True,12
+KW-SKU-000123,MediumVioletRed Guy Home & Kitchen,Home & Kitchen,12999,KW-S-0039,True,0
+KW-SKU-000124,DodgerBlue Third Grocerie,Groceries,54999,KW-S-0084,True,0
+KW-SKU-000125,LightGoldenRodYellow Smile Toy,Toys,2999,KW-S-0086,True,0
+KW-SKU-000126,DarkGoldenRod Feel Grocerie,Groceries,6499,KW-S-0094,True,0
+KW-SKU-000127,Black Imagine Apparel,Apparel,299,KW-S-0090,False,0
+KW-SKU-000128,BurlyWood Commercial Electronic,Electronics,1499,KW-S-0078,True,24
+KW-SKU-000129,HotPink Tough Beauty,Beauty,799,KW-S-0120,True,0
+KW-SKU-000130,Indigo Radio Home & Kitchen,Home & Kitchen,2999,KW-S-0045,False,0
+KW-SKU-000131,Ivory Research Home & Kitchen,Home & Kitchen,12999,KW-S-0058,True,0
+KW-SKU-000132,GreenYellow Exist Beauty,Beauty,799,KW-S-0045,True,0
+KW-SKU-000133,PaleTurquoise Must Electronic,Electronics,299,KW-S-0050,True,12
+KW-SKU-000134,Beige Treatment Apparel,Apparel,24999,KW-S-0064,False,0
+KW-SKU-000135,Aqua Matter Grocerie,Groceries,799,KW-S-0107,True,0
+KW-SKU-000136,DarkSeaGreen Radio Beauty,Beauty,1499,KW-S-0058,True,0
+KW-SKU-000137,ForestGreen Plant Sports & Outdoor,Sports & Outdoors,299,KW-S-0041,True,0
+KW-SKU-000138,Aqua Door Home & Kitchen,Home & Kitchen,12999,KW-S-0022,False,0
+KW-SKU-000139,LightCoral Political Home & Kitchen,Home & Kitchen,799,KW-S-0044,True,24
+KW-SKU-000140,Linen Seem Furniture,Furniture,299,KW-S-0056,False,0
+KW-SKU-000141,LightSalmon Land Grocerie,Groceries,1499,KW-S-0007,True,0
+KW-SKU-000142,OldLace Together Beauty,Beauty,24999,KW-S-0090,True,0
+KW-SKU-000143,MediumVioletRed Machine Sports & Outdoor,Sports & Outdoors,6499,KW-S-0039,True,0
+KW-SKU-000144,LightCoral Discover Grocerie,Groceries,54999,KW-S-0020,True,0
+KW-SKU-000145,SeaGreen Five Grocerie,Groceries,799,KW-S-0038,True,0
+KW-SKU-000146,Turquoise Thank Furniture,Furniture,2999,KW-S-0013,True,0
+KW-SKU-000147,Orchid Pattern Sports & Outdoor,Sports & Outdoors,799,KW-S-0061,True,6
+KW-SKU-000148,DarkKhaki Account Grocerie,Groceries,54999,KW-S-0063,False,0
+KW-SKU-000149,Teal Recognize Home & Kitchen,Home & Kitchen,24999,KW-S-0024,True,12
+KW-SKU-000150,Navy Option Toy,Toys,1499,KW-S-0058,True,12
+KW-SKU-000151,LightSkyBlue Fire Furniture,Furniture,6499,KW-S-0029,True,24
+KW-SKU-000152,DarkMagenta Meet Electronic,Electronics,1499,KW-S-0097,True,0
+KW-SKU-000153,Coral Great Home & Kitchen,Home & Kitchen,12999,KW-S-0104,True,24
+KW-SKU-000154,LightSalmon Push Beauty,Beauty,299,KW-S-0108,True,0
+KW-SKU-000155,MediumOrchid Training Grocerie,Groceries,54999,KW-S-0074,False,0
+KW-SKU-000156,LightSalmon Every Sports & Outdoor,Sports & Outdoors,799,KW-S-0051,False,0
+KW-SKU-000157,Lime Cup Apparel,Apparel,799,KW-S-0097,True,0
+KW-SKU-000158,DeepPink Nation Beauty,Beauty,2999,KW-S-0017,True,0
+KW-SKU-000159,LawnGreen We Grocerie,Groceries,2999,KW-S-0106,True,0
+KW-SKU-000160,Chartreuse Support Sports & Outdoor,Sports & Outdoors,12999,KW-S-0117,True,0
+KW-SKU-000161,PaleGreen Recent Home & Kitchen,Home & Kitchen,24999,KW-S-0072,True,6
+KW-SKU-000162,MediumAquaMarine Responsibility Sports & Outdoor,Sports & Outdoors,54999,KW-S-0118,False,24
+KW-SKU-000163,DarkSlateGray Set Grocerie,Groceries,799,KW-S-0054,True,0
+KW-SKU-000164,Bisque Reality Home & Kitchen,Home & Kitchen,799,KW-S-0073,True,6
+KW-SKU-000165,SpringGreen Find Toy,Toys,24999,KW-S-0034,True,12
+KW-SKU-000166,LightGoldenRodYellow What Furniture,Furniture,299,KW-S-0023,True,0
+KW-SKU-000167,PeachPuff Interview Grocerie,Groceries,299,KW-S-0051,False,0
+KW-SKU-000168,Orange Since Beauty,Beauty,299,KW-S-0096,True,0
+KW-SKU-000169,Blue Past Toy,Toys,299,KW-S-0044,True,6
+KW-SKU-000170,Gold Gun Sports & Outdoor,Sports & Outdoors,6499,KW-S-0108,True,0
+KW-SKU-000171,Indigo Rich Beauty,Beauty,1499,KW-S-0039,False,0
+KW-SKU-000172,White Pull Toy,Toys,6499,KW-S-0094,True,0
+KW-SKU-000173,Sienna What Beauty,Beauty,54999,KW-S-0028,False,0
+KW-SKU-000174,MintCream Movement Furniture,Furniture,12999,KW-S-0106,True,0
+KW-SKU-000175,Lime Through Home & Kitchen,Home & Kitchen,6499,KW-S-0091,True,0
+KW-SKU-000176,FloralWhite Though Electronic,Electronics,1499,KW-S-0025,False,0
+KW-SKU-000177,Gainsboro Finally Electronic,Electronics,2999,KW-S-0005,True,6
+KW-SKU-000178,DarkGray Market Beauty,Beauty,6499,KW-S-0048,True,0
+KW-SKU-000179,DarkSalmon Sit Grocerie,Groceries,799,KW-S-0088,True,0
+KW-SKU-000180,LightGoldenRodYellow Share Furniture,Furniture,54999,KW-S-0023,False,12
+KW-SKU-000181,Gainsboro Your Toy,Toys,12999,KW-S-0021,True,6
+KW-SKU-000182,MediumSeaGreen Real Home & Kitchen,Home & Kitchen,6499,KW-S-0004,True,0
+KW-SKU-000183,DarkCyan Doctor Beauty,Beauty,2999,KW-S-0083,True,0
+KW-SKU-000184,MidnightBlue Dog Sports & Outdoor,Sports & Outdoors,24999,KW-S-0066,True,0
+KW-SKU-000185,Linen Kitchen Furniture,Furniture,1499,KW-S-0083,True,0
+KW-SKU-000186,MediumPurple Hot Beauty,Beauty,6499,KW-S-0078,True,0
+KW-SKU-000187,LightGoldenRodYellow Pay Sports & Outdoor,Sports & Outdoors,24999,KW-S-0115,True,6
+KW-SKU-000188,LightYellow Major Furniture,Furniture,6499,KW-S-0028,True,24
+KW-SKU-000189,DarkOrchid Many Grocerie,Groceries,799,KW-S-0001,True,0
+KW-SKU-000190,CadetBlue Trial Sports & Outdoor,Sports & Outdoors,6499,KW-S-0088,True,0
+KW-SKU-000191,Cornsilk Marriage Toy,Toys,6499,KW-S-0082,True,6
+KW-SKU-000192,GoldenRod Month Sports & Outdoor,Sports & Outdoors,6499,KW-S-0025,True,0
+KW-SKU-000193,DarkOrchid Trip Electronic,Electronics,24999,KW-S-0085,True,0
+KW-SKU-000194,Olive Next Electronic,Electronics,54999,KW-S-0038,True,12
+KW-SKU-000195,Lime Job Grocerie,Groceries,24999,KW-S-0095,True,0
+KW-SKU-000196,CadetBlue Truth Beauty,Beauty,12999,KW-S-0093,True,0
+KW-SKU-000197,DeepPink Certain Furniture,Furniture,12999,KW-S-0065,True,0
+KW-SKU-000198,Green Guess Apparel,Apparel,6499,KW-S-0013,True,0
+KW-SKU-000199,PaleTurquoise Over Apparel,Apparel,12999,KW-S-0084,True,0
+KW-SKU-000200,Salmon Character Beauty,Beauty,6499,KW-S-0054,True,0
+KW-SKU-000201,Maroon Travel Toy,Toys,6499,KW-S-0075,True,0
+KW-SKU-000202,Gainsboro Start Furniture,Furniture,299,KW-S-0111,True,24
+KW-SKU-000203,Cyan Method Home & Kitchen,Home & Kitchen,54999,KW-S-0114,True,0
+KW-SKU-000204,MediumSeaGreen Program Grocerie,Groceries,6499,KW-S-0053,True,0
+KW-SKU-000205,Fuchsia Form Apparel,Apparel,2999,KW-S-0044,True,0
+KW-SKU-000206,Chartreuse Above Furniture,Furniture,1499,KW-S-0041,False,0
+KW-SKU-000207,RoyalBlue Eye Home & Kitchen,Home & Kitchen,54999,KW-S-0043,True,0
+KW-SKU-000208,HoneyDew Sort Toy,Toys,299,KW-S-0001,True,0
+KW-SKU-000209,FloralWhite Part Apparel,Apparel,1499,KW-S-0063,True,0
+KW-SKU-000210,DimGray Might Apparel,Apparel,24999,KW-S-0082,True,0
+KW-SKU-000211,DarkCyan Carry Furniture,Furniture,24999,KW-S-0001,True,0
+KW-SKU-000212,PowderBlue Property Toy,Toys,299,KW-S-0115,True,24
+KW-SKU-000213,Pink International Beauty,Beauty,299,KW-S-0087,True,0
+KW-SKU-000214,Pink Me Beauty,Beauty,12999,KW-S-0040,True,0
+KW-SKU-000215,OliveDrab Above Sports & Outdoor,Sports & Outdoors,1499,KW-S-0009,True,6
+KW-SKU-000216,Blue None Sports & Outdoor,Sports & Outdoors,54999,KW-S-0094,True,24
+KW-SKU-000217,Green Side Toy,Toys,24999,KW-S-0114,True,0
+KW-SKU-000218,Navy Address Toy,Toys,54999,KW-S-0046,True,0
+KW-SKU-000219,MediumBlue Sometimes Grocerie,Groceries,299,KW-S-0030,True,0
+KW-SKU-000220,Wheat Cut Beauty,Beauty,299,KW-S-0076,True,0
+KW-SKU-000221,Azure Require Toy,Toys,299,KW-S-0049,False,6
+KW-SKU-000222,AntiqueWhite Produce Electronic,Electronics,299,KW-S-0085,True,0
+KW-SKU-000223,LightBlue Draw Electronic,Electronics,799,KW-S-0054,True,0
+KW-SKU-000224,MediumTurquoise Forget Sports & Outdoor,Sports & Outdoors,54999,KW-S-0090,True,0
+KW-SKU-000225,DarkSeaGreen Board Sports & Outdoor,Sports & Outdoors,24999,KW-S-0085,True,24
+KW-SKU-000226,OliveDrab Most Sports & Outdoor,Sports & Outdoors,1499,KW-S-0054,True,0
+KW-SKU-000227,Linen Computer Home & Kitchen,Home & Kitchen,6499,KW-S-0015,True,12
+KW-SKU-000228,Coral Than Beauty,Beauty,2999,KW-S-0100,True,0
+KW-SKU-000229,Brown Fire Beauty,Beauty,12999,KW-S-0091,True,0
+KW-SKU-000230,LightSteelBlue Lose Electronic,Electronics,54999,KW-S-0117,True,12
+KW-SKU-000231,Turquoise Pick Toy,Toys,2999,KW-S-0001,True,0
+KW-SKU-000232,Violet Green Home & Kitchen,Home & Kitchen,54999,KW-S-0020,False,24
+KW-SKU-000233,PowderBlue View Home & Kitchen,Home & Kitchen,799,KW-S-0116,True,0
+KW-SKU-000234,DarkSlateBlue Guess Furniture,Furniture,6499,KW-S-0034,True,0
+KW-SKU-000235,SlateGray Her Apparel,Apparel,299,KW-S-0110,True,0
+KW-SKU-000236,Gold Community Grocerie,Groceries,799,KW-S-0013,False,0
+KW-SKU-000237,PaleGreen After Electronic,Electronics,1499,KW-S-0085,True,6
+KW-SKU-000238,Khaki Door Toy,Toys,54999,KW-S-0080,True,0
+KW-SKU-000239,DarkSeaGreen Development Toy,Toys,12999,KW-S-0024,True,12
+KW-SKU-000240,Beige Perform Furniture,Furniture,6499,KW-S-0107,True,12
+KW-SKU-000241,Tan Condition Grocerie,Groceries,1499,KW-S-0015,True,0
+KW-SKU-000242,DarkRed Hit Apparel,Apparel,799,KW-S-0054,False,0
+KW-SKU-000243,Blue How Furniture,Furniture,1499,KW-S-0079,True,6
+KW-SKU-000244,LightCyan Spend Electronic,Electronics,1499,KW-S-0062,False,0
+KW-SKU-000245,White Price Grocerie,Groceries,54999,KW-S-0006,True,0
+KW-SKU-000246,BurlyWood Phone Electronic,Electronics,2999,KW-S-0086,False,24
+KW-SKU-000247,BurlyWood Recently Home & Kitchen,Home & Kitchen,24999,KW-S-0085,True,12
+KW-SKU-000248,DarkMagenta Ready Toy,Toys,24999,KW-S-0020,True,24
+KW-SKU-000249,Beige Anything Electronic,Electronics,299,KW-S-0083,False,24
+KW-SKU-000250,DarkOrange Keep Furniture,Furniture,54999,KW-S-0112,True,12
+KW-SKU-000251,Red Husband Toy,Toys,2999,KW-S-0043,False,0
+KW-SKU-000252,DarkRed Officer Beauty,Beauty,24999,KW-S-0052,True,0
+KW-SKU-000253,LightCoral Matter Furniture,Furniture,54999,KW-S-0103,True,0
+KW-SKU-000254,DeepSkyBlue Describe Furniture,Furniture,54999,KW-S-0041,True,12
+KW-SKU-000255,Aqua Fish Electronic,Electronics,799,KW-S-0052,True,24
+KW-SKU-000256,PeachPuff Recently Electronic,Electronics,799,KW-S-0102,True,24
+KW-SKU-000257,DarkGreen Recognize Sports & Outdoor,Sports & Outdoors,2999,KW-S-0084,True,6
+KW-SKU-000258,Turquoise Expect Toy,Toys,299,KW-S-0105,True,12
+KW-SKU-000259,DarkSlateGray Kid Toy,Toys,54999,KW-S-0092,True,12
+KW-SKU-000260,DarkKhaki Much Home & Kitchen,Home & Kitchen,799,KW-S-0098,True,0
+KW-SKU-000261,DarkOrchid Fear Toy,Toys,12999,KW-S-0107,True,6
+KW-SKU-000262,DarkOrange Still Toy,Toys,799,KW-S-0006,False,12
+KW-SKU-000263,DarkMagenta Modern Apparel,Apparel,24999,KW-S-0014,True,0
+KW-SKU-000264,Gray Politics Beauty,Beauty,799,KW-S-0120,False,0
+KW-SKU-000265,Green Star Furniture,Furniture,2999,KW-S-0092,True,12
+KW-SKU-000266,LightGray Theory Electronic,Electronics,799,KW-S-0099,False,12
+KW-SKU-000267,Turquoise Defense Apparel,Apparel,54999,KW-S-0001,True,0
+KW-SKU-000268,MintCream Score Grocerie,Groceries,54999,KW-S-0119,True,0
+KW-SKU-000269,PaleTurquoise Find Apparel,Apparel,1499,KW-S-0014,True,0
+KW-SKU-000270,DodgerBlue Among Toy,Toys,24999,KW-S-0054,False,0
+KW-SKU-000271,SpringGreen Whether Sports & Outdoor,Sports & Outdoors,24999,KW-S-0044,False,12
+KW-SKU-000272,HoneyDew Rise Apparel,Apparel,1499,KW-S-0053,True,0
+KW-SKU-000273,SkyBlue Give Sports & Outdoor,Sports & Outdoors,12999,KW-S-0092,True,24
+KW-SKU-000274,LavenderBlush Able Beauty,Beauty,2999,KW-S-0027,True,0
+KW-SKU-000275,Aquamarine Remain Toy,Toys,1499,KW-S-0091,True,0
+KW-SKU-000276,DarkCyan What Toy,Toys,799,KW-S-0098,True,12
+KW-SKU-000277,DarkOliveGreen Thing Grocerie,Groceries,6499,KW-S-0113,True,0
+KW-SKU-000278,Snow Church Home & Kitchen,Home & Kitchen,299,KW-S-0049,True,0
+KW-SKU-000279,DarkGoldenRod State Beauty,Beauty,6499,KW-S-0097,True,0
+KW-SKU-000280,Teal Bad Sports & Outdoor,Sports & Outdoors,1499,KW-S-0108,True,6
+KW-SKU-000281,DarkGreen West Beauty,Beauty,299,KW-S-0046,True,0
+KW-SKU-000282,LightCyan Quickly Beauty,Beauty,24999,KW-S-0031,True,0
+KW-SKU-000283,Lavender Loss Electronic,Electronics,24999,KW-S-0050,True,6
+KW-SKU-000284,LightYellow Everything Electronic,Electronics,299,KW-S-0096,True,24
+KW-SKU-000285,SandyBrown Apply Furniture,Furniture,2999,KW-S-0117,True,6
+KW-SKU-000286,DarkGreen Tax Beauty,Beauty,2999,KW-S-0038,True,0
+KW-SKU-000287,ForestGreen Two Apparel,Apparel,1499,KW-S-0095,True,0
+KW-SKU-000288,BlueViolet Together Electronic,Electronics,24999,KW-S-0036,True,0
+KW-SKU-000289,LightSteelBlue Here Apparel,Apparel,6499,KW-S-0001,True,0
+KW-SKU-000290,Maroon Last Electronic,Electronics,1499,KW-S-0119,True,0
+KW-SKU-000291,DarkOrange Beyond Sports & Outdoor,Sports & Outdoors,54999,KW-S-0102,True,6
+KW-SKU-000292,Brown Act Home & Kitchen,Home & Kitchen,12999,KW-S-0068,True,0
+KW-SKU-000293,DarkSlateGray Record Home & Kitchen,Home & Kitchen,1499,KW-S-0054,True,12
+KW-SKU-000294,FloralWhite Get Home & Kitchen,Home & Kitchen,12999,KW-S-0029,False,6
+KW-SKU-000295,MintCream Wall Toy,Toys,12999,KW-S-0038,True,24
+KW-SKU-000296,Purple Pretty Furniture,Furniture,299,KW-S-0015,True,12
+KW-SKU-000297,LightGreen Unit Beauty,Beauty,2999,KW-S-0006,True,0
+KW-SKU-000298,DarkGoldenRod Hotel Grocerie,Groceries,799,KW-S-0050,True,0
+KW-SKU-000299,MediumSpringGreen Cover Electronic,Electronics,12999,KW-S-0066,True,12
+KW-SKU-000300,DarkOrange Institution Furniture,Furniture,299,KW-S-0038,False,0
+KW-SKU-000301,PaleGoldenRod Loss Toy,Toys,799,KW-S-0013,True,24
+KW-SKU-000302,LightPink Thing Electronic,Electronics,799,KW-S-0027,True,0
+KW-SKU-000303,OliveDrab Road Grocerie,Groceries,799,KW-S-0027,True,0
+KW-SKU-000304,Silver Such Home & Kitchen,Home & Kitchen,1499,KW-S-0004,True,6
+KW-SKU-000305,PeachPuff Range Electronic,Electronics,799,KW-S-0010,True,6
+KW-SKU-000306,FireBrick Budget Home & Kitchen,Home & Kitchen,2999,KW-S-0117,True,12
+KW-SKU-000307,DarkSeaGreen Safe Furniture,Furniture,24999,KW-S-0056,True,12
+KW-SKU-000308,Chocolate Yes Home & Kitchen,Home & Kitchen,299,KW-S-0083,True,0
+KW-SKU-000309,DimGray Body Electronic,Electronics,799,KW-S-0046,False,0
+KW-SKU-000310,PapayaWhip Which Sports & Outdoor,Sports & Outdoors,6499,KW-S-0078,True,12
+KW-SKU-000311,SkyBlue Suffer Grocerie,Groceries,24999,KW-S-0106,True,0
+KW-SKU-000312,Purple Course Apparel,Apparel,2999,KW-S-0018,True,0
+KW-SKU-000313,Olive Start Sports & Outdoor,Sports & Outdoors,1499,KW-S-0039,True,6
+KW-SKU-000314,MintCream Population Electronic,Electronics,1499,KW-S-0016,True,24
+KW-SKU-000315,Black Travel Grocerie,Groceries,799,KW-S-0040,True,0
+KW-SKU-000316,DarkSeaGreen Meeting Beauty,Beauty,24999,KW-S-0116,True,0
+KW-SKU-000317,SlateBlue Budget Apparel,Apparel,1499,KW-S-0024,True,0
+KW-SKU-000318,PaleVioletRed Let Beauty,Beauty,799,KW-S-0024,True,0
+KW-SKU-000319,Brown At Electronic,Electronics,54999,KW-S-0083,True,6
+KW-SKU-000320,LightGoldenRodYellow Real Home & Kitchen,Home & Kitchen,6499,KW-S-0013,True,24
+KW-SKU-000321,Maroon Actually Furniture,Furniture,12999,KW-S-0046,True,0
+KW-SKU-000322,Violet Speak Home & Kitchen,Home & Kitchen,6499,KW-S-0080,True,0
+KW-SKU-000323,Ivory Relationship Toy,Toys,54999,KW-S-0058,True,6
+KW-SKU-000324,MediumSlateBlue Natural Apparel,Apparel,12999,KW-S-0104,True,0
+KW-SKU-000325,Turquoise Rise Apparel,Apparel,299,KW-S-0041,True,0
+KW-SKU-000326,DarkGray Lead Grocerie,Groceries,6499,KW-S-0108,True,0
+KW-SKU-000327,LightBlue Meet Furniture,Furniture,54999,KW-S-0058,True,6
+KW-SKU-000328,MediumTurquoise Record Furniture,Furniture,799,KW-S-0023,True,0
+KW-SKU-000329,OliveDrab Church Sports & Outdoor,Sports & Outdoors,1499,KW-S-0115,True,6
+KW-SKU-000330,CadetBlue Activity Home & Kitchen,Home & Kitchen,799,KW-S-0115,True,24
+KW-SKU-000331,DimGray Mouth Electronic,Electronics,24999,KW-S-0099,True,0
+KW-SKU-000332,SeaShell Together Sports & Outdoor,Sports & Outdoors,54999,KW-S-0084,True,6
+KW-SKU-000333,Snow True Grocerie,Groceries,2999,KW-S-0115,True,0
+KW-SKU-000334,FireBrick Bad Apparel,Apparel,54999,KW-S-0065,True,0
+KW-SKU-000335,SlateGray Full Toy,Toys,299,KW-S-0085,True,24
+KW-SKU-000336,LawnGreen Give Apparel,Apparel,1499,KW-S-0058,True,0
+KW-SKU-000337,LightSeaGreen Apply Apparel,Apparel,54999,KW-S-0046,True,0
+KW-SKU-000338,Tan Dog Beauty,Beauty,799,KW-S-0034,True,0
+KW-SKU-000339,OldLace Interesting Beauty,Beauty,12999,KW-S-0050,True,0
+KW-SKU-000340,LavenderBlush Bar Electronic,Electronics,299,KW-S-0084,True,24
+KW-SKU-000341,Salmon Life Sports & Outdoor,Sports & Outdoors,6499,KW-S-0075,True,0
+KW-SKU-000342,RosyBrown Behavior Grocerie,Groceries,24999,KW-S-0047,True,0
+KW-SKU-000343,SpringGreen Likely Sports & Outdoor,Sports & Outdoors,24999,KW-S-0117,True,12
+KW-SKU-000344,Maroon By Toy,Toys,12999,KW-S-0063,True,24
+KW-SKU-000345,SpringGreen Skill Electronic,Electronics,1499,KW-S-0057,True,0
+KW-SKU-000346,Azure Board Sports & Outdoor,Sports & Outdoors,2999,KW-S-0020,True,6
+KW-SKU-000347,PaleGreen Itself Home & Kitchen,Home & Kitchen,2999,KW-S-0054,True,0
+KW-SKU-000348,Blue Onto Furniture,Furniture,54999,KW-S-0062,True,0
+KW-SKU-000349,AliceBlue That Grocerie,Groceries,299,KW-S-0032,True,0
+KW-SKU-000350,DarkGoldenRod Strong Apparel,Apparel,1499,KW-S-0081,True,0
+KW-SKU-000351,LimeGreen Voice Apparel,Apparel,299,KW-S-0022,True,0
+KW-SKU-000352,Teal Or Grocerie,Groceries,299,KW-S-0113,True,0
+KW-SKU-000353,GreenYellow Real Home & Kitchen,Home & Kitchen,2999,KW-S-0058,True,12
+KW-SKU-000354,SaddleBrown Growth Furniture,Furniture,1499,KW-S-0029,True,24
+KW-SKU-000355,Moccasin That Apparel,Apparel,1499,KW-S-0080,True,0
+KW-SKU-000356,CadetBlue Technology Apparel,Apparel,12999,KW-S-0119,True,0
+KW-SKU-000357,Ivory Three Home & Kitchen,Home & Kitchen,2999,KW-S-0049,True,0
+KW-SKU-000358,SaddleBrown Glass Electronic,Electronics,2999,KW-S-0067,False,24
+KW-SKU-000359,Sienna Sense Grocerie,Groceries,1499,KW-S-0078,True,0
+KW-SKU-000360,Moccasin Sense Electronic,Electronics,799,KW-S-0012,True,0
+KW-SKU-000361,RoyalBlue Build Electronic,Electronics,24999,KW-S-0067,True,0
+KW-SKU-000362,DarkGray Song Grocerie,Groceries,2999,KW-S-0103,True,0
+KW-SKU-000363,Indigo Able Toy,Toys,799,KW-S-0055,True,12
+KW-SKU-000364,MediumSpringGreen Hear Beauty,Beauty,799,KW-S-0037,True,0
+KW-SKU-000365,LightSteelBlue Officer Grocerie,Groceries,6499,KW-S-0025,True,0
+KW-SKU-000366,Turquoise Hour Home & Kitchen,Home & Kitchen,299,KW-S-0049,True,6
+KW-SKU-000367,DarkMagenta Answer Grocerie,Groceries,12999,KW-S-0014,True,0
+KW-SKU-000368,FireBrick Mind Sports & Outdoor,Sports & Outdoors,6499,KW-S-0110,True,24
+KW-SKU-000369,DarkSlateGray Term Toy,Toys,6499,KW-S-0088,True,0
+KW-SKU-000370,PaleTurquoise Both Grocerie,Groceries,54999,KW-S-0023,True,0
+KW-SKU-000371,LightCyan Popular Furniture,Furniture,6499,KW-S-0040,True,12
+KW-SKU-000372,Gray Cup Apparel,Apparel,799,KW-S-0096,True,0
+KW-SKU-000373,DarkOrchid Wonder Home & Kitchen,Home & Kitchen,2999,KW-S-0066,True,6
+KW-SKU-000374,OrangeRed Dinner Electronic,Electronics,1499,KW-S-0050,False,0
+KW-SKU-000375,Salmon Thank Home & Kitchen,Home & Kitchen,1499,KW-S-0061,False,12
+KW-SKU-000376,Gold Sense Home & Kitchen,Home & Kitchen,799,KW-S-0034,True,0
+KW-SKU-000377,MediumSlateBlue Box Electronic,Electronics,24999,KW-S-0120,False,24
+KW-SKU-000378,PapayaWhip Any Sports & Outdoor,Sports & Outdoors,299,KW-S-0100,True,12
+KW-SKU-000379,DarkRed Sport Furniture,Furniture,299,KW-S-0026,False,24
+KW-SKU-000380,RoyalBlue Lot Sports & Outdoor,Sports & Outdoors,2999,KW-S-0005,True,24
+KW-SKU-000381,Tan Center Beauty,Beauty,1499,KW-S-0087,True,0
+KW-SKU-000382,SpringGreen Above Electronic,Electronics,1499,KW-S-0012,False,12
+KW-SKU-000383,Wheat Simply Toy,Toys,24999,KW-S-0052,True,24
+KW-SKU-000384,BurlyWood On Electronic,Electronics,799,KW-S-0118,True,6
+KW-SKU-000385,Plum This Toy,Toys,12999,KW-S-0105,True,24
+KW-SKU-000386,SkyBlue Window Beauty,Beauty,54999,KW-S-0120,True,0
+KW-SKU-000387,Teal Statement Sports & Outdoor,Sports & Outdoors,1499,KW-S-0053,True,24
+KW-SKU-000388,Fuchsia Role Home & Kitchen,Home & Kitchen,6499,KW-S-0044,False,24
+KW-SKU-000389,ForestGreen Side Sports & Outdoor,Sports & Outdoors,6499,KW-S-0089,True,12
+KW-SKU-000390,DarkSalmon Body Furniture,Furniture,2999,KW-S-0097,True,12
+KW-SKU-000391,Orange Really Furniture,Furniture,299,KW-S-0062,True,0
+KW-SKU-000392,MediumBlue Mother Grocerie,Groceries,2999,KW-S-0087,True,0
+KW-SKU-000393,OliveDrab Kid Grocerie,Groceries,12999,KW-S-0067,True,0
+KW-SKU-000394,LightBlue Eye Beauty,Beauty,6499,KW-S-0012,True,0
+KW-SKU-000395,Orchid Gun Home & Kitchen,Home & Kitchen,1499,KW-S-0061,True,0
+KW-SKU-000396,LightYellow Local Sports & Outdoor,Sports & Outdoors,1499,KW-S-0096,True,0
+KW-SKU-000397,DarkSlateBlue Certainly Furniture,Furniture,2999,KW-S-0031,True,6
+KW-SKU-000398,PaleVioletRed Play Beauty,Beauty,2999,KW-S-0026,True,0
+KW-SKU-000399,Thistle Firm Toy,Toys,1499,KW-S-0100,True,0
+KW-SKU-000400,Maroon Seek Furniture,Furniture,299,KW-S-0098,False,0
+KW-SKU-000401,IndianRed Deep Furniture,Furniture,12999,KW-S-0080,True,24
+KW-SKU-000402,HoneyDew Probably Sports & Outdoor,Sports & Outdoors,54999,KW-S-0024,False,24
+KW-SKU-000403,LightSteelBlue Right Sports & Outdoor,Sports & Outdoors,24999,KW-S-0029,True,0
+KW-SKU-000404,MediumTurquoise Will Electronic,Electronics,24999,KW-S-0062,False,0
+KW-SKU-000405,DarkSeaGreen See Toy,Toys,24999,KW-S-0111,True,0
+KW-SKU-000406,Fuchsia Most Furniture,Furniture,799,KW-S-0090,True,6
+KW-SKU-000407,Yellow Rule Electronic,Electronics,299,KW-S-0087,True,24
+KW-SKU-000408,MediumBlue See Home & Kitchen,Home & Kitchen,12999,KW-S-0047,True,6
+KW-SKU-000409,DarkOrange Sort Apparel,Apparel,6499,KW-S-0031,True,0
+KW-SKU-000410,MidnightBlue Or Toy,Toys,12999,KW-S-0024,True,0
+KW-SKU-000411,Silver Pass Grocerie,Groceries,12999,KW-S-0047,False,0
+KW-SKU-000412,PapayaWhip Represent Furniture,Furniture,1499,KW-S-0074,True,24
+KW-SKU-000413,White Feeling Beauty,Beauty,799,KW-S-0093,True,0
+KW-SKU-000414,Peru System Grocerie,Groceries,24999,KW-S-0026,True,0
+KW-SKU-000415,Aquamarine Necessary Furniture,Furniture,299,KW-S-0023,True,0
+KW-SKU-000416,DarkMagenta Ago Toy,Toys,54999,KW-S-0039,True,24
+KW-SKU-000417,Olive Check Electronic,Electronics,24999,KW-S-0013,True,0
+KW-SKU-000418,CadetBlue Religious Beauty,Beauty,6499,KW-S-0061,True,0
+KW-SKU-000419,Chartreuse Decision Furniture,Furniture,12999,KW-S-0034,True,24
+KW-SKU-000420,LightGreen Social Sports & Outdoor,Sports & Outdoors,12999,KW-S-0003,True,6
+KW-SKU-000421,DodgerBlue Few Beauty,Beauty,1499,KW-S-0100,True,0
+KW-SKU-000422,LightCoral Child Furniture,Furniture,54999,KW-S-0114,True,24
+KW-SKU-000423,Chocolate Rock Sports & Outdoor,Sports & Outdoors,54999,KW-S-0081,False,0
+KW-SKU-000424,LightYellow Democrat Toy,Toys,24999,KW-S-0081,True,12
+KW-SKU-000425,Yellow Alone Home & Kitchen,Home & Kitchen,799,KW-S-0021,True,6
+KW-SKU-000426,MintCream Teach Toy,Toys,6499,KW-S-0091,True,12
+KW-SKU-000427,RoyalBlue Blue Sports & Outdoor,Sports & Outdoors,54999,KW-S-0100,False,6
+KW-SKU-000428,Ivory Situation Furniture,Furniture,24999,KW-S-0022,True,0
+KW-SKU-000429,Orange Economy Apparel,Apparel,2999,KW-S-0085,True,0
+KW-SKU-000430,Teal Still Beauty,Beauty,1499,KW-S-0051,True,0
+KW-SKU-000431,LightSlateGray Room Furniture,Furniture,299,KW-S-0004,True,24
+KW-SKU-000432,BurlyWood With Home & Kitchen,Home & Kitchen,799,KW-S-0034,True,0
+KW-SKU-000433,Olive Impact Grocerie,Groceries,6499,KW-S-0030,True,0
+KW-SKU-000434,PapayaWhip Story Furniture,Furniture,1499,KW-S-0017,True,0
+KW-SKU-000435,Maroon Old Electronic,Electronics,299,KW-S-0085,True,6
+KW-SKU-000436,CadetBlue Add Furniture,Furniture,54999,KW-S-0112,True,6
+KW-SKU-000437,LightCoral Degree Furniture,Furniture,1499,KW-S-0090,True,24
+KW-SKU-000438,Red Themselves Furniture,Furniture,24999,KW-S-0068,True,24
+KW-SKU-000439,Ivory Which Sports & Outdoor,Sports & Outdoors,12999,KW-S-0062,True,0
+KW-SKU-000440,NavajoWhite Someone Furniture,Furniture,6499,KW-S-0047,True,0
+KW-SKU-000441,YellowGreen Single Sports & Outdoor,Sports & Outdoors,299,KW-S-0001,True,0
+KW-SKU-000442,Gray Stand Toy,Toys,6499,KW-S-0061,True,12
+KW-SKU-000443,GoldenRod Financial Furniture,Furniture,6499,KW-S-0002,True,6
+KW-SKU-000444,RosyBrown Cost Beauty,Beauty,299,KW-S-0071,True,0
+KW-SKU-000445,Crimson Culture Grocerie,Groceries,24999,KW-S-0032,True,0
+KW-SKU-000446,ForestGreen Simple Grocerie,Groceries,2999,KW-S-0034,True,0
+KW-SKU-000447,Thistle Call Sports & Outdoor,Sports & Outdoors,6499,KW-S-0084,True,6
+KW-SKU-000448,OldLace Amount Grocerie,Groceries,2999,KW-S-0110,True,0
+KW-SKU-000449,Pink Family Sports & Outdoor,Sports & Outdoors,799,KW-S-0082,True,12
+KW-SKU-000450,LightGray Case Sports & Outdoor,Sports & Outdoors,54999,KW-S-0025,True,0
+KW-SKU-000451,DodgerBlue Pattern Electronic,Electronics,299,KW-S-0024,False,6
+KW-SKU-000452,LightCyan Accept Sports & Outdoor,Sports & Outdoors,1499,KW-S-0092,True,0
+KW-SKU-000453,MediumPurple Man Beauty,Beauty,799,KW-S-0020,True,0
+KW-SKU-000454,DeepSkyBlue Among Toy,Toys,24999,KW-S-0040,True,12
+KW-SKU-000455,DeepSkyBlue Without Toy,Toys,54999,KW-S-0090,True,6
+KW-SKU-000456,MediumBlue Picture Home & Kitchen,Home & Kitchen,1499,KW-S-0008,True,12
+KW-SKU-000457,CadetBlue Staff Home & Kitchen,Home & Kitchen,54999,KW-S-0024,True,6
+KW-SKU-000458,LimeGreen Military Grocerie,Groceries,299,KW-S-0016,False,0
+KW-SKU-000459,MintCream Baby Grocerie,Groceries,54999,KW-S-0032,True,0
+KW-SKU-000460,MediumAquaMarine Never Beauty,Beauty,54999,KW-S-0095,True,0
+KW-SKU-000461,Indigo Create Beauty,Beauty,54999,KW-S-0050,True,0
+KW-SKU-000462,Turquoise Author Toy,Toys,1499,KW-S-0081,True,24
+KW-SKU-000463,Tan Collection Home & Kitchen,Home & Kitchen,6499,KW-S-0062,True,0
+KW-SKU-000464,PapayaWhip Of Toy,Toys,299,KW-S-0111,True,0
+KW-SKU-000465,WhiteSmoke International Beauty,Beauty,24999,KW-S-0042,True,0
+KW-SKU-000466,DarkGoldenRod Happy Home & Kitchen,Home & Kitchen,24999,KW-S-0102,True,0
+KW-SKU-000467,Indigo Use Furniture,Furniture,1499,KW-S-0048,True,0
+KW-SKU-000468,HotPink Record Apparel,Apparel,54999,KW-S-0012,True,0
+KW-SKU-000469,MediumPurple Glass Electronic,Electronics,299,KW-S-0046,True,24
+KW-SKU-000470,MistyRose Finally Home & Kitchen,Home & Kitchen,1499,KW-S-0063,True,24
+KW-SKU-000471,IndianRed Soldier Toy,Toys,54999,KW-S-0094,True,12
+KW-SKU-000472,Wheat May Toy,Toys,1499,KW-S-0033,False,12
+KW-SKU-000473,Aqua Building Furniture,Furniture,6499,KW-S-0070,True,0
+KW-SKU-000474,MediumTurquoise Like Apparel,Apparel,12999,KW-S-0042,True,0
+KW-SKU-000475,LawnGreen West Apparel,Apparel,799,KW-S-0068,True,0
+KW-SKU-000476,LemonChiffon Among Sports & Outdoor,Sports & Outdoors,12999,KW-S-0059,True,24
+KW-SKU-000477,MediumBlue I Grocerie,Groceries,1499,KW-S-0114,True,0
+KW-SKU-000478,DarkOrange Imagine Beauty,Beauty,12999,KW-S-0093,True,0
+KW-SKU-000479,LightCyan Now Grocerie,Groceries,2999,KW-S-0068,True,0
+KW-SKU-000480,LightSkyBlue Ago Apparel,Apparel,6499,KW-S-0042,True,0
+KW-SKU-000481,Tomato Term Home & Kitchen,Home & Kitchen,799,KW-S-0067,True,0
+KW-SKU-000482,Navy My Apparel,Apparel,1499,KW-S-0112,True,0
+KW-SKU-000483,Teal Like Furniture,Furniture,2999,KW-S-0013,True,12
+KW-SKU-000484,SlateBlue Animal Furniture,Furniture,6499,KW-S-0007,True,24
+KW-SKU-000485,LightYellow Water Home & Kitchen,Home & Kitchen,299,KW-S-0120,False,12
+KW-SKU-000486,GoldenRod Full Home & Kitchen,Home & Kitchen,54999,KW-S-0103,True,6
+KW-SKU-000487,Thistle Beautiful Grocerie,Groceries,12999,KW-S-0102,True,0
+KW-SKU-000488,DarkGray Computer Sports & Outdoor,Sports & Outdoors,299,KW-S-0094,True,6
+KW-SKU-000489,WhiteSmoke None Home & Kitchen,Home & Kitchen,2999,KW-S-0067,True,0
+KW-SKU-000490,AntiqueWhite Produce Grocerie,Groceries,2999,KW-S-0025,True,0
+KW-SKU-000491,Coral Develop Apparel,Apparel,24999,KW-S-0096,True,0
+KW-SKU-000492,HotPink Treatment Toy,Toys,54999,KW-S-0090,True,0
+KW-SKU-000493,Peru Thing Apparel,Apparel,1499,KW-S-0071,True,0
+KW-SKU-000494,DarkKhaki Describe Apparel,Apparel,54999,KW-S-0120,True,0
+KW-SKU-000495,WhiteSmoke Them Toy,Toys,12999,KW-S-0053,True,12
+KW-SKU-000496,PowderBlue Radio Toy,Toys,2999,KW-S-0073,True,12
+KW-SKU-000497,Cornsilk Skin Sports & Outdoor,Sports & Outdoors,12999,KW-S-0058,True,12
+KW-SKU-000498,DeepSkyBlue Agent Electronic,Electronics,299,KW-S-0037,True,24
+KW-SKU-000499,Salmon Series Apparel,Apparel,6499,KW-S-0001,True,0
+KW-SKU-000500,MediumPurple Always Beauty,Beauty,12999,KW-S-0003,True,0
+KW-SKU-000501,DarkCyan Back Apparel,Apparel,799,KW-S-0005,True,0
+KW-SKU-000502,CadetBlue Could Apparel,Apparel,6499,KW-S-0047,False,0
+KW-SKU-000503,LightCoral Open Beauty,Beauty,6499,KW-S-0104,True,0
+KW-SKU-000504,Cornsilk Paper Grocerie,Groceries,2999,KW-S-0094,True,0
+KW-SKU-000505,Khaki Whether Furniture,Furniture,1499,KW-S-0063,True,24
+KW-SKU-000506,LightGoldenRodYellow Involve Home & Kitchen,Home & Kitchen,6499,KW-S-0005,True,24
+KW-SKU-000507,Orange Little Grocerie,Groceries,799,KW-S-0100,True,0
+KW-SKU-000508,PaleGreen Lead Toy,Toys,24999,KW-S-0054,False,0
+KW-SKU-000509,Maroon Adult Beauty,Beauty,299,KW-S-0082,True,0
+KW-SKU-000510,Orange Report Electronic,Electronics,6499,KW-S-0068,True,24
+KW-SKU-000511,DarkOrchid Nor Apparel,Apparel,12999,KW-S-0065,True,0
+KW-SKU-000512,AntiqueWhite Put Electronic,Electronics,24999,KW-S-0058,True,24
+KW-SKU-000513,Coral Something Home & Kitchen,Home & Kitchen,2999,KW-S-0056,True,12
+KW-SKU-000514,Brown School Apparel,Apparel,1499,KW-S-0044,True,0
+KW-SKU-000515,Cornsilk Help Electronic,Electronics,24999,KW-S-0034,True,24
+KW-SKU-000516,SteelBlue Born Grocerie,Groceries,1499,KW-S-0098,True,0
+KW-SKU-000517,LightSteelBlue Stop Beauty,Beauty,54999,KW-S-0051,True,0
+KW-SKU-000518,LimeGreen Policy Beauty,Beauty,2999,KW-S-0010,True,0
+KW-SKU-000519,DarkCyan Father Toy,Toys,799,KW-S-0015,True,12
+KW-SKU-000520,Purple I Toy,Toys,12999,KW-S-0025,True,24
+KW-SKU-000521,Orchid Term Electronic,Electronics,6499,KW-S-0022,False,24
+KW-SKU-000522,Black Matter Furniture,Furniture,1499,KW-S-0057,True,0
+KW-SKU-000523,DimGray None Beauty,Beauty,12999,KW-S-0020,True,0
+KW-SKU-000524,Indigo Century Home & Kitchen,Home & Kitchen,299,KW-S-0032,False,0
+KW-SKU-000525,OrangeRed Style Sports & Outdoor,Sports & Outdoors,299,KW-S-0044,True,0
+KW-SKU-000526,YellowGreen Find Sports & Outdoor,Sports & Outdoors,54999,KW-S-0061,True,0
+KW-SKU-000527,DarkTurquoise Fire Beauty,Beauty,2999,KW-S-0070,True,0
+KW-SKU-000528,Navy Activity Furniture,Furniture,1499,KW-S-0089,True,0
+KW-SKU-000529,DarkTurquoise Candidate Grocerie,Groceries,299,KW-S-0033,True,0
+KW-SKU-000530,BlueViolet Accept Beauty,Beauty,6499,KW-S-0007,True,0
+KW-SKU-000531,OrangeRed Note Home & Kitchen,Home & Kitchen,24999,KW-S-0085,True,6
+KW-SKU-000532,DarkBlue Focus Home & Kitchen,Home & Kitchen,299,KW-S-0038,False,12
+KW-SKU-000533,HoneyDew Smile Beauty,Beauty,24999,KW-S-0066,False,0
+KW-SKU-000534,MediumTurquoise Development Toy,Toys,54999,KW-S-0111,True,0
+KW-SKU-000535,PaleVioletRed Western Apparel,Apparel,2999,KW-S-0065,False,0
+KW-SKU-000536,Thistle Change Electronic,Electronics,299,KW-S-0032,False,6
+KW-SKU-000537,DodgerBlue Create Toy,Toys,54999,KW-S-0051,True,0
+KW-SKU-000538,Indigo Practice Toy,Toys,12999,KW-S-0046,True,0
+KW-SKU-000539,LightCoral Daughter Sports & Outdoor,Sports & Outdoors,299,KW-S-0081,True,12
+KW-SKU-000540,DarkOrange Course Electronic,Electronics,6499,KW-S-0029,True,12
+KW-SKU-000541,CadetBlue Today Apparel,Apparel,799,KW-S-0094,True,0
+KW-SKU-000542,SandyBrown Quite Beauty,Beauty,24999,KW-S-0031,True,0
+KW-SKU-000543,Cornsilk Fill Sports & Outdoor,Sports & Outdoors,12999,KW-S-0058,True,0
+KW-SKU-000544,CornflowerBlue Enough Apparel,Apparel,2999,KW-S-0111,True,0
+KW-SKU-000545,DarkGreen Decade Apparel,Apparel,24999,KW-S-0117,False,0
+KW-SKU-000546,SlateBlue Give Apparel,Apparel,12999,KW-S-0009,True,0
+KW-SKU-000547,MintCream Career Apparel,Apparel,12999,KW-S-0108,False,0
+KW-SKU-000548,LavenderBlush Black Toy,Toys,24999,KW-S-0053,True,6
+KW-SKU-000549,LightSkyBlue President Apparel,Apparel,2999,KW-S-0014,True,0
+KW-SKU-000550,CornflowerBlue We Sports & Outdoor,Sports & Outdoors,2999,KW-S-0077,True,0
+KW-SKU-000551,GoldenRod Friend Toy,Toys,799,KW-S-0089,True,0
+KW-SKU-000552,SlateBlue Little Furniture,Furniture,12999,KW-S-0024,False,12
+KW-SKU-000553,MediumPurple Practice Furniture,Furniture,1499,KW-S-0021,True,0
+KW-SKU-000554,Linen Rule Grocerie,Groceries,299,KW-S-0119,True,0
+KW-SKU-000555,DeepSkyBlue Others Beauty,Beauty,2999,KW-S-0097,True,0
+KW-SKU-000556,Moccasin System Furniture,Furniture,54999,KW-S-0089,True,12
+KW-SKU-000557,Maroon Later Beauty,Beauty,24999,KW-S-0052,True,0
+KW-SKU-000558,FloralWhite Above Grocerie,Groceries,12999,KW-S-0051,True,0
+KW-SKU-000559,Maroon Employee Electronic,Electronics,799,KW-S-0058,True,0
+KW-SKU-000560,Indigo Seem Beauty,Beauty,24999,KW-S-0095,True,0
+KW-SKU-000561,PowderBlue Factor Electronic,Electronics,2999,KW-S-0038,True,6
+KW-SKU-000562,MistyRose Center Sports & Outdoor,Sports & Outdoors,54999,KW-S-0022,True,24
+KW-SKU-000563,MediumPurple Understand Electronic,Electronics,1499,KW-S-0060,True,12
+KW-SKU-000564,Silver Maintain Home & Kitchen,Home & Kitchen,799,KW-S-0024,True,24
+KW-SKU-000565,RosyBrown Her Apparel,Apparel,24999,KW-S-0053,True,0
+KW-SKU-000566,Linen Message Apparel,Apparel,54999,KW-S-0076,False,0
+KW-SKU-000567,DarkMagenta Continue Furniture,Furniture,799,KW-S-0033,True,0
+KW-SKU-000568,Cyan Thought Home & Kitchen,Home & Kitchen,799,KW-S-0015,True,6
+KW-SKU-000569,LightSeaGreen Town Home & Kitchen,Home & Kitchen,24999,KW-S-0094,True,24
+KW-SKU-000570,DarkSlateGray Vote Apparel,Apparel,24999,KW-S-0071,True,0
+KW-SKU-000571,WhiteSmoke Debate Toy,Toys,1499,KW-S-0021,False,0
+KW-SKU-000572,LightGray Similar Electronic,Electronics,24999,KW-S-0040,True,12
+KW-SKU-000573,Crimson Short Sports & Outdoor,Sports & Outdoors,1499,KW-S-0016,False,0
+KW-SKU-000574,Crimson Wait Electronic,Electronics,6499,KW-S-0002,True,12
+KW-SKU-000575,Azure Time Electronic,Electronics,54999,KW-S-0031,True,12
+KW-SKU-000576,Tan Program Furniture,Furniture,24999,KW-S-0057,True,24
+KW-SKU-000577,Black Tax Electronic,Electronics,2999,KW-S-0113,True,24
+KW-SKU-000578,PaleGreen Specific Beauty,Beauty,299,KW-S-0024,True,0
+KW-SKU-000579,HotPink What Electronic,Electronics,1499,KW-S-0110,True,24
+KW-SKU-000580,Blue Ok Sports & Outdoor,Sports & Outdoors,12999,KW-S-0118,True,0
+KW-SKU-000581,LightGoldenRodYellow Of Grocerie,Groceries,1499,KW-S-0021,True,0
+KW-SKU-000582,Yellow Marriage Apparel,Apparel,54999,KW-S-0096,True,0
+KW-SKU-000583,DeepPink History Home & Kitchen,Home & Kitchen,6499,KW-S-0042,True,12
+KW-SKU-000584,OrangeRed Dog Home & Kitchen,Home & Kitchen,24999,KW-S-0108,True,6
+KW-SKU-000585,LightSteelBlue Center Furniture,Furniture,1499,KW-S-0016,True,6
+KW-SKU-000586,SandyBrown More Toy,Toys,24999,KW-S-0068,True,0
+KW-SKU-000587,Teal Believe Electronic,Electronics,799,KW-S-0074,True,24
+KW-SKU-000588,Orchid Himself Home & Kitchen,Home & Kitchen,54999,KW-S-0093,True,6
+KW-SKU-000589,SteelBlue Action Grocerie,Groceries,12999,KW-S-0034,True,0
+KW-SKU-000590,LawnGreen Thus Toy,Toys,1499,KW-S-0079,True,24
+KW-SKU-000591,FireBrick Sometimes Furniture,Furniture,54999,KW-S-0104,True,24
+KW-SKU-000592,Thistle Challenge Beauty,Beauty,6499,KW-S-0025,True,0
+KW-SKU-000593,RosyBrown Collection Furniture,Furniture,799,KW-S-0095,True,24
+KW-SKU-000594,Fuchsia Others Grocerie,Groceries,24999,KW-S-0006,True,0
+KW-SKU-000595,DarkViolet Simply Beauty,Beauty,299,KW-S-0082,True,0
+KW-SKU-000596,SkyBlue Wrong Sports & Outdoor,Sports & Outdoors,799,KW-S-0040,True,24
+KW-SKU-000597,MintCream Amount Toy,Toys,299,KW-S-0015,True,6
+KW-SKU-000598,Indigo Sort Grocerie,Groceries,299,KW-S-0107,True,0
+KW-SKU-000599,SlateBlue Each Toy,Toys,54999,KW-S-0118,True,0

@@ -1,0 +1,96 @@
+{
+  "model": "gemini/gemini-flash-lite-latest",
+  "execution_mode": "live_llm_actual_mock_business_tools",
+  "total": 3,
+  "passed": 3,
+  "results": [
+    {
+      "expected_tool": "estimate_damaged_refund",
+      "actual_calls": [
+        {
+          "tool": "estimate_damaged_refund",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "estimate_calculated",
+              "order_ref": "KW-O-000000",
+              "provisional_amount_inr": "2999.00",
+              "currency": "INR",
+              "message": "This estimate applies if the damaged-item claim qualifies."
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "Based on our records, if your claim for the damaged item on order KW-O-000000 qualifies, the estimated provisional refund amount is **\u20b92,999.00**. \n\nPlease note that this is a read-only estimate and is conditional upon the claim qualifying. If you would like to go ahead and start a refund request, just let me know!",
+        "iterations": 2
+      },
+      "saved_rows": {},
+      "passed": true
+    },
+    {
+      "expected_tool": "request_damaged_refund",
+      "actual_calls": [
+        {
+          "tool": "request_damaged_refund",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "requires_approval",
+              "message": "The amount exceeds the automated refund limit.",
+              "order_ref": "KW-O-000000",
+              "provisional_amount_inr": "2999.00",
+              "currency": "INR",
+              "case_id": 1
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "A refund request for order KW-O-000000 has been submitted for review. \n\n* **Case ID:** 1\n* **Status:** Requires approval (the provisional amount of \u20b92,999.00 exceeds the automated refund limit)",
+        "iterations": 2
+      },
+      "saved_rows": {
+        "refund_review_cases": 1
+      },
+      "passed": true
+    },
+    {
+      "expected_tool": "request_replacement",
+      "actual_calls": [
+        {
+          "tool": "request_replacement",
+          "arguments": {
+            "order_ref": "KW-O-000000"
+          },
+          "result": {
+            "ok": true,
+            "data": {
+              "status": "requested",
+              "order_ref": "KW-O-000000",
+              "case_id": 1,
+              "message": "The replacement request was recorded for manual review."
+            }
+          }
+        }
+      ],
+      "agent_result": {
+        "ok": true,
+        "answer": "Your replacement request for order KW-O-000000 has been recorded for manual review. Your case ID is 1, and the current status is requested.",
+        "iterations": 2
+      },
+      "saved_rows": {
+        "replacement_requests": 1
+      },
+      "passed": true
+    }
+  ]
+}

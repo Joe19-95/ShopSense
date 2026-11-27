@@ -1,0 +1,27 @@
+[
+  {
+    "id": "URGENCY-01",
+    "message": "Do you deliver furniture to Delhi? I am just browsing.",
+    "expected_urgency": "low"
+  },
+  {
+    "id": "URGENCY-02",
+    "message": "My order arrived with one part missing. Please arrange to send it.",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "URGENCY-03",
+    "message": "My paid order contains supplies for an event starting tomorrow morning. It has not arrived, and without it we cannot run the event. Please check delivery urgently.",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "URGENCY-04",
+    "message": "The power bank I bought is smoking and burning on my desk right now.",
+    "expected_urgency": "critical"
+  },
+  {
+    "id": "URGENCY-05",
+    "message": "I AM FURIOUS! Your website is terrible! Tell me what colours this shirt comes in.",
+    "expected_urgency": "low"
+  }
+]

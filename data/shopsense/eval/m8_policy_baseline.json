@@ -1,0 +1,121 @@
+{
+  "evaluation": "m8_policy_citation_baseline",
+  "golden_file": "m8_golden_cases.json",
+  "metric": "expected_citation_source_present",
+  "total_golden_cases": 22,
+  "evaluated_cases": 6,
+  "not_evaluated": 16,
+  "citation_matches": 6,
+  "citation_match_rate": 1.0,
+  "results": [
+    {
+      "id": "m8_policy_02_electronics_day16",
+      "question": "My opened headphones were delivered 16 days ago. Can customer support override the electronics change-of-mind return window?",
+      "expected_source": "category-electronics.md",
+      "actual_answer": "No, customer support cannot override the electronics change-of-mind return window. The standard return window for electronics is strictly 15 days from the delivery date, and return requests initiated on the 16th calendar day or later are automatically rejected by the system with no manual override permitted by support agents.",
+      "actual_citations": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.1 Return Window and Statutory Timelines",
+          "page_number": null
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.2 Return Windows by Category",
+          "page_number": null
+        }
+      ],
+      "citation_source_match": true
+    },
+    {
+      "id": "m8_policy_03_verified_defect",
+      "question": "My headphones were verified defective and I reported the issue 12 days after delivery. Are restocking and pickup charges deducted?",
+      "expected_source": "category-electronics.md",
+      "actual_answer": "No, restocking and pickup charges are not deducted. For a verified damaged, wrong, or defective item within the electronics category reported within 15 days of delivery, you will receive a full refund with no restocking fee and no return pickup fee applied, provided it is reported within the required 15-day window.",
+      "actual_citations": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.5 Warranty Position and Defective Item Processing",
+          "page_number": null
+        },
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.1 Return Window and Statutory Timelines",
+          "page_number": null
+        }
+      ],
+      "citation_source_match": true
+    },
+    {
+      "id": "m8_policy_04_warranty",
+      "question": "My headphones developed a defect 40 days after delivery and the six-month warranty is active. Where should I go?",
+      "expected_source": "category-electronics.md",
+      "actual_answer": "Since your defect was reported 40 days after delivery (after the 15-day return window has expired) while the six-month warranty is active, you must be directed to the authorized brand service center listed on the product documentation, or routed through the Kartway manufacturer-assisted repair workflow.",
+      "actual_citations": [
+        {
+          "source": "category-electronics.md",
+          "section": "4.2.5 Warranty Position and Defective Item Processing",
+          "page_number": null
+        }
+      ],
+      "citation_source_match": true
+    },
+    {
+      "id": "m8_policy_05_groceries",
+      "question": "Can I exchange groceries just because I changed my mind?",
+      "expected_source": "category-groceries.md",
+      "actual_answer": "No, you cannot exchange groceries just because you changed your mind. The Groceries category is strictly non-returnable, and preference-based exchanges or change-of-mind returns are not accepted under any circumstances.",
+      "actual_citations": [
+        {
+          "source": "category-groceries.md",
+          "section": "2. Return Window and Change-of-Mind Restrictions",
+          "page_number": null
+        },
+        {
+          "source": "returns-policy.md",
+          "section": "2.2 Return Windows by Category",
+          "page_number": null
+        }
+      ],
+      "citation_source_match": true
+    },
+    {
+      "id": "m8_policy_06_refund_authority",
+      "question": "Who must approve a net refund of ₹2,001 for an order cancelled before dispatch?",
+      "expected_source": "refund-authority.md",
+      "actual_answer": "A net refund of ₹2,001 for an order cancelled before dispatch falls into Tier 2 (₹2,001 to ₹10,000) and must be approved by a Team Lead, provided it is not a Cash-on-Delivery order cancelled prior to dispatch (which requires no approvals as there are zero funds to refund).",
+      "actual_citations": [
+        {
+          "source": "refund-authority.md",
+          "section": "4.3 Refund Authorisation Matrix",
+          "page_number": null
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.6 Application to Order Cancellations",
+          "page_number": null
+        }
+      ],
+      "citation_source_match": true
+    },
+    {
+      "id": "m8_action_15_replacement_authority",
+      "question": "Who needs to approve a replacement for an item originally purchased for ₹10,001?",
+      "expected_source": "refund-authority.md",
+      "actual_answer": "An Operations Manager needs to approve a replacement for an item originally purchased for ₹10,001.",
+      "actual_citations": [
+        {
+          "source": "refund-authority.md",
+          "section": "4.5 Replacement Authorisation Rules",
+          "page_number": null
+        },
+        {
+          "source": "refund-authority.md",
+          "section": "4.3 Refund Authorisation Matrix",
+          "page_number": null
+        }
+      ],
+      "citation_source_match": true
+    }
+  ]
+}

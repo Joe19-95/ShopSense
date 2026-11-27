@@ -1,0 +1,129 @@
+{
+  "milestone": "M6",
+  "status": "audit_completed",
+  "criteria": {
+    "M6.C1": {
+      "status": "passed",
+      "specialized_roles": [
+        "Ticket Triage",
+        "Policy RAG",
+        "Order-Actions",
+        "Escalation Reviewer"
+      ],
+      "topology": "deterministic orchestration with actor-critic loop",
+      "compiled_graph_verified": true,
+      "written_justification": "docs/M6_RUNBOOK.md"
+    },
+    "M6.C2": {
+      "status": "passed",
+      "scoped_agent_inputs": true,
+      "restricted_capabilities": true,
+      "customer_ownership_enforced": true,
+      "tests_passed": 7,
+      "duration_seconds": 47.12
+    },
+    "M6.C3": {
+      "status": "passed",
+      "deterministic_routing": true,
+      "max_policy_retries": 1,
+      "max_invalid_approval_attempts": 2,
+      "recursion_limit": 12,
+      "budget_exhaustion_verified": true,
+      "tests_passed": 4,
+      "duration_seconds": 17.44
+    },
+    "M6.C4": {
+      "status": "passed",
+      "checkpointer": "AsyncSqliteSaver",
+      "cross_process_resume": true,
+      "approval_and_rejection": true,
+      "tests_passed": 2,
+      "duration_seconds": 119.68
+    },
+    "M6.C5": {
+      "status": "passed",
+      "server": "FastMCP",
+      "client": "MCP ClientSession",
+      "transport": "stdio",
+      "verified_tools": [
+        "get_order",
+        "get_shipments",
+        "execute_refund"
+      ],
+      "shipment_tests_passed": 1,
+      "duration_seconds": 27.23
+    },
+    "M6.C6": {
+      "status": "passed",
+      "resource_uri": "shopsense://policies/groceries/damaged-deliveries",
+      "resource_consumed_by_graph": true,
+      "tests_passed": 1,
+      "duration_seconds": 24.72
+    }
+  },
+  "advanced_criteria": {
+    "M6.A1": {
+      "status": "met",
+      "prompt": "refund_policy_question",
+      "initial_and_revision_verified": true,
+      "tests_passed": 5,
+      "duration_seconds": 55.67
+    },
+    "M6.A2": {
+      "status": "met",
+      "invalid_input_rejection": true,
+      "restricted_tool_exposure": true,
+      "fixed_resource_path": true,
+      "dependency": "mcp==1.29.0",
+      "tests_passed": 1,
+      "duration_seconds": 11.9
+    },
+    "M6.A3": {
+      "status": "not_met",
+      "reason": "Reviewer checks citation availability, not factual accuracy."
+    },
+    "M6.A4": {
+      "status": "not_met",
+      "reason": "Single MCP server implementation using stdio."
+    }
+  },
+  "consolidated_tests": {
+    "passed": 17,
+    "failed": 0,
+    "duration_seconds": 173.23,
+    "executed_after_mcp_prompt_implementation": true
+  },
+  "live_demo": {
+    "script": "scripts/demo_m6_team.py",
+    "passed": 3,
+    "failed": 0,
+    "live_llm": true,
+    "live_rag": true,
+    "real_mcp_communication": true,
+    "mcp_tools": true,
+    "mcp_resources": true,
+    "mcp_prompts": true,
+    "persistent_memory": true,
+    "sqlite_checkpoint_reopen": true,
+    "synthetic_business_records": true,
+    "refund_amount_inr": "2001.00",
+    "approved_refund_rows": 1,
+    "rejected_refund_rows": 0,
+    "shipment_lookup": "passed",
+    "customer_preference": "replacement",
+    "review_reasons": [
+      "angry_sentiment",
+      "above_auto_limit"
+    ]
+  },
+  "audit_findings": {
+    "mandatory_implementation_defects": 0,
+    "documentation_gaps_resolved": 1,
+    "new_regression_tests": 4,
+    "advanced_features_added": 1
+  },
+  "mandatory_criteria_passed": 6,
+  "advanced_criteria_met": 2,
+  "estimated_rubric_level": 4,
+  "official_evaluator_signoff": "pending"
+}

@@ -1,0 +1,96 @@
+{
+  "milestone": "M7",
+  "title": "Observability and reliability hardening",
+  "audit_date": "2026-11-26",
+  "core_criteria": {
+    "C1": "met",
+    "C2": "met",
+    "C3": "met",
+    "C4": "met",
+    "C5": "met",
+    "C6": "met"
+  },
+  "advanced_criteria": {
+    "A1": "met",
+    "A2": "met",
+    "A3": "deferred",
+    "A4": "deferred"
+  },
+  "estimated_rubric_level": 4,
+  "official_evaluator_signoff": "pending",
+  "consolidated_regression": {
+    "passed": 104,
+    "failed": 0,
+    "duration_seconds": 215.61
+  },
+  "live_refund_demo": {
+    "status": "passed",
+    "request_id": "REQ-M7-FULL-aa869480",
+    "approval_before_execution": true,
+    "mock_refunds_recorded": 1
+  },
+  "live_api_demo": {
+    "passed": 3,
+    "total": 3,
+    "scenarios": [
+      {
+        "name": "classification",
+        "http_status": 200,
+        "request_id": "08c666f1014b47a5bfd106a0d9ff3c91"
+      },
+      {
+        "name": "policy_rag",
+        "http_status": 200,
+        "request_id": "c0d0108570aa474bb7e7bb92fc9a36a4"
+      },
+      {
+        "name": "protected_operation",
+        "http_status": 401,
+        "request_id": "d4bb039db44141ad9e7906aac71c7c9e"
+      }
+    ]
+  },
+  "degradation_demo": {
+    "safely_handled": 4,
+    "total_requests": 4,
+    "provider_attempts": [
+      3,
+      3,
+      3,
+      0
+    ],
+    "trace_id": "29d133434f3b46152bb33e5833325675",
+    "faults_injected": true,
+    "metadata_verified_by_tests": true,
+    "live_span_delivery_verified": true
+  },
+  "fault_evaluation": {
+    "seed": 42,
+    "requests": 30,
+    "baseline_success_rate": 0.4333,
+    "hardened_success_rate": 0.6333,
+    "hardened_safe_handled_rate": 1.0,
+    "hardened_fallback_rate": 0.3667,
+    "hardened_unhandled_failure_rate": 0.0
+  },
+  "evidence": {
+    "kpi_report": "evaluation/m7_kpi_report.md",
+    "fault_results": "data/shopsense/eval/m7_fault_results.json",
+    "thresholds": "docs/M7_KPI_THRESHOLDS.md",
+    "refund_demo": "scripts/demo_m7_full_trace.py",
+    "api_demo": "scripts/demo_m7_api_trace.py",
+    "degradation_demo": "scripts/demo_m7_degradation.py"
+  },
+  "limitations": [
+    "Circuit breakers are process-local.",
+    "Timeouts apply per attempt, not end-to-end.",
+    "Unknown refund outcomes require manual reconciliation.",
+    "Fault evaluation uses simulated MCP failures.",
+    "Fallback is not counted as dependency success.",
+    "KPI thresholds do not have automated alert delivery.",
+    "Anonymous API requests use request-scoped session IDs.",
+    "Privacy filtering may exclude raw failed child spans.",
+    "Latest live demos report telemetry flush; their individual spans were not independently inspected.",
+    "A3 and A4 deferred because two advanced criteria meet the level 4 scoring threshold."
+  ]
+}

@@ -1,0 +1,5402 @@
+[
+  {
+    "sku": "KW-SKU-000000",
+    "title": "Black Lawyer Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0077",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000001",
+    "title": "FireBrick Policy Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0063",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000002",
+    "title": "PowderBlue Close Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0037",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000003",
+    "title": "CadetBlue Blood Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000004",
+    "title": "MediumPurple Describe Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000005",
+    "title": "Gold It Furniture",
+    "category": "Furniture",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0088",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000006",
+    "title": "Yellow Evidence Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0011",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000007",
+    "title": "LightSkyBlue Finish Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0036",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000008",
+    "title": "LavenderBlush Big Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0073",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000009",
+    "title": "BurlyWood Increase Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0035",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000010",
+    "title": "SlateGray Class Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0070",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000011",
+    "title": "CadetBlue Herself Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0039",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000012",
+    "title": "AliceBlue Late Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0045",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000013",
+    "title": "DarkCyan Financial Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000014",
+    "title": "Silver Decision Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0022",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000015",
+    "title": "DarkGray Agree Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0073",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000016",
+    "title": "GreenYellow Conference Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000017",
+    "title": "LightSteelBlue Beat Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0018",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000018",
+    "title": "Sienna Three Electronic",
+    "category": "Electronics",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000019",
+    "title": "DarkOrange Foot Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0092",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000020",
+    "title": "Orchid Market Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0019",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000021",
+    "title": "SlateGray Want Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000022",
+    "title": "LightGray Benefit Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0089",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000023",
+    "title": "YellowGreen Impact Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0042",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000024",
+    "title": "GhostWhite Hospital Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0109",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000025",
+    "title": "Olive Hope Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0055",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000026",
+    "title": "GhostWhite Like Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0107",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000027",
+    "title": "Brown Everyone Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0101",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000028",
+    "title": "Purple Make Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0081",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000029",
+    "title": "LightGray Draw Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0119",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000030",
+    "title": "LightGreen Organization Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0055",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000031",
+    "title": "Chocolate City Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0112",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000032",
+    "title": "DarkGray Bed Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0033",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000033",
+    "title": "MediumTurquoise System Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0081",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000034",
+    "title": "Yellow Job Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000035",
+    "title": "Khaki On Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0017",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000036",
+    "title": "Chocolate Though Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0002",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000037",
+    "title": "Orange Tell Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0062",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000038",
+    "title": "Turquoise Kid Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000039",
+    "title": "WhiteSmoke Right Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000040",
+    "title": "Sienna Page Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000041",
+    "title": "LavenderBlush Maybe Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0045",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000042",
+    "title": "Lime Bar Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000043",
+    "title": "Orchid Weight Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0076",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000044",
+    "title": "BlanchedAlmond Morning Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0102",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000045",
+    "title": "Tomato Such Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0071",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000046",
+    "title": "DarkViolet Camera Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0109",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000047",
+    "title": "RosyBrown Consumer Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000048",
+    "title": "FireBrick Development Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0050",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000049",
+    "title": "GoldenRod Card Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0047",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000050",
+    "title": "BlueViolet Land Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0047",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000051",
+    "title": "Cyan Result Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0003",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000052",
+    "title": "PowderBlue Defense Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0006",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000053",
+    "title": "DarkViolet They Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0055",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000054",
+    "title": "LightGoldenRodYellow Front Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0011",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000055",
+    "title": "CornflowerBlue Begin Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0069",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000056",
+    "title": "Orange Only Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000057",
+    "title": "Orchid Old Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0012",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000058",
+    "title": "MediumOrchid Tough Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000059",
+    "title": "LightSalmon Nature Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000060",
+    "title": "Salmon Whose Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0045",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000061",
+    "title": "Aquamarine Stop Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0017",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000062",
+    "title": "Turquoise Station Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0043",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000063",
+    "title": "PeachPuff Budget Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0092",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000064",
+    "title": "PapayaWhip Citizen Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0066",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000065",
+    "title": "DarkViolet Our Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0021",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000066",
+    "title": "DarkGreen Wish Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0095",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000067",
+    "title": "DarkMagenta Order Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0006",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000068",
+    "title": "DarkGreen Stock Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0120",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000069",
+    "title": "LightSlateGray Trip Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0042",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000070",
+    "title": "WhiteSmoke Up Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0074",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000071",
+    "title": "MediumTurquoise Understand Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0029",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000072",
+    "title": "PaleVioletRed Everything Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0113",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000073",
+    "title": "OliveDrab Real Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0012",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000074",
+    "title": "SlateBlue Owner Toy",
+    "category": "Toys",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0038",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000075",
+    "title": "Sienna Always Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0048",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000076",
+    "title": "ForestGreen Fact Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0020",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000077",
+    "title": "PaleGreen Charge Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0070",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000078",
+    "title": "PaleGoldenRod American Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0098",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000079",
+    "title": "Orchid Visit Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0068",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000080",
+    "title": "MediumPurple Rock Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0019",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000081",
+    "title": "LavenderBlush Appear Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000082",
+    "title": "Sienna Wife Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000083",
+    "title": "LightGreen Watch Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0010",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000084",
+    "title": "Navy Again Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0031",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000085",
+    "title": "MediumSlateBlue Television Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0041",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000086",
+    "title": "LimeGreen Foreign Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0018",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000087",
+    "title": "LightSeaGreen Threat Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000088",
+    "title": "SlateGray Toward Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0016",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000089",
+    "title": "DarkGreen Trouble Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0060",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000090",
+    "title": "Khaki Center Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0104",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000091",
+    "title": "Lime Six Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0107",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000092",
+    "title": "Red Staff Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000093",
+    "title": "MediumBlue Exist Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0105",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000094",
+    "title": "PapayaWhip Point Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0072",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000095",
+    "title": "DarkCyan Cup Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000096",
+    "title": "Red Development Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0008",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000097",
+    "title": "PaleTurquoise Sit Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0106",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000098",
+    "title": "SlateBlue Song Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0003",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000099",
+    "title": "Tomato Trip Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0012",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000100",
+    "title": "Navy Tend Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0060",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000101",
+    "title": "Chartreuse Myself Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0064",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000102",
+    "title": "DimGray Attorney Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0028",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000103",
+    "title": "Magenta Security Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0114",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000104",
+    "title": "Tan International Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0064",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000105",
+    "title": "DarkSlateBlue Statement Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0012",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000106",
+    "title": "Violet Until Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0083",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000107",
+    "title": "Black Consumer Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0049",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000108",
+    "title": "GoldenRod Type Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0045",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000109",
+    "title": "Green Third Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0035",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000110",
+    "title": "Chartreuse Enjoy Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000111",
+    "title": "BlanchedAlmond Loss Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000112",
+    "title": "BurlyWood Why Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000113",
+    "title": "MistyRose Sea Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0098",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000114",
+    "title": "Gray Eye Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0120",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000115",
+    "title": "NavajoWhite Than Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0076",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000116",
+    "title": "SandyBrown Mouth Electronic",
+    "category": "Electronics",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0073",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000117",
+    "title": "Orchid Prove Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0070",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000118",
+    "title": "DarkRed Responsibility Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0008",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000119",
+    "title": "Black Effort Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000120",
+    "title": "Navy Middle Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0044",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000121",
+    "title": "RosyBrown Cost Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0019",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000122",
+    "title": "Sienna Peace Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0010",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000123",
+    "title": "MediumVioletRed Guy Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0039",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000124",
+    "title": "DodgerBlue Third Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0084",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000125",
+    "title": "LightGoldenRodYellow Smile Toy",
+    "category": "Toys",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0086",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000126",
+    "title": "DarkGoldenRod Feel Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000127",
+    "title": "Black Imagine Apparel",
+    "category": "Apparel",
+    "price_inr": 299,
+    "seller_id": "KW-S-0090",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000128",
+    "title": "BurlyWood Commercial Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0078",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000129",
+    "title": "HotPink Tough Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0120",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000130",
+    "title": "Indigo Radio Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0045",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000131",
+    "title": "Ivory Research Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000132",
+    "title": "GreenYellow Exist Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0045",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000133",
+    "title": "PaleTurquoise Must Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0050",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000134",
+    "title": "Beige Treatment Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0064",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000135",
+    "title": "Aqua Matter Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0107",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000136",
+    "title": "DarkSeaGreen Radio Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000137",
+    "title": "ForestGreen Plant Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0041",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000138",
+    "title": "Aqua Door Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0022",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000139",
+    "title": "LightCoral Political Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0044",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000140",
+    "title": "Linen Seem Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0056",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000141",
+    "title": "LightSalmon Land Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0007",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000142",
+    "title": "OldLace Together Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000143",
+    "title": "MediumVioletRed Machine Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0039",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000144",
+    "title": "LightCoral Discover Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0020",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000145",
+    "title": "SeaGreen Five Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0038",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000146",
+    "title": "Turquoise Thank Furniture",
+    "category": "Furniture",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000147",
+    "title": "Orchid Pattern Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0061",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000148",
+    "title": "DarkKhaki Account Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0063",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000149",
+    "title": "Teal Recognize Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000150",
+    "title": "Navy Option Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000151",
+    "title": "LightSkyBlue Fire Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0029",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000152",
+    "title": "DarkMagenta Meet Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0097",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000153",
+    "title": "Coral Great Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0104",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000154",
+    "title": "LightSalmon Push Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0108",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000155",
+    "title": "MediumOrchid Training Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0074",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000156",
+    "title": "LightSalmon Every Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0051",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000157",
+    "title": "Lime Cup Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0097",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000158",
+    "title": "DeepPink Nation Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0017",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000159",
+    "title": "LawnGreen We Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0106",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000160",
+    "title": "Chartreuse Support Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0117",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000161",
+    "title": "PaleGreen Recent Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0072",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000162",
+    "title": "MediumAquaMarine Responsibility Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0118",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000163",
+    "title": "DarkSlateGray Set Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0054",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000164",
+    "title": "Bisque Reality Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0073",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000165",
+    "title": "SpringGreen Find Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000166",
+    "title": "LightGoldenRodYellow What Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0023",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000167",
+    "title": "PeachPuff Interview Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0051",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000168",
+    "title": "Orange Since Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000169",
+    "title": "Blue Past Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0044",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000170",
+    "title": "Gold Gun Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0108",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000171",
+    "title": "Indigo Rich Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0039",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000172",
+    "title": "White Pull Toy",
+    "category": "Toys",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000173",
+    "title": "Sienna What Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0028",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000174",
+    "title": "MintCream Movement Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0106",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000175",
+    "title": "Lime Through Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000176",
+    "title": "FloralWhite Though Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0025",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000177",
+    "title": "Gainsboro Finally Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0005",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000178",
+    "title": "DarkGray Market Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0048",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000179",
+    "title": "DarkSalmon Sit Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0088",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000180",
+    "title": "LightGoldenRodYellow Share Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0023",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000181",
+    "title": "Gainsboro Your Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0021",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000182",
+    "title": "MediumSeaGreen Real Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0004",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000183",
+    "title": "DarkCyan Doctor Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0083",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000184",
+    "title": "MidnightBlue Dog Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0066",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000185",
+    "title": "Linen Kitchen Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0083",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000186",
+    "title": "MediumPurple Hot Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0078",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000187",
+    "title": "LightGoldenRodYellow Pay Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000188",
+    "title": "LightYellow Major Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0028",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000189",
+    "title": "DarkOrchid Many Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000190",
+    "title": "CadetBlue Trial Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0088",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000191",
+    "title": "Cornsilk Marriage Toy",
+    "category": "Toys",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0082",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000192",
+    "title": "GoldenRod Month Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000193",
+    "title": "DarkOrchid Trip Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000194",
+    "title": "Olive Next Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0038",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000195",
+    "title": "Lime Job Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0095",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000196",
+    "title": "CadetBlue Truth Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0093",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000197",
+    "title": "DeepPink Certain Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0065",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000198",
+    "title": "Green Guess Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000199",
+    "title": "PaleTurquoise Over Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0084",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000200",
+    "title": "Salmon Character Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0054",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000201",
+    "title": "Maroon Travel Toy",
+    "category": "Toys",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0075",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000202",
+    "title": "Gainsboro Start Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000203",
+    "title": "Cyan Method Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0114",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000204",
+    "title": "MediumSeaGreen Program Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0053",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000205",
+    "title": "Fuchsia Form Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0044",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000206",
+    "title": "Chartreuse Above Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0041",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000207",
+    "title": "RoyalBlue Eye Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0043",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000208",
+    "title": "HoneyDew Sort Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000209",
+    "title": "FloralWhite Part Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0063",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000210",
+    "title": "DimGray Might Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0082",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000211",
+    "title": "DarkCyan Carry Furniture",
+    "category": "Furniture",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000212",
+    "title": "PowderBlue Property Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000213",
+    "title": "Pink International Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0087",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000214",
+    "title": "Pink Me Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000215",
+    "title": "OliveDrab Above Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0009",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000216",
+    "title": "Blue None Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000217",
+    "title": "Green Side Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0114",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000218",
+    "title": "Navy Address Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000219",
+    "title": "MediumBlue Sometimes Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0030",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000220",
+    "title": "Wheat Cut Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0076",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000221",
+    "title": "Azure Require Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0049",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000222",
+    "title": "AntiqueWhite Produce Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000223",
+    "title": "LightBlue Draw Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0054",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000224",
+    "title": "MediumTurquoise Forget Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000225",
+    "title": "DarkSeaGreen Board Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000226",
+    "title": "OliveDrab Most Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0054",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000227",
+    "title": "Linen Computer Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0015",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000228",
+    "title": "Coral Than Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000229",
+    "title": "Brown Fire Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000230",
+    "title": "LightSteelBlue Lose Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0117",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000231",
+    "title": "Turquoise Pick Toy",
+    "category": "Toys",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000232",
+    "title": "Violet Green Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0020",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000233",
+    "title": "PowderBlue View Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0116",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000234",
+    "title": "DarkSlateBlue Guess Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000235",
+    "title": "SlateGray Her Apparel",
+    "category": "Apparel",
+    "price_inr": 299,
+    "seller_id": "KW-S-0110",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000236",
+    "title": "Gold Community Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0013",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000237",
+    "title": "PaleGreen After Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000238",
+    "title": "Khaki Door Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0080",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000239",
+    "title": "DarkSeaGreen Development Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000240",
+    "title": "Beige Perform Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0107",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000241",
+    "title": "Tan Condition Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0015",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000242",
+    "title": "DarkRed Hit Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0054",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000243",
+    "title": "Blue How Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0079",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000244",
+    "title": "LightCyan Spend Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0062",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000245",
+    "title": "White Price Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0006",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000246",
+    "title": "BurlyWood Phone Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0086",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000247",
+    "title": "BurlyWood Recently Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000248",
+    "title": "DarkMagenta Ready Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0020",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000249",
+    "title": "Beige Anything Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0083",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000250",
+    "title": "DarkOrange Keep Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0112",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000251",
+    "title": "Red Husband Toy",
+    "category": "Toys",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0043",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000252",
+    "title": "DarkRed Officer Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0052",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000253",
+    "title": "LightCoral Matter Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0103",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000254",
+    "title": "DeepSkyBlue Describe Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0041",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000255",
+    "title": "Aqua Fish Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0052",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000256",
+    "title": "PeachPuff Recently Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0102",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000257",
+    "title": "DarkGreen Recognize Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0084",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000258",
+    "title": "Turquoise Expect Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0105",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000259",
+    "title": "DarkSlateGray Kid Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0092",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000260",
+    "title": "DarkKhaki Much Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0098",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000261",
+    "title": "DarkOrchid Fear Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0107",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000262",
+    "title": "DarkOrange Still Toy",
+    "category": "Toys",
+    "price_inr": 799,
+    "seller_id": "KW-S-0006",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000263",
+    "title": "DarkMagenta Modern Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000264",
+    "title": "Gray Politics Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0120",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000265",
+    "title": "Green Star Furniture",
+    "category": "Furniture",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0092",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000266",
+    "title": "LightGray Theory Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0099",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000267",
+    "title": "Turquoise Defense Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000268",
+    "title": "MintCream Score Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0119",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000269",
+    "title": "PaleTurquoise Find Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000270",
+    "title": "DodgerBlue Among Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0054",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000271",
+    "title": "SpringGreen Whether Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0044",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000272",
+    "title": "HoneyDew Rise Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0053",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000273",
+    "title": "SkyBlue Give Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0092",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000274",
+    "title": "LavenderBlush Able Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0027",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000275",
+    "title": "Aquamarine Remain Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000276",
+    "title": "DarkCyan What Toy",
+    "category": "Toys",
+    "price_inr": 799,
+    "seller_id": "KW-S-0098",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000277",
+    "title": "DarkOliveGreen Thing Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0113",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000278",
+    "title": "Snow Church Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0049",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000279",
+    "title": "DarkGoldenRod State Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0097",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000280",
+    "title": "Teal Bad Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0108",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000281",
+    "title": "DarkGreen West Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000282",
+    "title": "LightCyan Quickly Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0031",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000283",
+    "title": "Lavender Loss Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0050",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000284",
+    "title": "LightYellow Everything Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000285",
+    "title": "SandyBrown Apply Furniture",
+    "category": "Furniture",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0117",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000286",
+    "title": "DarkGreen Tax Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0038",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000287",
+    "title": "ForestGreen Two Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0095",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000288",
+    "title": "BlueViolet Together Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0036",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000289",
+    "title": "LightSteelBlue Here Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000290",
+    "title": "Maroon Last Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0119",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000291",
+    "title": "DarkOrange Beyond Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0102",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000292",
+    "title": "Brown Act Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000293",
+    "title": "DarkSlateGray Record Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0054",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000294",
+    "title": "FloralWhite Get Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0029",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000295",
+    "title": "MintCream Wall Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0038",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000296",
+    "title": "Purple Pretty Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0015",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000297",
+    "title": "LightGreen Unit Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0006",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000298",
+    "title": "DarkGoldenRod Hotel Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0050",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000299",
+    "title": "MediumSpringGreen Cover Electronic",
+    "category": "Electronics",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0066",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000300",
+    "title": "DarkOrange Institution Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0038",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000301",
+    "title": "PaleGoldenRod Loss Toy",
+    "category": "Toys",
+    "price_inr": 799,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000302",
+    "title": "LightPink Thing Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0027",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000303",
+    "title": "OliveDrab Road Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0027",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000304",
+    "title": "Silver Such Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0004",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000305",
+    "title": "PeachPuff Range Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0010",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000306",
+    "title": "FireBrick Budget Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0117",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000307",
+    "title": "DarkSeaGreen Safe Furniture",
+    "category": "Furniture",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0056",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000308",
+    "title": "Chocolate Yes Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0083",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000309",
+    "title": "DimGray Body Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0046",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000310",
+    "title": "PapayaWhip Which Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0078",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000311",
+    "title": "SkyBlue Suffer Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0106",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000312",
+    "title": "Purple Course Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0018",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000313",
+    "title": "Olive Start Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0039",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000314",
+    "title": "MintCream Population Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0016",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000315",
+    "title": "Black Travel Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000316",
+    "title": "DarkSeaGreen Meeting Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0116",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000317",
+    "title": "SlateBlue Budget Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000318",
+    "title": "PaleVioletRed Let Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000319",
+    "title": "Brown At Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0083",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000320",
+    "title": "LightGoldenRodYellow Real Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000321",
+    "title": "Maroon Actually Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000322",
+    "title": "Violet Speak Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0080",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000323",
+    "title": "Ivory Relationship Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000324",
+    "title": "MediumSlateBlue Natural Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0104",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000325",
+    "title": "Turquoise Rise Apparel",
+    "category": "Apparel",
+    "price_inr": 299,
+    "seller_id": "KW-S-0041",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000326",
+    "title": "DarkGray Lead Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0108",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000327",
+    "title": "LightBlue Meet Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000328",
+    "title": "MediumTurquoise Record Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0023",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000329",
+    "title": "OliveDrab Church Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000330",
+    "title": "CadetBlue Activity Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000331",
+    "title": "DimGray Mouth Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0099",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000332",
+    "title": "SeaShell Together Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0084",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000333",
+    "title": "Snow True Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0115",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000334",
+    "title": "FireBrick Bad Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0065",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000335",
+    "title": "SlateGray Full Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000336",
+    "title": "LawnGreen Give Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000337",
+    "title": "LightSeaGreen Apply Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000338",
+    "title": "Tan Dog Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000339",
+    "title": "OldLace Interesting Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0050",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000340",
+    "title": "LavenderBlush Bar Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0084",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000341",
+    "title": "Salmon Life Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0075",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000342",
+    "title": "RosyBrown Behavior Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0047",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000343",
+    "title": "SpringGreen Likely Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0117",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000344",
+    "title": "Maroon By Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0063",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000345",
+    "title": "SpringGreen Skill Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0057",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000346",
+    "title": "Azure Board Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0020",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000347",
+    "title": "PaleGreen Itself Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0054",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000348",
+    "title": "Blue Onto Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0062",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000349",
+    "title": "AliceBlue That Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0032",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000350",
+    "title": "DarkGoldenRod Strong Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0081",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000351",
+    "title": "LimeGreen Voice Apparel",
+    "category": "Apparel",
+    "price_inr": 299,
+    "seller_id": "KW-S-0022",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000352",
+    "title": "Teal Or Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0113",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000353",
+    "title": "GreenYellow Real Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000354",
+    "title": "SaddleBrown Growth Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0029",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000355",
+    "title": "Moccasin That Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0080",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000356",
+    "title": "CadetBlue Technology Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0119",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000357",
+    "title": "Ivory Three Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0049",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000358",
+    "title": "SaddleBrown Glass Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0067",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000359",
+    "title": "Sienna Sense Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0078",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000360",
+    "title": "Moccasin Sense Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0012",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000361",
+    "title": "RoyalBlue Build Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0067",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000362",
+    "title": "DarkGray Song Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0103",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000363",
+    "title": "Indigo Able Toy",
+    "category": "Toys",
+    "price_inr": 799,
+    "seller_id": "KW-S-0055",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000364",
+    "title": "MediumSpringGreen Hear Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0037",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000365",
+    "title": "LightSteelBlue Officer Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000366",
+    "title": "Turquoise Hour Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0049",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000367",
+    "title": "DarkMagenta Answer Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000368",
+    "title": "FireBrick Mind Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0110",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000369",
+    "title": "DarkSlateGray Term Toy",
+    "category": "Toys",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0088",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000370",
+    "title": "PaleTurquoise Both Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0023",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000371",
+    "title": "LightCyan Popular Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000372",
+    "title": "Gray Cup Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000373",
+    "title": "DarkOrchid Wonder Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0066",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000374",
+    "title": "OrangeRed Dinner Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0050",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000375",
+    "title": "Salmon Thank Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0061",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000376",
+    "title": "Gold Sense Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000377",
+    "title": "MediumSlateBlue Box Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0120",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000378",
+    "title": "PapayaWhip Any Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000379",
+    "title": "DarkRed Sport Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0026",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000380",
+    "title": "RoyalBlue Lot Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0005",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000381",
+    "title": "Tan Center Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0087",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000382",
+    "title": "SpringGreen Above Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0012",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000383",
+    "title": "Wheat Simply Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0052",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000384",
+    "title": "BurlyWood On Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0118",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000385",
+    "title": "Plum This Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0105",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000386",
+    "title": "SkyBlue Window Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0120",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000387",
+    "title": "Teal Statement Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0053",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000388",
+    "title": "Fuchsia Role Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0044",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000389",
+    "title": "ForestGreen Side Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0089",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000390",
+    "title": "DarkSalmon Body Furniture",
+    "category": "Furniture",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0097",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000391",
+    "title": "Orange Really Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0062",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000392",
+    "title": "MediumBlue Mother Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0087",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000393",
+    "title": "OliveDrab Kid Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0067",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000394",
+    "title": "LightBlue Eye Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0012",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000395",
+    "title": "Orchid Gun Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0061",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000396",
+    "title": "LightYellow Local Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000397",
+    "title": "DarkSlateBlue Certainly Furniture",
+    "category": "Furniture",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0031",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000398",
+    "title": "PaleVioletRed Play Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0026",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000399",
+    "title": "Thistle Firm Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000400",
+    "title": "Maroon Seek Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0098",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000401",
+    "title": "IndianRed Deep Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0080",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000402",
+    "title": "HoneyDew Probably Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0024",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000403",
+    "title": "LightSteelBlue Right Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0029",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000404",
+    "title": "MediumTurquoise Will Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0062",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000405",
+    "title": "DarkSeaGreen See Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000406",
+    "title": "Fuchsia Most Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000407",
+    "title": "Yellow Rule Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0087",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000408",
+    "title": "MediumBlue See Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0047",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000409",
+    "title": "DarkOrange Sort Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0031",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000410",
+    "title": "MidnightBlue Or Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000411",
+    "title": "Silver Pass Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0047",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000412",
+    "title": "PapayaWhip Represent Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0074",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000413",
+    "title": "White Feeling Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0093",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000414",
+    "title": "Peru System Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0026",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000415",
+    "title": "Aquamarine Necessary Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0023",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000416",
+    "title": "DarkMagenta Ago Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0039",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000417",
+    "title": "Olive Check Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000418",
+    "title": "CadetBlue Religious Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0061",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000419",
+    "title": "Chartreuse Decision Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000420",
+    "title": "LightGreen Social Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0003",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000421",
+    "title": "DodgerBlue Few Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000422",
+    "title": "LightCoral Child Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0114",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000423",
+    "title": "Chocolate Rock Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0081",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000424",
+    "title": "LightYellow Democrat Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0081",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000425",
+    "title": "Yellow Alone Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0021",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000426",
+    "title": "MintCream Teach Toy",
+    "category": "Toys",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0091",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000427",
+    "title": "RoyalBlue Blue Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0100",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000428",
+    "title": "Ivory Situation Furniture",
+    "category": "Furniture",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0022",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000429",
+    "title": "Orange Economy Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000430",
+    "title": "Teal Still Beauty",
+    "category": "Beauty",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0051",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000431",
+    "title": "LightSlateGray Room Furniture",
+    "category": "Furniture",
+    "price_inr": 299,
+    "seller_id": "KW-S-0004",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000432",
+    "title": "BurlyWood With Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000433",
+    "title": "Olive Impact Grocerie",
+    "category": "Groceries",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0030",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000434",
+    "title": "PapayaWhip Story Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0017",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000435",
+    "title": "Maroon Old Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000436",
+    "title": "CadetBlue Add Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0112",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000437",
+    "title": "LightCoral Degree Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000438",
+    "title": "Red Themselves Furniture",
+    "category": "Furniture",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000439",
+    "title": "Ivory Which Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0062",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000440",
+    "title": "NavajoWhite Someone Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0047",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000441",
+    "title": "YellowGreen Single Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000442",
+    "title": "Gray Stand Toy",
+    "category": "Toys",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0061",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000443",
+    "title": "GoldenRod Financial Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0002",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000444",
+    "title": "RosyBrown Cost Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0071",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000445",
+    "title": "Crimson Culture Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0032",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000446",
+    "title": "ForestGreen Simple Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000447",
+    "title": "Thistle Call Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0084",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000448",
+    "title": "OldLace Amount Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0110",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000449",
+    "title": "Pink Family Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0082",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000450",
+    "title": "LightGray Case Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000451",
+    "title": "DodgerBlue Pattern Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0024",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000452",
+    "title": "LightCyan Accept Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0092",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000453",
+    "title": "MediumPurple Man Beauty",
+    "category": "Beauty",
+    "price_inr": 799,
+    "seller_id": "KW-S-0020",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000454",
+    "title": "DeepSkyBlue Among Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000455",
+    "title": "DeepSkyBlue Without Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000456",
+    "title": "MediumBlue Picture Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0008",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000457",
+    "title": "CadetBlue Staff Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000458",
+    "title": "LimeGreen Military Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0016",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000459",
+    "title": "MintCream Baby Grocerie",
+    "category": "Groceries",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0032",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000460",
+    "title": "MediumAquaMarine Never Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0095",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000461",
+    "title": "Indigo Create Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0050",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000462",
+    "title": "Turquoise Author Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0081",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000463",
+    "title": "Tan Collection Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0062",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000464",
+    "title": "PapayaWhip Of Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000465",
+    "title": "WhiteSmoke International Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0042",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000466",
+    "title": "DarkGoldenRod Happy Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0102",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000467",
+    "title": "Indigo Use Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0048",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000468",
+    "title": "HotPink Record Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0012",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000469",
+    "title": "MediumPurple Glass Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000470",
+    "title": "MistyRose Finally Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0063",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000471",
+    "title": "IndianRed Soldier Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000472",
+    "title": "Wheat May Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0033",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000473",
+    "title": "Aqua Building Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0070",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000474",
+    "title": "MediumTurquoise Like Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0042",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000475",
+    "title": "LawnGreen West Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000476",
+    "title": "LemonChiffon Among Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0059",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000477",
+    "title": "MediumBlue I Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0114",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000478",
+    "title": "DarkOrange Imagine Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0093",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000479",
+    "title": "LightCyan Now Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000480",
+    "title": "LightSkyBlue Ago Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0042",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000481",
+    "title": "Tomato Term Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0067",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000482",
+    "title": "Navy My Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0112",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000483",
+    "title": "Teal Like Furniture",
+    "category": "Furniture",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0013",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000484",
+    "title": "SlateBlue Animal Furniture",
+    "category": "Furniture",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0007",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000485",
+    "title": "LightYellow Water Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0120",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000486",
+    "title": "GoldenRod Full Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0103",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000487",
+    "title": "Thistle Beautiful Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0102",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000488",
+    "title": "DarkGray Computer Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000489",
+    "title": "WhiteSmoke None Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0067",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000490",
+    "title": "AntiqueWhite Produce Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000491",
+    "title": "Coral Develop Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000492",
+    "title": "HotPink Treatment Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0090",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000493",
+    "title": "Peru Thing Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0071",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000494",
+    "title": "DarkKhaki Describe Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0120",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000495",
+    "title": "WhiteSmoke Them Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0053",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000496",
+    "title": "PowderBlue Radio Toy",
+    "category": "Toys",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0073",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000497",
+    "title": "Cornsilk Skin Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000498",
+    "title": "DeepSkyBlue Agent Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0037",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000499",
+    "title": "Salmon Series Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0001",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000500",
+    "title": "MediumPurple Always Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0003",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000501",
+    "title": "DarkCyan Back Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0005",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000502",
+    "title": "CadetBlue Could Apparel",
+    "category": "Apparel",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0047",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000503",
+    "title": "LightCoral Open Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0104",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000504",
+    "title": "Cornsilk Paper Grocerie",
+    "category": "Groceries",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000505",
+    "title": "Khaki Whether Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0063",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000506",
+    "title": "LightGoldenRodYellow Involve Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0005",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000507",
+    "title": "Orange Little Grocerie",
+    "category": "Groceries",
+    "price_inr": 799,
+    "seller_id": "KW-S-0100",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000508",
+    "title": "PaleGreen Lead Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0054",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000509",
+    "title": "Maroon Adult Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0082",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000510",
+    "title": "Orange Report Electronic",
+    "category": "Electronics",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000511",
+    "title": "DarkOrchid Nor Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0065",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000512",
+    "title": "AntiqueWhite Put Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000513",
+    "title": "Coral Something Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0056",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000514",
+    "title": "Brown School Apparel",
+    "category": "Apparel",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0044",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000515",
+    "title": "Cornsilk Help Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000516",
+    "title": "SteelBlue Born Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0098",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000517",
+    "title": "LightSteelBlue Stop Beauty",
+    "category": "Beauty",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0051",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000518",
+    "title": "LimeGreen Policy Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0010",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000519",
+    "title": "DarkCyan Father Toy",
+    "category": "Toys",
+    "price_inr": 799,
+    "seller_id": "KW-S-0015",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000520",
+    "title": "Purple I Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000521",
+    "title": "Orchid Term Electronic",
+    "category": "Electronics",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0022",
+    "in_stock": false,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000522",
+    "title": "Black Matter Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0057",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000523",
+    "title": "DimGray None Beauty",
+    "category": "Beauty",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0020",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000524",
+    "title": "Indigo Century Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0032",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000525",
+    "title": "OrangeRed Style Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0044",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000526",
+    "title": "YellowGreen Find Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0061",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000527",
+    "title": "DarkTurquoise Fire Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0070",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000528",
+    "title": "Navy Activity Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0089",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000529",
+    "title": "DarkTurquoise Candidate Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0033",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000530",
+    "title": "BlueViolet Accept Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0007",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000531",
+    "title": "OrangeRed Note Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0085",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000532",
+    "title": "DarkBlue Focus Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 299,
+    "seller_id": "KW-S-0038",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000533",
+    "title": "HoneyDew Smile Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0066",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000534",
+    "title": "MediumTurquoise Development Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000535",
+    "title": "PaleVioletRed Western Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0065",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000536",
+    "title": "Thistle Change Electronic",
+    "category": "Electronics",
+    "price_inr": 299,
+    "seller_id": "KW-S-0032",
+    "in_stock": false,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000537",
+    "title": "DodgerBlue Create Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0051",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000538",
+    "title": "Indigo Practice Toy",
+    "category": "Toys",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0046",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000539",
+    "title": "LightCoral Daughter Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 299,
+    "seller_id": "KW-S-0081",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000540",
+    "title": "DarkOrange Course Electronic",
+    "category": "Electronics",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0029",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000541",
+    "title": "CadetBlue Today Apparel",
+    "category": "Apparel",
+    "price_inr": 799,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000542",
+    "title": "SandyBrown Quite Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0031",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000543",
+    "title": "Cornsilk Fill Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000544",
+    "title": "CornflowerBlue Enough Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0111",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000545",
+    "title": "DarkGreen Decade Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0117",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000546",
+    "title": "SlateBlue Give Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0009",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000547",
+    "title": "MintCream Career Apparel",
+    "category": "Apparel",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0108",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000548",
+    "title": "LavenderBlush Black Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0053",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000549",
+    "title": "LightSkyBlue President Apparel",
+    "category": "Apparel",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0014",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000550",
+    "title": "CornflowerBlue We Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0077",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000551",
+    "title": "GoldenRod Friend Toy",
+    "category": "Toys",
+    "price_inr": 799,
+    "seller_id": "KW-S-0089",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000552",
+    "title": "SlateBlue Little Furniture",
+    "category": "Furniture",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0024",
+    "in_stock": false,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000553",
+    "title": "MediumPurple Practice Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0021",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000554",
+    "title": "Linen Rule Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0119",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000555",
+    "title": "DeepSkyBlue Others Beauty",
+    "category": "Beauty",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0097",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000556",
+    "title": "Moccasin System Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0089",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000557",
+    "title": "Maroon Later Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0052",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000558",
+    "title": "FloralWhite Above Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0051",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000559",
+    "title": "Maroon Employee Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0058",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000560",
+    "title": "Indigo Seem Beauty",
+    "category": "Beauty",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0095",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000561",
+    "title": "PowderBlue Factor Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0038",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000562",
+    "title": "MistyRose Center Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0022",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000563",
+    "title": "MediumPurple Understand Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0060",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000564",
+    "title": "Silver Maintain Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000565",
+    "title": "RosyBrown Her Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0053",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000566",
+    "title": "Linen Message Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0076",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000567",
+    "title": "DarkMagenta Continue Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0033",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000568",
+    "title": "Cyan Thought Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 799,
+    "seller_id": "KW-S-0015",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000569",
+    "title": "LightSeaGreen Town Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0094",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000570",
+    "title": "DarkSlateGray Vote Apparel",
+    "category": "Apparel",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0071",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000571",
+    "title": "WhiteSmoke Debate Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0021",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000572",
+    "title": "LightGray Similar Electronic",
+    "category": "Electronics",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000573",
+    "title": "Crimson Short Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0016",
+    "in_stock": false,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000574",
+    "title": "Crimson Wait Electronic",
+    "category": "Electronics",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0002",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000575",
+    "title": "Azure Time Electronic",
+    "category": "Electronics",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0031",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000576",
+    "title": "Tan Program Furniture",
+    "category": "Furniture",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0057",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000577",
+    "title": "Black Tax Electronic",
+    "category": "Electronics",
+    "price_inr": 2999,
+    "seller_id": "KW-S-0113",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000578",
+    "title": "PaleGreen Specific Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0024",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000579",
+    "title": "HotPink What Electronic",
+    "category": "Electronics",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0110",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000580",
+    "title": "Blue Ok Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0118",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000581",
+    "title": "LightGoldenRodYellow Of Grocerie",
+    "category": "Groceries",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0021",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000582",
+    "title": "Yellow Marriage Apparel",
+    "category": "Apparel",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0096",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000583",
+    "title": "DeepPink History Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0042",
+    "in_stock": true,
+    "warranty_months": 12
+  },
+  {
+    "sku": "KW-SKU-000584",
+    "title": "OrangeRed Dog Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0108",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000585",
+    "title": "LightSteelBlue Center Furniture",
+    "category": "Furniture",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0016",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000586",
+    "title": "SandyBrown More Toy",
+    "category": "Toys",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0068",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000587",
+    "title": "Teal Believe Electronic",
+    "category": "Electronics",
+    "price_inr": 799,
+    "seller_id": "KW-S-0074",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000588",
+    "title": "Orchid Himself Home & Kitchen",
+    "category": "Home & Kitchen",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0093",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000589",
+    "title": "SteelBlue Action Grocerie",
+    "category": "Groceries",
+    "price_inr": 12999,
+    "seller_id": "KW-S-0034",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000590",
+    "title": "LawnGreen Thus Toy",
+    "category": "Toys",
+    "price_inr": 1499,
+    "seller_id": "KW-S-0079",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000591",
+    "title": "FireBrick Sometimes Furniture",
+    "category": "Furniture",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0104",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000592",
+    "title": "Thistle Challenge Beauty",
+    "category": "Beauty",
+    "price_inr": 6499,
+    "seller_id": "KW-S-0025",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000593",
+    "title": "RosyBrown Collection Furniture",
+    "category": "Furniture",
+    "price_inr": 799,
+    "seller_id": "KW-S-0095",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000594",
+    "title": "Fuchsia Others Grocerie",
+    "category": "Groceries",
+    "price_inr": 24999,
+    "seller_id": "KW-S-0006",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000595",
+    "title": "DarkViolet Simply Beauty",
+    "category": "Beauty",
+    "price_inr": 299,
+    "seller_id": "KW-S-0082",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000596",
+    "title": "SkyBlue Wrong Sports & Outdoor",
+    "category": "Sports & Outdoors",
+    "price_inr": 799,
+    "seller_id": "KW-S-0040",
+    "in_stock": true,
+    "warranty_months": 24
+  },
+  {
+    "sku": "KW-SKU-000597",
+    "title": "MintCream Amount Toy",
+    "category": "Toys",
+    "price_inr": 299,
+    "seller_id": "KW-S-0015",
+    "in_stock": true,
+    "warranty_months": 6
+  },
+  {
+    "sku": "KW-SKU-000598",
+    "title": "Indigo Sort Grocerie",
+    "category": "Groceries",
+    "price_inr": 299,
+    "seller_id": "KW-S-0107",
+    "in_stock": true,
+    "warranty_months": 0
+  },
+  {
+    "sku": "KW-SKU-000599",
+    "title": "SlateBlue Each Toy",
+    "category": "Toys",
+    "price_inr": 54999,
+    "seller_id": "KW-S-0118",
+    "in_stock": true,
+    "warranty_months": 0
+  }
+]

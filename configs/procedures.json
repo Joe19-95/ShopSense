@@ -1,0 +1,107 @@
+[
+  {
+    "id": "electronics_damaged_on_arrival",
+    "title": "Electronics damaged on arrival",
+    "applies_when": "A customer reports that an electronics item arrived damaged and asks how to make a return claim.",
+    "steps": [
+      {
+        "instruction": "Check whether the damage was reported within 15 days of verified delivery.",
+        "source": {
+          "file": "category-electronics.md",
+          "clause": "4.2.1"
+        }
+      },
+      {
+        "instruction": "Check that the original box, inner cushioning, and serial-numbered outer carton are present and have not been heavily defaced.",
+        "source": {
+          "file": "category-electronics.md",
+          "clause": "4.2.2"
+        }
+      },
+      {
+        "instruction": "Check whether the customer supplied photographic evidence of the damage. Ask for it if it is missing.",
+        "source": {
+          "file": "returns-policy.md",
+          "clause": "2.6.1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "apparel_change_of_mind",
+    "title": "Apparel change-of-mind return",
+    "applies_when": "A customer wants to return apparel because they changed their mind.",
+    "steps": [
+      {
+        "instruction": "Check that the request is within 45 days of delivery.",
+        "source": {
+          "file": "category-apparel.md",
+          "clause": "402.2"
+        }
+      },
+      {
+        "instruction": "Check that the item is unworn, unwashed and has its original tags attached.",
+        "source": {
+          "file": "category-apparel.md",
+          "clause": "402.3"
+        }
+      },
+      {
+        "instruction": "Reject change-of-mind returns for innerwear and swimwear.",
+        "source": {
+          "file": "category-apparel.md",
+          "clause": "402.3"
+        }
+      },
+      {
+        "instruction": "Original packaging is not mandatory.",
+        "source": {
+          "file": "category-apparel.md",
+          "clause": "402.4"
+        }
+      },
+      {
+        "instruction": "No restocking fee applies and return pickup is free.",
+        "source": {
+          "file": "category-apparel.md",
+          "clause": "402.5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "disputed_delivered_shipment",
+    "title": "Disputed delivered shipment",
+    "applies_when": "Tracking shows delivered but the customer reports not receiving the order.",
+    "steps": [
+      {
+        "instruction": "Check that the dispute was reported within 3 calendar days of the delivery scan.",
+        "source": {
+          "file": "shipping-policy.md",
+          "clause": "4.1"
+        }
+      },
+      {
+        "instruction": "Reject disputes reported after the 3-day window.",
+        "source": {
+          "file": "shipping-policy.md",
+          "clause": "4.1"
+        }
+      },
+      {
+        "instruction": "Refer valid disputes to a human support agent to open a courier investigation.",
+        "source": {
+          "file": "shipping-policy.md",
+          "clause": "4.2"
+        }
+      },
+      {
+        "instruction": "Do not resolve the dispute automatically. Human verification is mandatory.",
+        "source": {
+          "file": "shipping-policy.md",
+          "clause": "4.3"
+        }
+      }
+    ]
+  }
+]

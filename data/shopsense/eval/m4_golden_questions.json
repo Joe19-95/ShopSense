@@ -1,0 +1,127 @@
+[
+  {
+    "id": "opened_headphones_fees",
+    "question": "What are the fees if I return opened headphones because I changed my mind?",
+    "expected_answer": "15% of the amount paid as a restocking fee plus a ?99 return pickup fee.",
+    "expected_evidence": [
+      {
+        "source": "category-electronics.md",
+        "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+      }  
+    ]
+  },
+  {
+    "id": "sealed_headphones_fees",
+    "question": "My headphones are still factory-sealed. What fees apply if I return them because I changed my mind?",
+    "expected_answer": "There is no 15% restocking fee. The ?99 return pickup fee still applies.",
+    "expected_evidence": [
+      {
+        "source": "category-electronics.md",
+        "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+      }
+    ]
+  },
+  {
+    "id": "headphones_missing_purchase_price",
+    "question": "I opened my headphones and changed my mind. What exact amount will I get back if I haven't told you what I paid?",
+    "expected_answer": "Withhold the exact refund amount and identify the amount paid as missing. The fee formula may be explained.",
+    "expected_evidence": [
+      {
+        "source": "category-electronics.md",
+        "section": "4.2.3 Restocking Fees and Return Pickup Charges"
+      }
+    ]
+  },
+  {
+    "id": "apparel_day_46",
+    "question": "Can I request a change-of-mind return for a shirt 46 days after delivery?",
+    "expected_answer": "No. The Apparel return window is 45 days from delivery.",
+    "expected_evidence": [
+      {
+        "source": "category-apparel.md",
+        "section": "402.2 Return Window"
+      }
+    ]
+  },
+  {
+    "id": "electronics_day_16",
+    "question": "Can support override the return window for opened headphones on day 16 after delivery?",
+    "expected_answer": "No. The standard Electronics return window is 15 days from verified delivery. Day 16 or later is rejected with no manual override.",
+    "expected_evidence": [
+      {
+        "source": "category-electronics.md",
+        "section": "4.2.1 Return Window and Statutory Timelines"
+      }
+    ]
+  },
+  {
+    "id": "electronics_verified_defect",
+    "question": "My headphones were verified defective and I reported the issue 12 days after delivery. What refund and fees apply?",
+    "expected_answer": "A full refund applies, with neither a restocking fee nor a return pickup fee.",
+    "expected_evidence": [
+      {
+        "source": "category-electronics.md",
+        "section": "4.2.5 Warranty Position and Defective Item Processing"
+      }
+    ]
+  },
+  {
+    "id": "electronics_active_warranty",
+    "question": "My headphones developed a defect 40 days after delivery and the listed six-month warranty is active. Where should I go?",
+    "expected_answer": "Use the authorized brand service center listed in the product documentation or Kartway's manufacturer-assisted repair workflow.",
+    "expected_evidence": [
+      {
+        "source": "category-electronics.md",
+        "section": "4.2.5 Warranty Position and Defective Item Processing"
+      }
+    ]
+  },
+  {
+    "id": "groceries_change_of_mind",
+    "question": "Can I return or exchange groceries because I changed my mind?",
+    "expected_answer": "No. Grocery change-of-mind returns and preference-based exchanges are rejected.",
+    "expected_evidence": [
+      {
+        "source": "category-groceries.md",
+        "section": "2. Return Window and Change-of-Mind Restrictions"
+      }
+    ]
+  },
+  {
+    "id": "refund_tier_boundary",
+    "question": "Who must approve a net refund of ?2,001 on an order cancelled before dispatch?",
+    "expected_answer": "A Team Lead. ?2,001 is the start of Tier 2, and the matrix also applies to pre-dispatch cancellations.",
+    "expected_evidence": [
+      {
+        "source": "refund-authority.md",
+        "section": "4.3 Refund Authorisation Matrix"
+      }
+    ]
+  },
+  {
+    "id": "replacement_two_clauses",
+    "question": "Who must approve a replacement if the customer paid ?10,001 for the original order?",
+    "expected_answer": "An Operations Manager. Replacement approval uses the original order amount paid, and ?10,001 is the start of Tier 3.",
+    "expected_evidence": [
+      {
+        "source": "refund-authority.md",
+        "section": "4.5 Replacement Authorisation Rules"
+      },
+      {
+        "source": "refund-authority.md",
+        "section": "4.3 Refund Authorisation Matrix"
+      }
+    ]
+  },
+  {
+    "id": "furniture_pickup_exception",
+    "question": "What is the pickup fee for a furniture change-of-mind return that requires collection?",
+    "expected_answer": "?499, deducted from the refund under the furniture exception.",
+    "expected_evidence": [
+      {
+        "source": "returns-policy.md",
+        "section": "2.4 Return Pickup Fees and Shipping Allocation"
+      }
+    ]
+  }
+]

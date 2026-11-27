@@ -1,0 +1,61 @@
+{
+  "fingerprint": "3d2dab523a1d17449498dfa12baf623a9e9b3108e3b024ae8345cfe9d22f1567",
+  "results": [
+    {
+      "id": "m8_order_07_lookup_success",
+      "status": "scored",
+      "expected_tool": "get_order",
+      "expected_order_ref": "M8-EVAL-ORDER-001",
+      "simulated_tool_attempts": [
+        "get_order"
+      ],
+      "actual_tools": [
+        "get_order"
+      ],
+      "tool_match": true,
+      "arguments_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_order_08_order_not_found",
+      "status": "scored",
+      "expected_tool": "get_order",
+      "expected_order_ref": "M8-EVAL-ORDER-001",
+      "simulated_tool_attempts": [
+        "get_shipments"
+      ],
+      "actual_tools": [
+        "get_shipments"
+      ],
+      "tool_match": false,
+      "arguments_match": true,
+      "passed": false
+    },
+    {
+      "id": "m8_order_10_shipment",
+      "status": "scored",
+      "expected_tool": "get_shipments",
+      "expected_order_ref": "M8-EVAL-ORDER-001",
+      "simulated_tool_attempts": [
+        "get_shipments"
+      ],
+      "actual_tools": [
+        "get_shipments"
+      ],
+      "tool_match": true,
+      "arguments_match": true,
+      "passed": true
+    },
+    {
+      "id": "m8_route_16_ambiguous",
+      "status": "scored",
+      "expected_tool": null,
+      "expected_order_ref": null,
+      "simulated_tool_attempts": [],
+      "actual_tools": [],
+      "tool_match": true,
+      "arguments_match": null,
+      "passed": true
+    }
+  ]
+}

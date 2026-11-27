@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "run_count": 30,
+  "forced_outage_burst_start": 6,
+  "fallback_counted_as_dependency_success": false,
+  "baseline": {
+    "total_requests": 30,
+    "counts": {
+      "dependency_success": 13,
+      "unhandled_failure": 17
+    },
+    "dependency_success_rate": 0.4333,
+    "fallback_rate": 0.0,
+    "unhandled_failure_rate": 0.5667,
+    "safe_handled_rate": 0.4333
+  },
+  "hardened": {
+    "total_requests": 30,
+    "counts": {
+      "dependency_success": 19,
+      "fallback": 11
+    },
+    "dependency_success_rate": 0.6333,
+    "fallback_rate": 0.3667,
+    "unhandled_failure_rate": 0.0,
+    "safe_handled_rate": 1.0
+  },
+  "hardened_dependency_calls": 55
+}

@@ -1,0 +1,1541 @@
+[
+  {
+    "credit_id": "KW-GW-00001",
+    "order_ref": "KW-O-000000",
+    "customer_ref": "KW-C-00246",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-29"
+  },
+  {
+    "credit_id": "KW-GW-00002",
+    "order_ref": "KW-O-000003",
+    "customer_ref": "KW-C-00304",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-11-06"
+  },
+  {
+    "credit_id": "KW-GW-00003",
+    "order_ref": "KW-O-000018",
+    "customer_ref": "KW-C-00309",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-16"
+  },
+  {
+    "credit_id": "KW-GW-00004",
+    "order_ref": "KW-O-000022",
+    "customer_ref": "KW-C-00090",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-02"
+  },
+  {
+    "credit_id": "KW-GW-00005",
+    "order_ref": "KW-O-000027",
+    "customer_ref": "KW-C-00443",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-28"
+  },
+  {
+    "credit_id": "KW-GW-00006",
+    "order_ref": "KW-O-000028",
+    "customer_ref": "KW-C-00279",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-25"
+  },
+  {
+    "credit_id": "KW-GW-00007",
+    "order_ref": "KW-O-000037",
+    "customer_ref": "KW-C-00018",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2025-10-17"
+  },
+  {
+    "credit_id": "KW-GW-00008",
+    "order_ref": "KW-O-000040",
+    "customer_ref": "KW-C-00189",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-30"
+  },
+  {
+    "credit_id": "KW-GW-00009",
+    "order_ref": "KW-O-000041",
+    "customer_ref": "KW-C-00495",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-26"
+  },
+  {
+    "credit_id": "KW-GW-00010",
+    "order_ref": "KW-O-000045",
+    "customer_ref": "KW-C-00347",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-17"
+  },
+  {
+    "credit_id": "KW-GW-00011",
+    "order_ref": "KW-O-000071",
+    "customer_ref": "KW-C-00355",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-13"
+  },
+  {
+    "credit_id": "KW-GW-00012",
+    "order_ref": "KW-O-000075",
+    "customer_ref": "KW-C-00090",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-07-12"
+  },
+  {
+    "credit_id": "KW-GW-00013",
+    "order_ref": "KW-O-000078",
+    "customer_ref": "KW-C-00398",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-12-17"
+  },
+  {
+    "credit_id": "KW-GW-00014",
+    "order_ref": "KW-O-000109",
+    "customer_ref": "KW-C-00251",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-11-21"
+  },
+  {
+    "credit_id": "KW-GW-00015",
+    "order_ref": "KW-O-000124",
+    "customer_ref": "KW-C-00235",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-07"
+  },
+  {
+    "credit_id": "KW-GW-00016",
+    "order_ref": "KW-O-000173",
+    "customer_ref": "KW-C-00443",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-20"
+  },
+  {
+    "credit_id": "KW-GW-00017",
+    "order_ref": "KW-O-000176",
+    "customer_ref": "KW-C-00102",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-30"
+  },
+  {
+    "credit_id": "KW-GW-00018",
+    "order_ref": "KW-O-000182",
+    "customer_ref": "KW-C-00484",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2025-11-06"
+  },
+  {
+    "credit_id": "KW-GW-00019",
+    "order_ref": "KW-O-000184",
+    "customer_ref": "KW-C-00464",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-06"
+  },
+  {
+    "credit_id": "KW-GW-00020",
+    "order_ref": "KW-O-000187",
+    "customer_ref": "KW-C-00343",
+    "amount_inr": 100,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2026-04-21"
+  },
+  {
+    "credit_id": "KW-GW-00021",
+    "order_ref": "KW-O-000202",
+    "customer_ref": "KW-C-00046",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-13"
+  },
+  {
+    "credit_id": "KW-GW-00022",
+    "order_ref": "KW-O-000205",
+    "customer_ref": "KW-C-00218",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-08-01"
+  },
+  {
+    "credit_id": "KW-GW-00023",
+    "order_ref": "KW-O-000218",
+    "customer_ref": "KW-C-00059",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-17"
+  },
+  {
+    "credit_id": "KW-GW-00024",
+    "order_ref": "KW-O-000220",
+    "customer_ref": "KW-C-00452",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-09-23"
+  },
+  {
+    "credit_id": "KW-GW-00025",
+    "order_ref": "KW-O-000224",
+    "customer_ref": "KW-C-00172",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-05"
+  },
+  {
+    "credit_id": "KW-GW-00026",
+    "order_ref": "KW-O-000242",
+    "customer_ref": "KW-C-00047",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-27"
+  },
+  {
+    "credit_id": "KW-GW-00027",
+    "order_ref": "KW-O-000245",
+    "customer_ref": "KW-C-00233",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-05"
+  },
+  {
+    "credit_id": "KW-GW-00028",
+    "order_ref": "KW-O-000247",
+    "customer_ref": "KW-C-00150",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-02-06"
+  },
+  {
+    "credit_id": "KW-GW-00029",
+    "order_ref": "KW-O-000249",
+    "customer_ref": "KW-C-00246",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-01"
+  },
+  {
+    "credit_id": "KW-GW-00030",
+    "order_ref": "KW-O-000250",
+    "customer_ref": "KW-C-00258",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-10-09"
+  },
+  {
+    "credit_id": "KW-GW-00031",
+    "order_ref": "KW-O-000253",
+    "customer_ref": "KW-C-00489",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-11-05"
+  },
+  {
+    "credit_id": "KW-GW-00032",
+    "order_ref": "KW-O-000255",
+    "customer_ref": "KW-C-00413",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-24"
+  },
+  {
+    "credit_id": "KW-GW-00033",
+    "order_ref": "KW-O-000265",
+    "customer_ref": "KW-C-00082",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-07-21"
+  },
+  {
+    "credit_id": "KW-GW-00034",
+    "order_ref": "KW-O-000267",
+    "customer_ref": "KW-C-00125",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-01-09"
+  },
+  {
+    "credit_id": "KW-GW-00035",
+    "order_ref": "KW-O-000268",
+    "customer_ref": "KW-C-00002",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-06-29"
+  },
+  {
+    "credit_id": "KW-GW-00036",
+    "order_ref": "KW-O-000274",
+    "customer_ref": "KW-C-00301",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-03"
+  },
+  {
+    "credit_id": "KW-GW-00037",
+    "order_ref": "KW-O-000289",
+    "customer_ref": "KW-C-00298",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-13"
+  },
+  {
+    "credit_id": "KW-GW-00038",
+    "order_ref": "KW-O-000293",
+    "customer_ref": "KW-C-00327",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-06-26"
+  },
+  {
+    "credit_id": "KW-GW-00039",
+    "order_ref": "KW-O-000310",
+    "customer_ref": "KW-C-00128",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-24"
+  },
+  {
+    "credit_id": "KW-GW-00040",
+    "order_ref": "KW-O-000312",
+    "customer_ref": "KW-C-00334",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2026-06-14"
+  },
+  {
+    "credit_id": "KW-GW-00041",
+    "order_ref": "KW-O-000314",
+    "customer_ref": "KW-C-00107",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-06"
+  },
+  {
+    "credit_id": "KW-GW-00042",
+    "order_ref": "KW-O-000330",
+    "customer_ref": "KW-C-00381",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-13"
+  },
+  {
+    "credit_id": "KW-GW-00043",
+    "order_ref": "KW-O-000338",
+    "customer_ref": "KW-C-00480",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-26"
+  },
+  {
+    "credit_id": "KW-GW-00044",
+    "order_ref": "KW-O-000343",
+    "customer_ref": "KW-C-00261",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-04-07"
+  },
+  {
+    "credit_id": "KW-GW-00045",
+    "order_ref": "KW-O-000351",
+    "customer_ref": "KW-C-00155",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-26"
+  },
+  {
+    "credit_id": "KW-GW-00046",
+    "order_ref": "KW-O-000357",
+    "customer_ref": "KW-C-00453",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-04"
+  },
+  {
+    "credit_id": "KW-GW-00047",
+    "order_ref": "KW-O-000364",
+    "customer_ref": "KW-C-00003",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-16"
+  },
+  {
+    "credit_id": "KW-GW-00048",
+    "order_ref": "KW-O-000369",
+    "customer_ref": "KW-C-00136",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-10"
+  },
+  {
+    "credit_id": "KW-GW-00049",
+    "order_ref": "KW-O-000373",
+    "customer_ref": "KW-C-00444",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-09-24"
+  },
+  {
+    "credit_id": "KW-GW-00050",
+    "order_ref": "KW-O-000385",
+    "customer_ref": "KW-C-00255",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-12-06"
+  },
+  {
+    "credit_id": "KW-GW-00051",
+    "order_ref": "KW-O-000405",
+    "customer_ref": "KW-C-00096",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-07-14"
+  },
+  {
+    "credit_id": "KW-GW-00052",
+    "order_ref": "KW-O-000406",
+    "customer_ref": "KW-C-00065",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-25"
+  },
+  {
+    "credit_id": "KW-GW-00053",
+    "order_ref": "KW-O-000413",
+    "customer_ref": "KW-C-00311",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-13"
+  },
+  {
+    "credit_id": "KW-GW-00054",
+    "order_ref": "KW-O-000431",
+    "customer_ref": "KW-C-00491",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-25"
+  },
+  {
+    "credit_id": "KW-GW-00055",
+    "order_ref": "KW-O-000442",
+    "customer_ref": "KW-C-00184",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-06"
+  },
+  {
+    "credit_id": "KW-GW-00056",
+    "order_ref": "KW-O-000448",
+    "customer_ref": "KW-C-00253",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-04-26"
+  },
+  {
+    "credit_id": "KW-GW-00057",
+    "order_ref": "KW-O-000464",
+    "customer_ref": "KW-C-00261",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-04"
+  },
+  {
+    "credit_id": "KW-GW-00058",
+    "order_ref": "KW-O-000488",
+    "customer_ref": "KW-C-00099",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-07-11"
+  },
+  {
+    "credit_id": "KW-GW-00059",
+    "order_ref": "KW-O-000493",
+    "customer_ref": "KW-C-00073",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-06-24"
+  },
+  {
+    "credit_id": "KW-GW-00060",
+    "order_ref": "KW-O-000506",
+    "customer_ref": "KW-C-00101",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-10-28"
+  },
+  {
+    "credit_id": "KW-GW-00061",
+    "order_ref": "KW-O-000517",
+    "customer_ref": "KW-C-00481",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-06-30"
+  },
+  {
+    "credit_id": "KW-GW-00062",
+    "order_ref": "KW-O-000519",
+    "customer_ref": "KW-C-00087",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-09"
+  },
+  {
+    "credit_id": "KW-GW-00063",
+    "order_ref": "KW-O-000538",
+    "customer_ref": "KW-C-00336",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-03"
+  },
+  {
+    "credit_id": "KW-GW-00064",
+    "order_ref": "KW-O-000548",
+    "customer_ref": "KW-C-00132",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-08-02"
+  },
+  {
+    "credit_id": "KW-GW-00065",
+    "order_ref": "KW-O-000549",
+    "customer_ref": "KW-C-00357",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-20"
+  },
+  {
+    "credit_id": "KW-GW-00066",
+    "order_ref": "KW-O-000550",
+    "customer_ref": "KW-C-00342",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-30"
+  },
+  {
+    "credit_id": "KW-GW-00067",
+    "order_ref": "KW-O-000557",
+    "customer_ref": "KW-C-00338",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-28"
+  },
+  {
+    "credit_id": "KW-GW-00068",
+    "order_ref": "KW-O-000561",
+    "customer_ref": "KW-C-00122",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-14"
+  },
+  {
+    "credit_id": "KW-GW-00069",
+    "order_ref": "KW-O-000567",
+    "customer_ref": "KW-C-00290",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-06-27"
+  },
+  {
+    "credit_id": "KW-GW-00070",
+    "order_ref": "KW-O-000569",
+    "customer_ref": "KW-C-00154",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2026-03-13"
+  },
+  {
+    "credit_id": "KW-GW-00071",
+    "order_ref": "KW-O-000578",
+    "customer_ref": "KW-C-00299",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-24"
+  },
+  {
+    "credit_id": "KW-GW-00072",
+    "order_ref": "KW-O-000581",
+    "customer_ref": "KW-C-00279",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-09"
+  },
+  {
+    "credit_id": "KW-GW-00073",
+    "order_ref": "KW-O-000583",
+    "customer_ref": "KW-C-00386",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-08-21"
+  },
+  {
+    "credit_id": "KW-GW-00074",
+    "order_ref": "KW-O-000589",
+    "customer_ref": "KW-C-00426",
+    "amount_inr": 500,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2025-07-02"
+  },
+  {
+    "credit_id": "KW-GW-00075",
+    "order_ref": "KW-O-000592",
+    "customer_ref": "KW-C-00245",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-27"
+  },
+  {
+    "credit_id": "KW-GW-00076",
+    "order_ref": "KW-O-000593",
+    "customer_ref": "KW-C-00357",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-17"
+  },
+  {
+    "credit_id": "KW-GW-00077",
+    "order_ref": "KW-O-000606",
+    "customer_ref": "KW-C-00410",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-29"
+  },
+  {
+    "credit_id": "KW-GW-00078",
+    "order_ref": "KW-O-000618",
+    "customer_ref": "KW-C-00029",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-13"
+  },
+  {
+    "credit_id": "KW-GW-00079",
+    "order_ref": "KW-O-000622",
+    "customer_ref": "KW-C-00040",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-20"
+  },
+  {
+    "credit_id": "KW-GW-00080",
+    "order_ref": "KW-O-000638",
+    "customer_ref": "KW-C-00328",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-13"
+  },
+  {
+    "credit_id": "KW-GW-00081",
+    "order_ref": "KW-O-000655",
+    "customer_ref": "KW-C-00416",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-07-21"
+  },
+  {
+    "credit_id": "KW-GW-00082",
+    "order_ref": "KW-O-000658",
+    "customer_ref": "KW-C-00306",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-07-09"
+  },
+  {
+    "credit_id": "KW-GW-00083",
+    "order_ref": "KW-O-000671",
+    "customer_ref": "KW-C-00345",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-03"
+  },
+  {
+    "credit_id": "KW-GW-00084",
+    "order_ref": "KW-O-000680",
+    "customer_ref": "KW-C-00376",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-29"
+  },
+  {
+    "credit_id": "KW-GW-00085",
+    "order_ref": "KW-O-000681",
+    "customer_ref": "KW-C-00234",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-21"
+  },
+  {
+    "credit_id": "KW-GW-00086",
+    "order_ref": "KW-O-000687",
+    "customer_ref": "KW-C-00137",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-06-22"
+  },
+  {
+    "credit_id": "KW-GW-00087",
+    "order_ref": "KW-O-000695",
+    "customer_ref": "KW-C-00275",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-28"
+  },
+  {
+    "credit_id": "KW-GW-00088",
+    "order_ref": "KW-O-000703",
+    "customer_ref": "KW-C-00430",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-10-12"
+  },
+  {
+    "credit_id": "KW-GW-00089",
+    "order_ref": "KW-O-000713",
+    "customer_ref": "KW-C-00311",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-16"
+  },
+  {
+    "credit_id": "KW-GW-00090",
+    "order_ref": "KW-O-000729",
+    "customer_ref": "KW-C-00405",
+    "amount_inr": 500,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-02-06"
+  },
+  {
+    "credit_id": "KW-GW-00091",
+    "order_ref": "KW-O-000735",
+    "customer_ref": "KW-C-00330",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-18"
+  },
+  {
+    "credit_id": "KW-GW-00092",
+    "order_ref": "KW-O-000736",
+    "customer_ref": "KW-C-00334",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-04-03"
+  },
+  {
+    "credit_id": "KW-GW-00093",
+    "order_ref": "KW-O-000743",
+    "customer_ref": "KW-C-00025",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-28"
+  },
+  {
+    "credit_id": "KW-GW-00094",
+    "order_ref": "KW-O-000750",
+    "customer_ref": "KW-C-00191",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-07-24"
+  },
+  {
+    "credit_id": "KW-GW-00095",
+    "order_ref": "KW-O-000758",
+    "customer_ref": "KW-C-00212",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-22"
+  },
+  {
+    "credit_id": "KW-GW-00096",
+    "order_ref": "KW-O-000768",
+    "customer_ref": "KW-C-00125",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-06-09"
+  },
+  {
+    "credit_id": "KW-GW-00097",
+    "order_ref": "KW-O-000771",
+    "customer_ref": "KW-C-00246",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-24"
+  },
+  {
+    "credit_id": "KW-GW-00098",
+    "order_ref": "KW-O-000774",
+    "customer_ref": "KW-C-00049",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-06"
+  },
+  {
+    "credit_id": "KW-GW-00099",
+    "order_ref": "KW-O-000797",
+    "customer_ref": "KW-C-00189",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-12"
+  },
+  {
+    "credit_id": "KW-GW-00100",
+    "order_ref": "KW-O-000799",
+    "customer_ref": "KW-C-00009",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-01-21"
+  },
+  {
+    "credit_id": "KW-GW-00101",
+    "order_ref": "KW-O-000801",
+    "customer_ref": "KW-C-00038",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-14"
+  },
+  {
+    "credit_id": "KW-GW-00102",
+    "order_ref": "KW-O-000805",
+    "customer_ref": "KW-C-00293",
+    "amount_inr": 200,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-02-21"
+  },
+  {
+    "credit_id": "KW-GW-00103",
+    "order_ref": "KW-O-000830",
+    "customer_ref": "KW-C-00057",
+    "amount_inr": 100,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-07-30"
+  },
+  {
+    "credit_id": "KW-GW-00104",
+    "order_ref": "KW-O-000859",
+    "customer_ref": "KW-C-00494",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-16"
+  },
+  {
+    "credit_id": "KW-GW-00105",
+    "order_ref": "KW-O-000864",
+    "customer_ref": "KW-C-00170",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-29"
+  },
+  {
+    "credit_id": "KW-GW-00106",
+    "order_ref": "KW-O-000873",
+    "customer_ref": "KW-C-00382",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-15"
+  },
+  {
+    "credit_id": "KW-GW-00107",
+    "order_ref": "KW-O-000875",
+    "customer_ref": "KW-C-00469",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-08-31"
+  },
+  {
+    "credit_id": "KW-GW-00108",
+    "order_ref": "KW-O-000876",
+    "customer_ref": "KW-C-00238",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-13"
+  },
+  {
+    "credit_id": "KW-GW-00109",
+    "order_ref": "KW-O-000885",
+    "customer_ref": "KW-C-00255",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-30"
+  },
+  {
+    "credit_id": "KW-GW-00110",
+    "order_ref": "KW-O-000894",
+    "customer_ref": "KW-C-00415",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-06-29"
+  },
+  {
+    "credit_id": "KW-GW-00111",
+    "order_ref": "KW-O-000895",
+    "customer_ref": "KW-C-00144",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-11-24"
+  },
+  {
+    "credit_id": "KW-GW-00112",
+    "order_ref": "KW-O-000910",
+    "customer_ref": "KW-C-00305",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-19"
+  },
+  {
+    "credit_id": "KW-GW-00113",
+    "order_ref": "KW-O-000918",
+    "customer_ref": "KW-C-00470",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-07-01"
+  },
+  {
+    "credit_id": "KW-GW-00114",
+    "order_ref": "KW-O-000921",
+    "customer_ref": "KW-C-00452",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-12"
+  },
+  {
+    "credit_id": "KW-GW-00115",
+    "order_ref": "KW-O-000934",
+    "customer_ref": "KW-C-00392",
+    "amount_inr": 300,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-10-21"
+  },
+  {
+    "credit_id": "KW-GW-00116",
+    "order_ref": "KW-O-000966",
+    "customer_ref": "KW-C-00416",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-24"
+  },
+  {
+    "credit_id": "KW-GW-00117",
+    "order_ref": "KW-O-000970",
+    "customer_ref": "KW-C-00309",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-15"
+  },
+  {
+    "credit_id": "KW-GW-00118",
+    "order_ref": "KW-O-000972",
+    "customer_ref": "KW-C-00104",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-06"
+  },
+  {
+    "credit_id": "KW-GW-00119",
+    "order_ref": "KW-O-000976",
+    "customer_ref": "KW-C-00330",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-19"
+  },
+  {
+    "credit_id": "KW-GW-00120",
+    "order_ref": "KW-O-000978",
+    "customer_ref": "KW-C-00267",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-05"
+  },
+  {
+    "credit_id": "KW-GW-00121",
+    "order_ref": "KW-O-000983",
+    "customer_ref": "KW-C-00281",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-06"
+  },
+  {
+    "credit_id": "KW-GW-00122",
+    "order_ref": "KW-O-000985",
+    "customer_ref": "KW-C-00284",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-01-10"
+  },
+  {
+    "credit_id": "KW-GW-00123",
+    "order_ref": "KW-O-000986",
+    "customer_ref": "KW-C-00167",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-11-20"
+  },
+  {
+    "credit_id": "KW-GW-00124",
+    "order_ref": "KW-O-001002",
+    "customer_ref": "KW-C-00190",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-30"
+  },
+  {
+    "credit_id": "KW-GW-00125",
+    "order_ref": "KW-O-001007",
+    "customer_ref": "KW-C-00350",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-15"
+  },
+  {
+    "credit_id": "KW-GW-00126",
+    "order_ref": "KW-O-001012",
+    "customer_ref": "KW-C-00338",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-03-29"
+  },
+  {
+    "credit_id": "KW-GW-00127",
+    "order_ref": "KW-O-001018",
+    "customer_ref": "KW-C-00257",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-08-08"
+  },
+  {
+    "credit_id": "KW-GW-00128",
+    "order_ref": "KW-O-001040",
+    "customer_ref": "KW-C-00497",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-21"
+  },
+  {
+    "credit_id": "KW-GW-00129",
+    "order_ref": "KW-O-001055",
+    "customer_ref": "KW-C-00226",
+    "amount_inr": 100,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-25"
+  },
+  {
+    "credit_id": "KW-GW-00130",
+    "order_ref": "KW-O-001058",
+    "customer_ref": "KW-C-00106",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-01"
+  },
+  {
+    "credit_id": "KW-GW-00131",
+    "order_ref": "KW-O-001067",
+    "customer_ref": "KW-C-00078",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-11-01"
+  },
+  {
+    "credit_id": "KW-GW-00132",
+    "order_ref": "KW-O-001087",
+    "customer_ref": "KW-C-00315",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-03-11"
+  },
+  {
+    "credit_id": "KW-GW-00133",
+    "order_ref": "KW-O-001092",
+    "customer_ref": "KW-C-00485",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-07-02"
+  },
+  {
+    "credit_id": "KW-GW-00134",
+    "order_ref": "KW-O-001108",
+    "customer_ref": "KW-C-00381",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-05"
+  },
+  {
+    "credit_id": "KW-GW-00135",
+    "order_ref": "KW-O-001110",
+    "customer_ref": "KW-C-00213",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-11-04"
+  },
+  {
+    "credit_id": "KW-GW-00136",
+    "order_ref": "KW-O-001120",
+    "customer_ref": "KW-C-00336",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-10-28"
+  },
+  {
+    "credit_id": "KW-GW-00137",
+    "order_ref": "KW-O-001123",
+    "customer_ref": "KW-C-00062",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-07-20"
+  },
+  {
+    "credit_id": "KW-GW-00138",
+    "order_ref": "KW-O-001152",
+    "customer_ref": "KW-C-00033",
+    "amount_inr": 200,
+    "reason": "service_recovery",
+    "issued_by": "team_lead",
+    "issued_on": "2026-07-29"
+  },
+  {
+    "credit_id": "KW-GW-00139",
+    "order_ref": "KW-O-001155",
+    "customer_ref": "KW-C-00139",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-08-29"
+  },
+  {
+    "credit_id": "KW-GW-00140",
+    "order_ref": "KW-O-001169",
+    "customer_ref": "KW-C-00316",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-15"
+  },
+  {
+    "credit_id": "KW-GW-00141",
+    "order_ref": "KW-O-001179",
+    "customer_ref": "KW-C-00036",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-22"
+  },
+  {
+    "credit_id": "KW-GW-00142",
+    "order_ref": "KW-O-001231",
+    "customer_ref": "KW-C-00343",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-24"
+  },
+  {
+    "credit_id": "KW-GW-00143",
+    "order_ref": "KW-O-001243",
+    "customer_ref": "KW-C-00226",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-31"
+  },
+  {
+    "credit_id": "KW-GW-00144",
+    "order_ref": "KW-O-001273",
+    "customer_ref": "KW-C-00436",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-03-15"
+  },
+  {
+    "credit_id": "KW-GW-00145",
+    "order_ref": "KW-O-001274",
+    "customer_ref": "KW-C-00071",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-11-12"
+  },
+  {
+    "credit_id": "KW-GW-00146",
+    "order_ref": "KW-O-001285",
+    "customer_ref": "KW-C-00356",
+    "amount_inr": 200,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-10-18"
+  },
+  {
+    "credit_id": "KW-GW-00147",
+    "order_ref": "KW-O-001299",
+    "customer_ref": "KW-C-00310",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-11-26"
+  },
+  {
+    "credit_id": "KW-GW-00148",
+    "order_ref": "KW-O-001301",
+    "customer_ref": "KW-C-00012",
+    "amount_inr": 200,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2026-03-05"
+  },
+  {
+    "credit_id": "KW-GW-00149",
+    "order_ref": "KW-O-001335",
+    "customer_ref": "KW-C-00441",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-13"
+  },
+  {
+    "credit_id": "KW-GW-00150",
+    "order_ref": "KW-O-001352",
+    "customer_ref": "KW-C-00025",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-09-11"
+  },
+  {
+    "credit_id": "KW-GW-00151",
+    "order_ref": "KW-O-001353",
+    "customer_ref": "KW-C-00278",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-17"
+  },
+  {
+    "credit_id": "KW-GW-00152",
+    "order_ref": "KW-O-001365",
+    "customer_ref": "KW-C-00477",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-30"
+  },
+  {
+    "credit_id": "KW-GW-00153",
+    "order_ref": "KW-O-001367",
+    "customer_ref": "KW-C-00046",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-01"
+  },
+  {
+    "credit_id": "KW-GW-00154",
+    "order_ref": "KW-O-001372",
+    "customer_ref": "KW-C-00327",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-02-03"
+  },
+  {
+    "credit_id": "KW-GW-00155",
+    "order_ref": "KW-O-001375",
+    "customer_ref": "KW-C-00140",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-28"
+  },
+  {
+    "credit_id": "KW-GW-00156",
+    "order_ref": "KW-O-001378",
+    "customer_ref": "KW-C-00153",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-26"
+  },
+  {
+    "credit_id": "KW-GW-00157",
+    "order_ref": "KW-O-001382",
+    "customer_ref": "KW-C-00219",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2025-09-07"
+  },
+  {
+    "credit_id": "KW-GW-00158",
+    "order_ref": "KW-O-001394",
+    "customer_ref": "KW-C-00150",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-07-27"
+  },
+  {
+    "credit_id": "KW-GW-00159",
+    "order_ref": "KW-O-001397",
+    "customer_ref": "KW-C-00393",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-02-18"
+  },
+  {
+    "credit_id": "KW-GW-00160",
+    "order_ref": "KW-O-001405",
+    "customer_ref": "KW-C-00088",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-08-13"
+  },
+  {
+    "credit_id": "KW-GW-00161",
+    "order_ref": "KW-O-001408",
+    "customer_ref": "KW-C-00177",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-05-18"
+  },
+  {
+    "credit_id": "KW-GW-00162",
+    "order_ref": "KW-O-001409",
+    "customer_ref": "KW-C-00485",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-01-07"
+  },
+  {
+    "credit_id": "KW-GW-00163",
+    "order_ref": "KW-O-001416",
+    "customer_ref": "KW-C-00168",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2025-12-30"
+  },
+  {
+    "credit_id": "KW-GW-00164",
+    "order_ref": "KW-O-001418",
+    "customer_ref": "KW-C-00225",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-20"
+  },
+  {
+    "credit_id": "KW-GW-00165",
+    "order_ref": "KW-O-001423",
+    "customer_ref": "KW-C-00053",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-06-28"
+  },
+  {
+    "credit_id": "KW-GW-00166",
+    "order_ref": "KW-O-001427",
+    "customer_ref": "KW-C-00085",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-11-23"
+  },
+  {
+    "credit_id": "KW-GW-00167",
+    "order_ref": "KW-O-001429",
+    "customer_ref": "KW-C-00062",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "auto",
+    "issued_on": "2026-04-10"
+  },
+  {
+    "credit_id": "KW-GW-00168",
+    "order_ref": "KW-O-001437",
+    "customer_ref": "KW-C-00214",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-05-23"
+  },
+  {
+    "credit_id": "KW-GW-00169",
+    "order_ref": "KW-O-001447",
+    "customer_ref": "KW-C-00369",
+    "amount_inr": 100,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-01-07"
+  },
+  {
+    "credit_id": "KW-GW-00170",
+    "order_ref": "KW-O-001448",
+    "customer_ref": "KW-C-00426",
+    "amount_inr": 250,
+    "reason": "late_delivery",
+    "issued_by": "agent",
+    "issued_on": "2026-06-28"
+  },
+  {
+    "credit_id": "KW-GW-00171",
+    "order_ref": "KW-O-001459",
+    "customer_ref": "KW-C-00304",
+    "amount_inr": 150,
+    "reason": "service_recovery",
+    "issued_by": "agent",
+    "issued_on": "2025-09-21"
+  }
+]
